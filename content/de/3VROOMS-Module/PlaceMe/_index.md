@@ -472,7 +472,7 @@ Klicken Sie auf die Zeile, um **Beim Buchen** beziehungsweise **Beim Speichern**
 
 Ändern Sie neben der Teilnehmendenliste auch Raum, Beginn, Ende, Titel, organisierende Person, Privatkennzeichnung, Outlook-Erinnerung oder die Ganztagsangabe, steht die Auswahl **Nur die geänderten Personen** nicht zur Verfügung. Die Versandzeile nennt dann gegebenenfalls **Outlook informiert alle N Personen**. Eine zusätzliche ROOMS-Bestätigung und Outlook-Einladungen sind getrennte Nachrichten.
 
-Schalten Sie bei einer neuen Buchung Outlook ausdrücklich aus, zeigt die gespeicherte Buchung **Nicht gewünscht** statt eines Abgleichfehlers. Die Abwahl bleibt bei späteren gewöhnlichen Änderungen erhalten. **In Outlook eintragen** kann die Buchung nachträglich zum Abgleich anmelden, sofern die Voraussetzungen unter **Kalender-Abgleich prüfen und anstossen** erfüllt sind. Beim Wechsel in einen Raum mit verpflichtendem Abgleich entfällt die Abwahl; der Abgleich wird gemäss den übrigen Synchronisationsregeln veranlasst.
+Schalten Sie bei einer neuen Buchung Outlook aus, wird sie beim Erstellen nicht in Outlook eingetragen. Diese Auswahl gilt nur für das Erstellen und wird nicht als dauerhafte Abwahl gespeichert. Die gespeicherte Buchung zeigt bei entsprechend eingerichtetem Kalenderabgleich **Nicht eingetragen**. **In Outlook eintragen** kann die Buchung nachträglich zum Abgleich anmelden, sofern die Voraussetzungen unter **Kalender-Abgleich prüfen und anstossen** erfüllt sind. Auch späteres **Speichern** kann einen Outlook-Termin anlegen: Dann gelten die Synchronisationseinstellungen der organisierenden Person und die Anforderungen des Raums.
 
 ### Welche weiteren Nachrichten entstehen?
 
@@ -505,7 +505,6 @@ Die Anzeige beschreibt den in ROOMS gespeicherten Verknüpfungs- und Verarbeitun
 | --- | --- |
 | **Abgeglichen** | ROOMS führt die Buchung als verknüpft. Prüfen Sie bei einer konkreten Abweichung trotzdem den Termin und die Raumbelegung in beiden Systemen. |
 | **Wird abgeglichen** | ROOMS hat ausstehende Verarbeitung erkannt. Warten Sie deren Abschluss ab, bevor Sie erneut eingreifen. Die Anzeige verspricht keine Abschlusszeit. |
-| **Nicht gewünscht** | Beim Erstellen wurde Outlook ausdrücklich abgewählt. Das ist kein Abgleichfehler und kein bloss angehaltener Abgleich. Im Panel kann **In Outlook eintragen** angeboten werden. |
 | **Nicht eingetragen** | ROOMS führt die Buchung nicht als vollständig im zugehörigen Kalender eingetragen. Das allein annulliert eine ansonsten gültige ROOMS-Buchung nicht. Im Panel kann **In Outlook eintragen** beziehungsweise **In Google eintragen** angeboten werden. |
 | **Verknüpfung fehlt** | Der Termin wurde an Outlook geschickt, die Rückverknüpfung steht aber aus. Änderungen aus Outlook können so nicht zuverlässig übernommen werden. Mit dem globalen Recht **Darf Konfiguration System verwalten** (26) kann im Panel **Erneut verknüpfen** angeboten werden. |
 | **Abgleich angehalten** | Der Abgleich für die Buchung oder Serie ist deaktiviert. Änderungen werden nicht regulär weiter abgeglichen. Prüfen Sie beide Stände. Im Panel kann **Abgleich wieder aufnehmen** angeboten werden. Bei einer angehaltenen Serie nennt der Hinweis den Serienbezug. |
