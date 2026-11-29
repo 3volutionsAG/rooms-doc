@@ -148,6 +148,43 @@ Beschränkungen, die Ihre Buchung verhindern, erscheinen grau mit Verbotszeichen
 
 Ein Klick auf eine vorhandene Buchung öffnet das Buchungspanel. Im Zeitstrahl liegt es über dem Kalender, ohne dessen Breite oder Massstab zu ändern. Eine davon verdeckte Buchung wird bei Bedarf in den sichtbaren Ausschnitt gescrollt. Escape oder ein Klick neben das Panel schliesst es. Welche Titel und Personendaten sichtbar sind und welche Aktionen angeboten werden, hängt von Ihren Rechten ab. Eine geöffnete oder gerade gebuchte Ressource behält ihren Platz bis zur Änderung der Suchkriterien. Prüfen Sie deshalb auch die aktualisierte Belegung, nicht nur die Gruppenzuordnung.
 
+## Buchungen unter Übersichten ordnen und exportieren
+
+Unter **Übersichten** grenzen Sie vorhandene Buchungen mit Filtern und **Buchungen durchsuchen** ein. Die Ergebnisanzahl zählt alle passenden Buchungen, nicht nur die angezeigte Seite. Welche Buchungen und Angaben Sie sehen, richtet sich weiterhin nach Ihren Leserechten.
+
+### Durch die Ergebnisse blättern
+
+Passen die Treffer nicht auf eine Seite, erscheint unten die **Seitennavigation** mit dem angezeigten Bereich, beispielsweise **51–100 von 312 Buchungen**. Am Computer wählen Sie eine Seitenzahl oder **Vorherige Seite / Nächste Seite**. **Zeilen pro Seite** bietet **25**, **50** und **100**; ohne andere Vorgabe werden 50 Zeilen angezeigt. Die Auswahl wird in diesem Browser pro Person für weitere Übersichten behalten, gehört aber nicht zur gespeicherten Ansicht. Eine Zeilenanzahl im geöffneten Seitenlink hat Vorrang.
+
+Auf dem Telefon stehen die beiden Pfeile und **Seite … von …** zur Verfügung. Dort werden ohne andere Vorgabe im Seitenlink 50 Buchungen pro Seite angezeigt. Passt die Auswahl auf eine Seite, fehlt die Seitennavigation.
+
+Beim Blättern bleiben die bisherigen Zeilen stehen, bis die angeforderte Seite geladen ist; danach beginnt die Liste oben. Die Seite steht im Seitenlink. Nach dem Öffnen und Schliessen einer Buchung bleiben Sie auf derselben Seite. Ändern Sie Filter, Textsuche, Sortierung oder die gewählte Ansicht, beginnt die Liste auf Seite 1.
+
+### Spalten wählen, ordnen und sortieren
+
+Am Computer öffnet **Spalten** über der Tabelle die Spaltenauswahl. Ohne gespeicherte Spaltenvorgabe zeigt die Tabelle **Titel**, **Start**, **Ende**, **Ressource**, **Standort** und **Status**. Zusätzlich können Sie **Organisiert von**, **Gebucht von**, **Dauer**, **Nummer**, **Personen**, **Ressourcentyp** und **Outlook-Kalender** einblenden.
+
+- Aktivieren oder deaktivieren Sie die gewünschten Spalten. Die Tabelle übernimmt die Auswahl sofort.
+- Ziehen Sie eine Spalte am Griff in der Auswahl oder ihren Kopf in der Tabelle an die gewünschte Stelle. **Titel** bleibt immer eingeblendet und an erster Stelle.
+- Ziehen Sie die Grenze zwischen den Spaltenköpfen, um die Breite anzupassen. Ein Doppelklick passt sie an den Kopf und den längsten Eintrag der **aktuell geladenen Zeilen** an, nicht an alle Treffer.
+- **Standard wiederherstellen** setzt Auswahl, Reihenfolge und Breiten auf die sechs Standardspalten zurück. Zum Zurückholen Ihrer gespeicherten Spalten verwenden Sie stattdessen **Verwerfen**.
+
+Ein Klick auf einen Spaltenkopf sortiert aufsteigend, ein weiterer absteigend. Der Pfeil kennzeichnet die aktuelle Sortierung; sie gilt für alle Seiten. **Dauer** sortiert nach der tatsächlichen Dauer. **Outlook-Kalender** lässt sich nicht sortieren. Auf dem Telefon bleibt die kompakte Buchungsliste; die Sortierung wählen Sie unter **Optionen**. Spaltenwahl und CSV-Export stehen dort nicht zur Verfügung.
+
+Bei wenig Platz können Sie die Tabelle seitlich scrollen; **Titel** bleibt sichtbar. **Spalten** und **CSV exportieren** können nur als Symbole erscheinen.
+
+Spaltenauswahl, Reihenfolge und Breiten gehören zur Ansicht. **Geändert: Spalten** weist auf ungespeicherte Anpassungen hin. Sichern Sie diese mit **Speichern** gemäss **Ansichten speichern und teilen**. Bei einer geteilten Ansicht sehen andere deren gespeicherte Spalten, erhalten dadurch aber keine zusätzlichen Leserechte. Die Zeilenzahl und aktuelle Seite werden nicht mit der Ansicht gespeichert.
+
+### Alle passenden Buchungen als CSV herunterladen
+
+1. Prüfen Sie Filter, Textsuche und Sortierung sowie die eingeblendeten Spalten und ihre Reihenfolge. Diese aktuellen Einstellungen bestimmen den Export; sie müssen dafür nicht zuerst als Ansicht gespeichert werden.
+2. Wählen Sie am Computer **CSV exportieren**. Die Datei enthält **alle passenden Buchungen**, nicht nur die aktuelle Seite, mit den eingeblendeten Spalten in derselben Reihenfolge. Die erste Zeile enthält die Spaltenüberschriften. Während der Erstellung ist die Exportaktion gesperrt.
+3. Öffnen Sie die heruntergeladene Datei in Ihrer Tabellenkalkulation und prüfen Sie die Auswahl. Der Dateiname enthält den Namen der gewählten Ansicht und das Datum in Ihrer Zeitzone; ohne gewählte Ansicht beginnt er mit **Übersichten**. Falls das Programm nach dem Importformat fragt, wählen Sie **UTF-8** und das Listentrennzeichen Ihres ROOMS-Zahlenformats, bei **de-CH** üblicherweise das Semikolon.
+
+Datum und Uhrzeit richten sich nach Ihrer Profilzeitzone und Ihrem Zahlenformat. Von Mitternacht bis Mitternacht reichende Buchungen erscheinen als Datum ohne Uhrzeit, sofern dies in Ihrer Zeitzone zutrifft. Die Spalte **Dauer** enthält im CSV Stunden und Minuten als `h:mm`, beispielsweise `1:45`, statt des lesbaren Texts der Tabelle. Leere Angaben bleiben leere Zellen. In **Outlook-Kalender** steht **Angehalten** für die Tabellenanzeige **Abgleich angehalten**.
+
+Der Export wahrt dieselben Leserechte wie die Liste. Er legt keine verborgenen Personen- oder Buchungsdetails offen. Auch eine exportierte Abgleichanzeige ist kein Live-Vergleich mit Outlook; beachten Sie **Kalender-Abgleich prüfen und anstossen**. Geben Sie die Datei nur an berechtigte Personen weiter: Die heruntergeladene Kopie bleibt ausserhalb der ROOMS-Zugriffskontrolle bestehen.
+
 ## Buchung erstellen
 
 1. Wählen Sie im Kalender eine freie Stelle oder markieren Sie einen Zeitraum. Am Computer öffnet sich die Buchung direkt unter der Ressourcenzeile. In der **Liste** öffnet **Wählen** die vollständige Buchungsseite. Das gilt auch für die untereinander angeordnete Kalenderdarstellung in einem schmaleren Computerfenster. Auf dem Telefon öffnet sich ein Eingabebereich am unteren Bildschirmrand.
@@ -557,9 +594,11 @@ Beim Standort umfasst **ist innerhalb** den gewählten Standort und seine Unters
 
 Die Filter grenzen nur die für Sie zugänglichen Ergebnisse ein. Eine geteilte Ansicht erteilt keine zusätzlichen Leserechte oder Buchungsrechte.
 
+Unter **Übersichten → Filter → Ressource** wählen Sie konkrete Ressourcen aus der Liste. **ist** beschränkt die Buchungen auf die gewählten Ressourcen; **ist nicht** schliesst sie aus. Sie können mehrere Ressourcen auswählen.
+
 ## Ansichten speichern und teilen
 
-1. Stellen Sie Filter, Sortierung und unter **Buchen** die Darstellung **Kalender** oder **Liste** ein. Im Kalender wählen Sie auch die gewünschte Zoomstufe oder eigene Stunden. Die Textsuche gehört in beiden Bereichen nicht zur gespeicherten Ansicht. Wählen Sie **Alle Ansichten → Neue Ansicht anlegen**.
+1. Stellen Sie Filter, Sortierung und unter **Buchen** die Darstellung **Kalender** oder **Liste** ein. Im Kalender wählen Sie auch die gewünschte Zoomstufe oder eigene Stunden, unter **Übersichten** die Spalten mit Reihenfolge und Breiten. Die Textsuche gehört in beiden Bereichen nicht zur gespeicherten Ansicht. Wählen Sie **Alle Ansichten → Neue Ansicht anlegen**.
 2. Geben Sie unter **Name** einen eindeutigen Namen ein und prüfen Sie die Vorschau der Filter und Darstellung.
 3. Aktivieren Sie bei Bedarf **Mit anderen teilen**, damit andere die Ansicht auswählen und abonnieren können. Ohne diese Auswahl bleibt sie persönlich. Legen Sie mit **Anpinnen** und **Als Standard verwenden** Ihre persönlichen Vorgaben fest.
 4. Entscheiden Sie unter **Buchen**, ob die Ansicht mit **Zeit mitspeichern** auch einen mitwandernden Zeitraum und das Zeitfenster behalten soll. Prüfen Sie die angezeigte Beschreibung und wählen Sie **Speichern**.
@@ -570,7 +609,7 @@ Wählen Sie eine geteilte Ansicht aus. Unter **Alle Ansichten → Ansichten verw
 
 Nur die Eigentümerin oder der Eigentümer kann die gespeicherte Definition, ihren Namen und ihre Freigabe ändern oder die Ansicht löschen. Änderungen an einer geteilten Definition betreffen auch die Personen, die diese verwenden. **Ansicht löschen** verlangt eine Bestätigung und entfernt eine geteilte Ansicht auch für andere. Speichern Sie für eigene Abweichungen eine eigene Ansicht.
 
-Ein Punkt am Reiter und **Geändert** kennzeichnen Abweichungen an Filtern, Sortierung oder unter **Buchen** an der Darstellung. Die Textsuche zählt in beiden Bereichen nicht dazu. Beim Wechsel zu einer anderen Ansicht erscheint eine Rückfrage für geänderte Filter oder Sortierung, nicht allein für eine andere Darstellung, Zeit oder Textsuche. Entscheiden Sie, ob Sie die Änderungen verwerfen oder mit einer der angebotenen Speicheraktionen erhalten möchten. Freie Filterkriterien ohne ausgewählte gespeicherte Ansicht können beim Wechsel ohne Rückfrage ersetzt werden. Speichern Sie solche Kriterien vorher, wenn Sie sie behalten möchten.
+Ein Punkt am Reiter und **Geändert** kennzeichnen Abweichungen an Filtern, Sortierung, unter **Buchen** an der Darstellung und unter **Übersichten** an den Spalten. Die Textsuche zählt in beiden Bereichen nicht dazu. Beim Wechsel zu einer anderen Ansicht erscheint eine Rückfrage für geänderte Filter, Sortierung oder Spalten, nicht allein für ein anderes Layout, eine andere Zoomstufe, Zeit oder Textsuche. Entscheiden Sie, ob Sie die Änderungen verwerfen oder mit einer der angebotenen Speicheraktionen erhalten möchten. Freie Filterkriterien ohne ausgewählte gespeicherte Ansicht können beim Wechsel ohne Rückfrage ersetzt werden. Speichern Sie solche Kriterien vorher, wenn Sie sie behalten möchten.
 
 Die Textsuche bleibt beim Wechseln der Ansicht und bei **Verwerfen** auf der Seite erhalten. Auch ein mit einer älteren Ansicht gespeicherter Suchtext wird beim Öffnen nicht angewendet. Prüfen und leeren Sie bei unerwartet wenigen Ergebnissen das Suchfeld; ein erneutes Speichern der Ansicht sichert diesen Text nicht.
 
@@ -578,11 +617,11 @@ Die Textsuche bleibt beim Wechseln der Ansicht und bei **Verwerfen** auf der Sei
 
 Am Computer stehen die Filter in **Buchen** und **Übersichten** direkt unter den Ansichtsreitern in einem eigenen Bereich. An dessen rechtem Ende bleibt **Speichern** an derselben Stelle, auch während der Verarbeitung und der kurzen Bestätigung **Gespeichert**. Unter **Buchen** stehen Tag und Zeitfenster darunter zusammen mit **Kalender / Plan / Liste**, Spanne und Sortierung. Die Textsuche steht bei den Ergebnissen.
 
-**Geändert: Filter**, **Sortierung** oder unter **Buchen** auch **Darstellung** nennt die Abweichungen von der gewählten Ansicht. Zoom und Spanne gehören gemeinsam zur **Darstellung**. Bei wenig Platz steht nur **Geändert**; der Hinweis beim Zeigen darauf nennt die Bereiche. Tag, Zeitfenster und Textsuche kennzeichnen die Ansicht nicht als geändert.
+**Geändert: Filter**, **Sortierung**, unter **Buchen** auch **Darstellung** oder unter **Übersichten** **Spalten** nennt die Abweichungen von der gewählten Ansicht. Zoom und Spanne gehören gemeinsam zur **Darstellung**. Bei wenig Platz steht nur **Geändert**; der Hinweis beim Zeigen darauf nennt die Bereiche. Tag, Zeitfenster und Textsuche kennzeichnen die Ansicht nicht als geändert.
 
-- Bei einer geänderten eigenen Ansicht aktualisiert **Speichern** deren Filter und Sortierung, unter **Buchen** auch die Darstellung. Die aktuell gewählte Zeit wird dabei nicht in die Ansicht übernommen; beachten Sie **Zeit in einer Ansicht unter Buchen**.
+- Bei einer geänderten eigenen Ansicht aktualisiert **Speichern** deren Filter und Sortierung, unter **Buchen** auch die Darstellung, unter **Übersichten** die Spalten mit Reihenfolge und Breiten. Die aktuell gewählte Zeit wird dabei nicht in die Ansicht übernommen; beachten Sie **Zeit in einer Ansicht unter Buchen**.
 - Ohne ausgewählte Ansicht oder nach einer Änderung an der Ansicht einer anderen Person öffnet **Speichern** das Fenster **Neue Ansicht**. Die fremde Definition bleibt unverändert. Ist nichts Speicherbares geändert, ist die Schaltfläche deaktiviert.
-- **Verwerfen** stellt Filter und Sortierung der gewählten Ansicht wieder her, unter **Buchen** auch die Darstellung. Aktueller Tag, Zeitfenster und Textsuche bleiben erhalten.
+- **Verwerfen** stellt Filter und Sortierung der gewählten Ansicht wieder her, unter **Buchen** auch die Darstellung, unter **Übersichten** die Spalten mit Reihenfolge und Breiten. Aktueller Tag, Zeitfenster und Textsuche bleiben erhalten. Wird nur eine Spaltenänderung verworfen, bleibt auch die aktuelle Ergebnisseite erhalten.
 - Für eine Kopie Ihrer eigenen Ansicht verwenden Sie die **Aktionen der Ansicht → Als neue Ansicht speichern**. Bei einer Ansicht einer anderen Person finden Sie **Als eigene Ansicht speichern** auch direkt unter **Alle Ansichten**.
 
 Auf dem Telefon bleibt das Speichersymbol rechts neben den seitlich scrollbar angeordneten Filtern stehen. Es öffnet einen kleinen Bereich mit den geänderten Bestandteilen sowie **Speichern** und **Verwerfen**. Die beschriebenen Speicherregeln gelten auch dort. **Zeit mitspeichern** wählen Sie ausdrücklich im Ansichtsfenster, nicht mit der gewöhnlichen Speicheraktion.
