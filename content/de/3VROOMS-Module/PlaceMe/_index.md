@@ -173,7 +173,7 @@ Ein Klick auf einen Spaltenkopf sortiert aufsteigend, ein weiterer absteigend. D
 
 Bei wenig Platz können Sie die Tabelle seitlich scrollen; **Titel** bleibt sichtbar. **Spalten** und **CSV exportieren** können nur als Symbole erscheinen.
 
-Spaltenauswahl, Reihenfolge und Breiten gehören zur Ansicht. **Geändert: Spalten** weist auf ungespeicherte Anpassungen hin. Sichern Sie diese mit **Speichern** gemäss **Ansichten speichern und teilen**. Bei einer geteilten Ansicht sehen andere deren gespeicherte Spalten, erhalten dadurch aber keine zusätzlichen Leserechte. Die Zeilenzahl und aktuelle Seite werden nicht mit der Ansicht gespeichert.
+Spaltenauswahl, Reihenfolge und Breiten gehören zur Ansicht. **Geändert: Spalten** weist auf ungespeicherte Anpassungen hin. Sichern Sie diese mit **Speichern** gemäss **Ansichten speichern und teilen**. Warten Sie auf **Gespeichert**, bevor Sie die Spalten weiter anpassen: Änderungen während des laufenden Speicherns können durch den gespeicherten Stand ersetzt werden. Bei einer geteilten Ansicht sehen andere deren gespeicherte Spalten, erhalten dadurch aber keine zusätzlichen Leserechte. Die Zeilenzahl und aktuelle Seite werden nicht mit der Ansicht gespeichert.
 
 ### Alle passenden Buchungen als CSV herunterladen
 
