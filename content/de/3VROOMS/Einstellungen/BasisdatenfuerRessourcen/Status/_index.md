@@ -51,6 +51,12 @@ Folgende Haupt Reservation-Status gibt es (System, bzw. Workflow Status)
 * Slot definiert
 * Slot publiziert
 
+### Temporäre Buchungen
+
+Eine temporäre Buchung hält eine Ressource bis zu ihrer eingerichteten Bestätigungsfrist. Ohne fristgerechte Bestätigung annulliert die Hintergrundverarbeitung die Buchung, sofern sie für die automatische Verarbeitung zugelassen ist. Die Buchung bleibt mit dem Status **Annulliert** und ihrem Verlauf erhalten und kann entsprechend den Suchfiltern und Leserechten gefunden und ausgewertet werden. In cordivo nennt der Verlauf den **Service User**. Ohne eingerichtete Frist läuft die Buchung nicht automatisch ab.
+
+Die automatische Annullation verarbeitet keine Serientermine, Anlässe, Lektionen, Buchungen mit Zahlung oder Teams-Meeting, Equipment-Buchungen und Buchungen von Personen mit Google-Synchronisation. Auch bestimmte kundenspezifische Erweiterungen können die Verarbeitung verhindern. Eine angezeigte Ablaufzeit bestätigt deshalb keine erfolgte Freigabe. Prüfen Sie nach dem Ablauf den gespeicherten Status und die Ressourcenbelegung. Bleibt die Buchung temporär, ziehen Sie den Support bei.
+
 ### Status ansehen
 Klicken Sie auf das Icon "Auge": Sie können hier die gespeicherten Informationen zum Status ansehen und über den untenstehenden Button "bearbeiten" auch bearbeiten.
 
