@@ -39,6 +39,27 @@ Die Tabelle enthält Service-Sessions und wiederkehrende RoomsPro-Jobs. Die Spal
 
 Mehrere Zustände können gleichzeitig angezeigt werden. Aktualisieren Sie die Seite für einen neuen Stand.
 
+### Systemdienste
+
+Systemdienste laufen in jeder Installation, ohne separate Aktivierung als Service-Session. Sie erledigen nur anstehende Arbeit. Auf der About-Seite steht bei diesen Aufgaben **Run now**, aber keine Aktion **Pause** zur Verfügung:
+
+| Aufgabe | Zweck | Regulärer Zeitplan |
+|---|---|---|
+| **ExpireTemporaryBookingsJob** | Temporäre Buchungen nach Ablauf ihrer Bestätigungsfrist annullieren. Die Buchung bleibt mit Verlauf erhalten. | Jede Minute |
+| **MarkMissedCheckInsJob** | Laufende Buchungen ohne Check-in nach der Karenzzeit als No-Show **fehlender Check-in** annullieren. Ressource und eine Gruppe der organisierenden Person müssen Check-in nutzen. | Jede Minute |
+| **AutoExtendBookingsJob** | Buchungen mit eingerichteter automatischer Verlängerung verlängern; spätestens am Ende des Kalendertages oder vor der nächsten Buchung stoppen. | Jede Minute |
+| **RemindMandatoryBookingQuestionsJob** | Erinnerungen an die erstellende Person für offene, bereits fällige Pflichtfragen vorbereiten, sofern die Mail- und Benachrichtigungseinstellungen dies erlauben. | Täglich um 06:00 Uhr |
+| **RefreshSystemInformationJob** | Systeminformationen und Lizenzzahlen des Workers aktualisieren. | Alle fünf Minuten |
+| **RefreshTimeZonesJob** | Zeitzonen und Zeitumstellungen abgleichen. | Sonntags um 04:00 Uhr |
+
+Die Zeitangaben beziehen sich auf die Zeitzone des gespeicherten Triggers. Eine minütliche Prüfung ist keine garantierte Abschlussfrist: Worker-Ausfälle, Validierungsfehler und Wiederholungen können die Verarbeitung verzögern. Temporäre Buchungen ohne eingerichtete Bestätigungsfrist laufen nicht automatisch ab. Fällige temporäre Buchungen können auch nach längerer Unterbrechung verarbeitet werden. Dabei gelten die üblichen Annullationsfolgen, einschliesslich allfälliger Benachrichtigungen und Kalendersynchronisation; die Verarbeitung wartet nicht auf eine manuelle Freigabe im Dashboard.
+
+{{% alert title="Automatische Buchungsaktionen prüfen" color="warning" %}}
+Die automatische Annullation, No-Show-Verarbeitung und Verlängerung bearbeiten nur Buchungen, die RoomsPro für die jeweilige Aktion zulässt. Ausgeschlossen sind insbesondere Serientermine, Anlässe, Lektionen, Buchungen mit Zahlung oder Teams-Meeting, Equipment-Buchungen sowie Buchungen von Personen mit Google-Synchronisation. Auch bestimmte kundenspezifische Erweiterungen können die Verarbeitung verhindern. Ein laufender Job bestätigt deshalb nicht, dass jede fällige Buchung verarbeitet wurde. Prüfen Sie bei ausbleibender Verarbeitung den Buchungsstatus, die Belegung und die Ereignisanzeige und ziehen Sie den Support bei. Eine angezeigte Ablaufzeit allein bestätigt keine Freigabe der Ressource.
+{{% /alert %}}
+
+Das Dashboard kann auch Systemdienste pausieren. Verwenden Sie es nicht als Umweg zur fehlenden **Pause**-Aktion auf der About-Seite: Ohne diese Dienste können abgelaufene oder nicht genutzte Buchungen Ressourcen weiter belegen, Verlängerungen ausbleiben und Systeminformationen veralten. Stimmen Sie Eingriffe mit der Betriebsverantwortung oder dem Support ab.
+
 ### Einzelne Aufgabe steuern
 
 1. Prüfen Sie zuerst Worker, Zeitplan, Zustand und Fehlermeldung der betroffenen Aufgabe. Beheben Sie eine erkennbare Ursache, bevor Sie Arbeit erneut auslösen.
@@ -74,7 +95,7 @@ Wartende Aufträge und Wiederholungen bleiben bei einem Worker-Neustart erhalten
 
 ## Ausführungshistorie und Aufbewahrung
 
-Die Job-Ausführungshistorie reicht höchstens **30 Tage** zurück und umfasst höchstens **2'000 Ausführungen**. Bei vielen Läufen ist der sichtbare Zeitraum entsprechend kürzer. Der globale Parameter **Aufbewahrungsdauer Betriebsdaten** steuert diese Historie nicht.
+Die Job-Ausführungshistorie reicht höchstens **30 Tage** zurück. Zusätzlich gelten Mengenlimits von **200 Ausführungen pro Job** und **20'000 Ausführungen für den gesamten Scheduler**; fehlgeschlagene Läufe zählen nicht zum 200er-Limit pro Job. Bei vielen Läufen ist der sichtbare Zeitraum entsprechend kürzer. Der globale Parameter **Aufbewahrungsdauer Betriebsdaten** steuert diese Historie nicht.
 
 Für eine spätere Untersuchung sichern Sie relevante Fehlerangaben rechtzeitig über den vorgesehenen Support-Prozess. Eine leere Historie beweist nicht, dass ein Job nie ausgeführt wurde.
 
