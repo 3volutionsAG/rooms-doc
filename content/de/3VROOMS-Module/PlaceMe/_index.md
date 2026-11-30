@@ -74,6 +74,8 @@ Unter **Kommende** und **Vergangene** ist **Alle** vorausgewählt. **Von mir** b
 
 Zunächst werden bis zu **50 Buchungen** geladen. Mit **Weitere 50 laden** ergänzen Sie die Liste. **… von … Buchungen** zählt die gefilterte Auswahl; die Zahlen an den Reitern **Kommende** und **Wartet auf andere** bleiben unabhängig von Suche, **Von mir** und Annullierte-Schalter und zählen keine annullierten Buchungen. Die Wochenübersicht auf **Heute** ersetzt diese Listen nicht: Sie zeigt höchstens 100 noch nicht beendete eigene Buchungen und Einladungen der laufenden Woche und fehlt auf dem Telefon.
 
+Bei vielen Suchtreffern zeigt **… von mehr als 1'000 Buchungen** eine Untergrenze statt der genauen Anzahl. Mit **Weitere 50 laden** können Sie weiterhin zusätzliche Treffer anzeigen. **Buchung suchen** erlaubt bis zu **200 Zeichen**. Unter **Vergangene** werden auch ältere Buchungen durchsucht; die automatische Dreimonatsgrenze aus **Übersichten** gilt hier nicht.
+
 ### Eine Einladung ansehen
 
 Öffnen Sie eine Einladung in einer dieser Listen oder auf **Heute**. Ohne Bearbeitungsrecht zeigt das Panel **Du bist eingeladen** und nennt die organisierende Person als Kontakt für Änderungen. **Alle Angaben** öffnet die vollständige schreibgeschützte Seite. Das Stiftsymbol und **Weitere Aktionen** fehlen im Einladungspanel; auch auf der vollständigen Seite fehlt **Weitere Aktionen**. Die Einladung allein erteilt kein Änderungsrecht.
@@ -150,13 +152,23 @@ Ein Klick auf eine vorhandene Buchung öffnet das Buchungspanel. Im Zeitstrahl l
 
 ## Buchungen unter Übersichten ordnen und exportieren
 
-Unter **Übersichten** grenzen Sie vorhandene Buchungen mit Filtern und **Buchungen durchsuchen** ein. Die Ergebnisanzahl zählt alle passenden Buchungen, nicht nur die angezeigte Seite. Welche Buchungen und Angaben Sie sehen, richtet sich weiterhin nach Ihren Leserechten.
+Unter **Übersichten** grenzen Sie vorhandene Buchungen mit Filtern und **Buchungen durchsuchen** ein. Die Ergebnisanzahl bezieht sich auf die passende Auswahl über alle Seiten; bei vielen Suchtreffern ist sie zunächst eine Untergrenze. Welche Buchungen und Angaben Sie sehen, richtet sich weiterhin nach Ihren Leserechten.
+
+### Textsuche und Suchzeitraum prüfen
+
+**Buchungen durchsuchen** erlaubt bis zu **200 Zeichen**. Gross- und Kleinschreibung wird nicht unterschieden. Beispielsweise finden **Müller**, **Mueller** und **muller** dieselben Namen; Bindestriche und Apostrophe werden beim Textvergleich ignoriert. Mehrere durch Leerzeichen getrennte Suchbegriffe müssen alle passen, dürfen aber in unterschiedlichen durchsuchbaren Angaben vorkommen.
+
+Ohne eigenen Filter auf **Start** oder **Ende** durchsucht die Textsuche Buchungen ab Tagesbeginn vor drei Kalendermonaten in Ihrer Profilzeitzone sowie alle zukünftigen Buchungen. Massgebend ist der Buchungsbeginn. **seit …** bei der Ergebnisanzahl nennt das verwendete Datum. Mit **Auch ältere durchsuchen** beziehen Sie frühere Buchungen ein. Das ist auch bei einer leeren Trefferliste möglich. Vorhandene Filter und Ihre Leserechte gelten weiterhin.
+
+Ein Filter auf **Start** oder **Ende** bestimmt den Zeitraum anstelle dieser automatischen Grenze. Ohne Textsuche gilt die automatische Dreimonatsgrenze nicht. Die Wahl **Auch ältere durchsuchen** bleibt bei weiteren Texteingaben erhalten, bis Sie das Suchfeld leeren. Sie steht wie die Textsuche im Seitenlink, wird aber nicht in einer Ansicht gespeichert.
+
+Bei vielen Treffern erscheint beispielsweise **Mehr als 1'000 Buchungen** statt einer genauen Gesamtzahl. Mit **Genau zählen** ermitteln Sie die genaue Anzahl der aktuellen Auswahl; währenddessen steht **Zählt …**. Dies erweitert den Suchzeitraum nicht. Nach Änderungen am Suchtext, an den Filtern oder an der gewählten Ansicht wird die Anzahl wieder zunächst begrenzt ermittelt. Die Zählgrenze beschränkt weder das Weiterblättern noch den CSV-Export.
 
 ### Durch die Ergebnisse blättern
 
 Passen die Treffer nicht auf eine Seite, erscheint unten die **Seitennavigation** mit dem angezeigten Bereich, beispielsweise **51–100 von 312 Buchungen**. Am Computer wählen Sie eine Seitenzahl oder **Vorherige Seite / Nächste Seite**. **Zeilen pro Seite** bietet **25**, **50** und **100**; ohne andere Vorgabe werden 50 Zeilen angezeigt. Die Auswahl wird in diesem Browser pro Person für weitere Übersichten behalten, gehört aber nicht zur gespeicherten Ansicht. Eine Zeilenanzahl im geöffneten Seitenlink hat Vorrang.
 
-Auf dem Telefon stehen die beiden Pfeile und **Seite … von …** zur Verfügung. Dort werden ohne andere Vorgabe im Seitenlink 50 Buchungen pro Seite angezeigt. Passt die Auswahl auf eine Seite, fehlt die Seitennavigation.
+Auf dem Telefon stehen die beiden Pfeile und **Seite … von …** zur Verfügung. Dort werden ohne andere Vorgabe im Seitenlink 50 Buchungen pro Seite angezeigt. Passt die Auswahl auf eine Seite, fehlt die Seitennavigation. Ist die Gesamtzahl nur als Untergrenze bekannt, steht auch hier **mehr als**, beispielsweise **Seite 3 von mehr als 20**. Am Computer bezeichnen die angezeigten Seitenzahlen dann keine abschliessende letzte Seite; mit **Nächste Seite** können Sie weitere Treffer laden.
 
 Beim Blättern bleiben die bisherigen Zeilen stehen, bis die angeforderte Seite geladen ist; danach beginnt die Liste oben. Die Seite steht im Seitenlink. Nach dem Öffnen und Schliessen einer Buchung bleiben Sie auf derselben Seite. Ändern Sie Filter, Textsuche, Sortierung oder die gewählte Ansicht, beginnt die Liste auf Seite 1.
 
@@ -177,8 +189,8 @@ Spaltenauswahl, Reihenfolge und Breiten gehören zur Ansicht. **Geändert: Spalt
 
 ### Alle passenden Buchungen als CSV herunterladen
 
-1. Prüfen Sie Filter, Textsuche und Sortierung sowie die eingeblendeten Spalten und ihre Reihenfolge. Diese aktuellen Einstellungen bestimmen den Export; sie müssen dafür nicht zuerst als Ansicht gespeichert werden.
-2. Wählen Sie am Computer **CSV exportieren**. Die Datei enthält **alle passenden Buchungen**, nicht nur die aktuelle Seite, mit den eingeblendeten Spalten in derselben Reihenfolge. Die erste Zeile enthält die Spaltenüberschriften. Während der Erstellung ist die Exportaktion gesperrt.
+1. Prüfen Sie Filter, Textsuche und Suchzeitraum sowie Sortierung, eingeblendete Spalten und ihre Reihenfolge. Soll die Textsuche auch frühere Buchungen einbeziehen, wählen Sie vor dem Export **Auch ältere durchsuchen**. Diese aktuellen Einstellungen bestimmen den Export; sie müssen dafür nicht zuerst als Ansicht gespeichert werden.
+2. Wählen Sie am Computer **CSV exportieren**. Die Datei enthält **alle passenden Buchungen im gewählten Suchzeitraum**, auch mehr als 1'000 und nicht nur die aktuelle Seite, mit den eingeblendeten Spalten in derselben Reihenfolge. **Genau zählen** ist dafür nicht erforderlich. Die erste Zeile enthält die Spaltenüberschriften. Während der Erstellung ist die Exportaktion gesperrt. **CSV exportiert** nennt danach die exportierte Buchungsanzahl und bei automatischem Suchzeitraum zusätzlich **seit …** mit dem tatsächlich verwendeten Datum.
 3. Öffnen Sie die heruntergeladene Datei in Ihrer Tabellenkalkulation und prüfen Sie die Auswahl. Der Dateiname enthält den Namen der gewählten Ansicht und das Datum in Ihrer Zeitzone; ohne gewählte Ansicht beginnt er mit **Übersichten**. Falls das Programm nach dem Importformat fragt, wählen Sie **UTF-8** und das Listentrennzeichen Ihres ROOMS-Zahlenformats, bei **de-CH** üblicherweise das Semikolon.
 
 Datum und Uhrzeit richten sich nach Ihrer Profilzeitzone und Ihrem Zahlenformat. Von Mitternacht bis Mitternacht reichende Buchungen erscheinen als Datum ohne Uhrzeit, sofern dies in Ihrer Zeitzone zutrifft. Die Spalte **Dauer** enthält im CSV Stunden und Minuten als `h:mm`, beispielsweise `1:45`, statt des lesbaren Texts der Tabelle. Leere Angaben bleiben leere Zellen. In **Outlook-Kalender** steht **Angehalten** für die Tabellenanzeige **Abgleich angehalten**.
