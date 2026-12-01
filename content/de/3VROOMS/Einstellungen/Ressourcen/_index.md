@@ -293,6 +293,14 @@ Damit das Equipment angeboten wird, muss es im benötigten Zeitraum frei sein. S
 
 Für die Bereitstellung nutzen Sie die bestehende [Arbeitsliste für mobiles Equipment](/3vrooms/listen/buchungensuchen/erweitertesuche/dienstleisterspezifischekriterien/#buchungen-mit-mobilem-equipment-finden).
 
+#### Benachrichtigung bei mobilem Equipment
+
+Wird mobiles Equipment zu einer Raumbuchung hinzugebucht, benachrichtigt ROOMS die [Angebotszonen](/3vrooms/einstellungen/cateringservices/angebotszonen/angebotszonebearbeiten/) des gebuchten Raums. Die Notifikation _Equipment - Neu & Anpassung_ geht an die _Gruppe für Notifikationen_ jeder dieser Angebotszonen, sofern der Gruppe eine Vorlage für diese Notifikation zugewiesen ist. Angebotszonen, denen das Equipment selbst zugeordnet ist, werden bei einer Raumbuchung nicht benachrichtigt. Sie erhalten die Notifikation nur, wenn das Equipment ohne Raum gebucht wird.
+
+Soll ein Dienstleister, beispielsweise die IT, auch über Equipment in Raumbuchungen informiert werden, ordnen Sie die betreffenden Räume im Reiter [Ressourcen](/3vrooms/einstellungen/cateringservices/angebotszonen/angebotszonebearbeiten/#ressourcen-hinzufügen) seiner Angebotszone zu. Seine Gruppe erhält dann bei jeder Buchung dieser Räume mit mobilem Equipment eine Notifikation, unabhängig davon, welches Equipment gebucht ist.
+
+ROOMS versendet die Notifikation, wenn eine Raumbuchung mit mobilem Equipment erstellt, definitiv oder annulliert wird, wenn mobiles Equipment hinzugefügt oder entfernt wird und wenn sich Zeit oder Raum einer solchen Buchung ändern. Den Zeitpunkt steuert _Versand Notifikation in Tagen vorher_ der Angebotszone.
+
 ### Fixes Equipment der Ressource bearbeiten
 
 Wenn Sie die Ressourcenart _Raum_ bearbeiten, können Sie diesem fixes Equipment zuordnen.
