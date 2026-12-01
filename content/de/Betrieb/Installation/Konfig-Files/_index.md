@@ -188,10 +188,6 @@ Lizenzdateien mit der Endung `.lic` werden aus dem zentralen Configuration-Verze
 
 Änderungen an JSON-Dateien, Umgebungsvariablen und Lizenzen erfordern einen Neustart der betroffenen Prozesse. Davon getrennt prüft der Worker globale Parameter aus der Datenbank und die dort gespeicherte `StructureMapXml`-Konfiguration jede Minute für nachfolgende Service-Session-Läufe. Diese Prüfung lädt keine geänderten JSON-Dateien nach.
 
-### Dateien für Google-Synchronisation
-
-Die Google-Synchronisation erwartet `GoogleServiceUserCertificate.p12` direkt im Installationsverzeichnis des ausführenden Workers, neben `RoomsPro.Worker.exe`. Verwenden Sie den tatsächlich gewählten Worker-Pfad. In Containern binden Sie die Datei schreibgeschützt unter `/app/GoogleServiceUserCertificate.p12` in `rooms-worker` ein. Das Verzeichnis `config` ist dafür nicht der Suchpfad. `Config.bat` verteilt diese Zertifikatsdatei nicht. Beschränken Sie den Dateizugriff auf die benötigten Betriebskonten und den Worker.
-
 ### Schriftarten für PDF-Dokumente
 
 Für die lokale PDF-Erstellung mit FlexDoc kann das Betriebsteam unter `DocumentConversion:FlexDoc:FontDirectory` ein Schriftverzeichnis festlegen. Als Umgebungsvariable lautet der Schlüssel `DocumentConversion__FlexDoc__FontDirectory`. Der ausführende Web- oder Dienstprozess benötigt Lesezugriff auf dieses Verzeichnis. Die Linux-Images verwenden `/usr/share/fonts/rooms` und enthalten Arial, Arial Bold und Source Sans Pro Regular. Prüfen Sie das Ergebnis mit den tatsächlich eingesetzten Vorlagen. Ein PDF muss nicht in jedem Layout mit der Word-Darstellung übereinstimmen.

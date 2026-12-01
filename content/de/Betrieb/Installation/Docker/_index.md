@@ -175,8 +175,6 @@ Der Worker verarbeitet die Service-Sessions und die übrigen Hintergrundjobs dir
 Der Health Check des Workers kann bei Fehlern in Service-Sessions, ihrer Planung oder der Datenbankverbindung **Degraded** melden und trotzdem HTTP `200` zurückgeben. Der einfache HTTP-Check im Compose-Beispiel erkennt diesen Zustand nicht. Lassen Sie Ihr Monitoring den gemeldeten Status und die Fehlerdetails auswerten. Prüfen Sie zusätzlich [Services und fachliche Ergebnisse]({{< relref "Betrieb/Hintergrundjobs/_index.md#services-auf-der-about-seite-prüfen" >}}), statt allein aus einer erfolgreichen HTTP-Antwort auf funktionierende Synchronisation zu schliessen.
 {{% /alert %}}
 
-Bei Google-Synchronisation benötigt der Worker zusätzlich die [Zertifikatsdatei direkt unter `/app`]({{< relref "Betrieb/Installation/Konfig-Files/_index.md#dateien-für-google-synchronisation" >}}). Der Konfigurations-Mount allein stellt diese Datei nicht bereit.
-
 Prüfen und laden Sie den Stack, ohne ihn bereits vollständig zu starten:
 
 ```bash

@@ -5,7 +5,7 @@ weight: 2
 description: "Synchronisationsaufgaben im RoomsPro Worker konfigurieren und ihre Ausführung prüfen."
 ---
 
-**RoomsPro.Worker** führt sowohl die konfigurierten Service-Sessions als auch die übrigen Hintergrundjobs aus. Betreiben Sie genau einen Worker pro Installation. Für Exchange- und Google-Synchronisations-Sessions ist eine gültige Collaboration-Lizenz erforderlich.
+**RoomsPro.Worker** führt sowohl die konfigurierten Service-Sessions als auch die übrigen Hintergrundjobs aus. Betreiben Sie genau einen Worker pro Installation. Für Exchange-Synchronisations-Sessions ist eine gültige Collaboration-Lizenz erforderlich.
 
 ## Subscription-Management
 
