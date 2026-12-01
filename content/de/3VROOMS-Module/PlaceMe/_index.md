@@ -383,7 +383,7 @@ Die vollständige Seite bietet Titel, Beschreibung, Datum und Uhrzeit, Personena
 
 Die vollständige Seite erreichen Sie aus der Kalenderzeile über **Mehr Angaben**, aus dem Panel über **Alle Angaben** beziehungsweise **Bearbeiten**. Sie bietet ausserdem **Dazu buchen**, **Catering und Services**, **Kosten**, **Erinnerungen**, **Weitere Angaben** und **Anhänge**, soweit Ihre Rechte und die Ressource diese anbieten. Über **Wiederholung** erstellen Sie mit dem entsprechenden Recht eine [Serie]({{< relref "3VROOMS-Module/PlaceMe/Serien/_index.md" >}}). Mit **Folgt** gekennzeichnete Bedienelemente sind deaktiviert.
 
-cordivo verarbeitet Einzelbuchungen und ROOMS-Serien einschliesslich kombinierter Räume, Bestuhlungen, Bestellungen, Zusatzressourcen und Anhängen im beschriebenen Umfang. Serien können Sie erstellen, ab einem Termin ändern, ausgewählte Termine annullieren und unter den dort beschriebenen Voraussetzungen ergänzen. Verwenden Sie die klassische ROOMS-Oberfläche für Buchungen mit Zahlungen, Anlass, Lektion oder Teams-Meeting. Auch persönliche Ressourcen, Organisatoren mit Google-Synchronisation und bestimmte Ressourcen- oder Installationseinstellungen können den Abschluss ausschliessen. Temporäre Reservierungen haben eigene Bestätigungsaktionen und sind nicht wie eine gewöhnliche provisorische oder definitive Buchung bearbeitbar. Die Meldung beim Speichern nennt den Grund einer Ablehnung.
+cordivo verarbeitet Einzelbuchungen und ROOMS-Serien einschliesslich kombinierter Räume, Bestuhlungen, Bestellungen, Zusatzressourcen und Anhängen im beschriebenen Umfang. Serien können Sie erstellen, ab einem Termin ändern, ausgewählte Termine annullieren und unter den dort beschriebenen Voraussetzungen ergänzen. Verwenden Sie die klassische ROOMS-Oberfläche für Buchungen mit Zahlungen, Anlass, Lektion oder Teams-Meeting. Auch persönliche Ressourcen und bestimmte Ressourcen- oder Installationseinstellungen können den Abschluss ausschliessen. Temporäre Reservierungen haben eigene Bestätigungsaktionen und sind nicht wie eine gewöhnliche provisorische oder definitive Buchung bearbeitbar. Die Meldung beim Speichern nennt den Grund einer Ablehnung.
 
 ### Raum im Buchungsentwurf wechseln
 
@@ -557,7 +557,7 @@ Einchecken, Freigeben und Terminieren legen nicht allein aufgrund Ihrer persönl
 
 ## Kalender-Abgleich prüfen und anstossen
 
-Öffnen Sie eine vorhandene Buchung im Panel. Unter dem Titel steht bei Buchungen mit Kalender-Abgleich der Stand für **Outlook** oder **Google**. Auch die vollständige Buchungsseite zeigt ihn an. In der Buchungsliste und im Kalender unter **Buchen** kennzeichnet ein zusätzliches Symbol **Nicht eingetragen**, **Verknüpfung fehlt** oder **Abgleich angehalten**, sofern Sie die vollständigen Buchungsdetails sehen dürfen.
+Öffnen Sie eine vorhandene Buchung im Panel. Unter dem Titel steht bei Buchungen mit Kalender-Abgleich der Stand für **Outlook**. Auch die vollständige Buchungsseite zeigt ihn an. In der Buchungsliste und im Kalender unter **Buchen** kennzeichnet ein zusätzliches Symbol **Nicht eingetragen**, **Verknüpfung fehlt** oder **Abgleich angehalten**, sofern Sie die vollständigen Buchungsdetails sehen dürfen.
 
 Die Anzeige beschreibt den in ROOMS gespeicherten Verknüpfungs- und Verarbeitungsstand. Sie ist **kein Live-Vergleich** der Kalender. **Abgeglichen** bestätigt insbesondere nicht, dass jeder Serientermin im Raumkalender vorhanden ist oder alle Inhalte übereinstimmen. Fehlt eine Anzeige, ist das ebenfalls kein Nachweis eines erfolgreichen Abgleichs.
 
@@ -566,7 +566,7 @@ Die Anzeige beschreibt den in ROOMS gespeicherten Verknüpfungs- und Verarbeitun
 | --- | --- |
 | **Abgeglichen** | ROOMS führt die Buchung als verknüpft. Prüfen Sie bei einer konkreten Abweichung trotzdem den Termin und die Raumbelegung in beiden Systemen. |
 | **Wird abgeglichen** | ROOMS hat ausstehende Verarbeitung erkannt. Warten Sie deren Abschluss ab, bevor Sie erneut eingreifen. Die Anzeige verspricht keine Abschlusszeit. |
-| **Nicht eingetragen** | ROOMS führt die Buchung nicht als vollständig im zugehörigen Kalender eingetragen. Das allein annulliert eine ansonsten gültige ROOMS-Buchung nicht. Im Panel kann **In Outlook eintragen** beziehungsweise **In Google eintragen** angeboten werden. |
+| **Nicht eingetragen** | ROOMS führt die Buchung nicht als vollständig im zugehörigen Kalender eingetragen. Das allein annulliert eine ansonsten gültige ROOMS-Buchung nicht. Im Panel kann **In Outlook eintragen** angeboten werden. |
 | **Verknüpfung fehlt** | Der Termin wurde an Outlook geschickt, die Rückverknüpfung steht aber aus. Änderungen aus Outlook können so nicht zuverlässig übernommen werden. Mit dem globalen Recht **Darf Konfiguration System verwalten** (26) kann im Panel **Erneut verknüpfen** angeboten werden. |
 | **Abgleich angehalten** | Der Abgleich für die Buchung oder Serie ist deaktiviert. Änderungen werden nicht regulär weiter abgeglichen. Prüfen Sie beide Stände. Im Panel kann **Abgleich wieder aufnehmen** angeboten werden. Bei einer angehaltenen Serie nennt der Hinweis den Serienbezug. |
 {{< /bootstrap-table >}}

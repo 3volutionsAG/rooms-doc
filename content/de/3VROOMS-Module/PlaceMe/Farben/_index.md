@@ -47,7 +47,7 @@ ROOMS prüft die **aktiven Regeln von oben nach unten**. Die erste Regel, deren 
 
 Unter **Buchungsfarben** können Sie **Abgleich** mit **Abgeglichen**, **Wird abgeglichen**, **Verknüpfung fehlt**, **Nicht eingetragen** oder **Angehalten** vergleichen. So lassen sich beispielsweise Problemstände in der cordivo-Buchungsliste und im Kalender unter **Buchen** hervorheben. Ordnen Sie eine solche Ausnahme oberhalb allgemeinerer Regeln an, wenn sie diese übersteuern soll.
 
-Diese Bedingung verwendet den für die betrachtende Person sichtbaren Abgleichstand. Ohne vollständige Buchungsdetails oder ohne ermittelten Stand trifft sie nicht zu, auch nicht bei einem ausschliessenden Vergleich. Die Anzeige ist kein Live-Vergleich mit Outlook oder Google und kein Nachweis der Raumbelegung. Bedeutung und Aktionen stehen unter [Kalender-Abgleich prüfen und anstossen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#kalender-abgleich-prüfen-und-anstossen" >}}).
+Diese Bedingung verwendet den für die betrachtende Person sichtbaren Abgleichstand. Ohne vollständige Buchungsdetails oder ohne ermittelten Stand trifft sie nicht zu, auch nicht bei einem ausschliessenden Vergleich. Die Anzeige ist kein Live-Vergleich mit Outlook und kein Nachweis der Raumbelegung. Bedeutung und Aktionen stehen unter [Kalender-Abgleich prüfen und anstossen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#kalender-abgleich-prüfen-und-anstossen" >}}).
 
 Erwarten Sie diese Auswertung nicht im klassischen Kalender, auf dem Plan, in erzeugten Statussymbolen oder in Buchungsbenachrichtigungen. Die dort verfügbaren Daten unterscheiden sich. Das zusätzliche Problemsymbol in cordivo ist unabhängig von der gewählten Regelfarbe.
 
