@@ -634,11 +634,18 @@ Die Filter in **Buchen** und **Übersichten** verwenden dieselbe Bedienung. Mit 
 
 Wählen Sie ein aktives Filterfeld, um es zu bearbeiten, oder sein Kreuz, um es zu entfernen. Auf dem Telefon können Sie die Filterzeile seitlich scrollen. Textsuche, Ergebnisanzahl und die Aktion zum Aktualisieren stehen über den Ergebnissen. Das Kreuz **Suche löschen** im Suchfeld leert nur den Suchtext. **Alle Filter entfernen**, sofern angeboten, entfernt dagegen auch den Suchtext.
 
-Standorte in Suchergebnissen und Buchungen werden als Namen mit Kommas angezeigt, beispielsweise **Bern, Aarbergergasse 20**. Gemeinsame oberste Ebenen der Standorte mit aktiven Ressourcen können entfallen; mindestens die letzte Ebene bleibt sichtbar. Die Standortauswahl im Filter zeigt weiterhin die Hierarchie.
+Standorte in Suchergebnissen und Buchungen werden als Namen mit Kommas angezeigt, beispielsweise **Bern, Aarbergergasse 20**. Gemeinsame oberste Ebenen der Standorte mit aktiven Ressourcen können entfallen; mindestens die letzte Ebene bleibt sichtbar.
 
-Unter **Übersichten** stammen die Standortvorschläge aus den für Sie sichtbaren Buchungen. Ein bereits gesetzter Standortfilter kann trotzdem seinen Namen anzeigen, wenn Sie dort Ressourcen sehen dürfen, aber keine Buchung sichtbar ist. Das bedeutet nicht, dass dieser Standort auch als neuer Vorschlag angeboten wird oder passende Buchungen vorhanden sind.
+So wählen Sie einen Standort im Filter:
 
-Beim Standort umfasst **ist innerhalb** den gewählten Standort und seine Unterstandorte. **ist nicht innerhalb** schliesst diesen gesamten Teilbaum aus. Wird ein übergeordneter Standort ausgewählt, ist eine zusätzliche Auswahl seiner Unterstandorte nicht erforderlich.
+1. Öffnen Sie **Filter → Standort**. Ohne Suchtext zeigt die Auswahl eine Hierarchieebene. Gemeinsame oberste Ebenen der angebotenen Standorte können entfallen.
+2. Öffnen Sie mit dem Pfeil neben einem Standort dessen Unterstandorte. Der Pfad über der Auswahl führt zu früheren Ebenen oder **Alle Standorte** zurück. Klicken Sie zum Auswählen auf die Standortzeile, nicht auf den Pfeil. Die Zeile des geöffneten Standorts mit **Alles in …** wählt diesen Standort mitsamt seinen Unterstandorten.
+3. Alternativ geben Sie unter **Standort suchen** Teile des Namens, Gebäudes oder Orts ein. Die Suche durchsucht die angebotene Hierarchie unabhängig von der geöffneten Ebene. Alle eingegebenen Wörter müssen im Namen oder im angezeigten übergeordneten Standort passen. Treffer zeigen den Standortnamen und darunter seine Lage; passende Textteile sind fett hervorgehoben. Bei **Suche genauer, um weitere zu sehen.** grenzen Sie den Suchtext weiter ein. Leeren Sie den Suchtext, um zur geöffneten Ebene zurückzukehren.
+4. Wählen Sie die gewünschten Standorte, prüfen Sie **ist innerhalb** beziehungsweise **ist nicht innerhalb** und übernehmen Sie die Auswahl mit **Filter**, beim Bearbeiten mit **Aktualisieren**.
+
+**ist innerhalb** umfasst den gewählten Standort und seine Unterstandorte. **ist nicht innerhalb** schliesst diesen gesamten Teilbaum aus. Unterstandorte eines ausgewählten Standorts zeigen ein graues Häkchen und lassen sich nicht zusätzlich einzeln wählen. Soll nur ein Teil davon gelten, entfernen Sie zuerst die Auswahl des übergeordneten Standorts. Die Angaben unter einer Standortzeile nennen die Anzahl der direkt darunterliegenden Standorte und gegebenenfalls die Anzahl ausgewählter Standorte in diesem Teilbaum.
+
+Unter **Übersichten** stammen die Standortvorschläge aus den für Sie sichtbaren Buchungen. Ein bereits gesetzter Standortfilter kann trotzdem seinen Namen anzeigen, wenn Sie dort Ressourcen sehen dürfen, aber keine Buchung sichtbar ist. Das bedeutet nicht, dass dieser Standort auch als neuer Vorschlag angeboten wird oder passende Buchungen vorhanden sind. Bereits ausgewählte Standorte bleiben ohne Suchtext abwählbar, auch wenn die normale Hierarchienavigation sie nicht als Vorschlag erreicht.
 
 Die Filter grenzen nur die für Sie zugänglichen Ergebnisse ein. Eine geteilte Ansicht erteilt keine zusätzlichen Leserechte oder Buchungsrechte.
 
