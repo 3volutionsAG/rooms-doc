@@ -17,7 +17,9 @@ Globale Parameter bearbeiten und durchsuchen
 
 ### Globale Parameter durchsuchen
 
-Über das linke Sidepanel durchsuchen Sie die globalen Parameter nach ihrer Bezeichnung.
+Über das linke Sidepanel durchsuchen Sie die globalen Parameter nach ihrer Bezeichnung. Verwenden Sie Suchbegriffe in der Sprache Ihrer Benutzeroberfläche.
+
+Über die Spaltenüberschriften **Bezeichnung** und **Beschreibung** sortieren Sie die Liste nach diesen Texten. Die Sortierung verwendet ebenfalls die Sprache Ihrer Benutzeroberfläche.
 
 ### Globale Parameter: Daten einsehen
 
@@ -36,8 +38,8 @@ Folgende Daten können Sie ändern:
 {{< bootstrap-table "table table-striped" >}}
 | Feld | Funktion |
 | ------------- | ------------- |
-| Bezeichnung | Interne definierte Bezeichnung des Parameters. Einsprachig (Deutsch).nicht änderbar |
-| Beschreibung | Beschreibung des Parameters. Einsprachig (Deutsch). nicht änderbar |
+| Bezeichnung | Vom System vorgegebene Bezeichnung des Parameters. Nicht änderbar. |
+| Beschreibung | Vom System vorgegebene Beschreibung des Parameters. Nicht änderbar. |
 | Wert | Wert des Parameters. Änderbar. Je nach Parameter stehen folgende Werte zur Verfügung. Feld: Eingabefeld. Checkbox für True/False. Dropdown für Selektionen- Textarea für grössere Textmengen |
 | Standard | Ursprungswert durch den Hersteller definiert. nicht änderbar |
 | Benötigtes globales Recht | Falls der globale Parameter in direktem Zusammenhang mit einem globalen Recht steht, wird hier darauf hingewiesen. Standard: leer. nicht änderbar |
