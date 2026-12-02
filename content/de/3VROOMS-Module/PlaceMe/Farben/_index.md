@@ -69,7 +69,9 @@ Farbregeln gelten für die gesamte Installation, nicht nur für Ihre persönlich
 
 **Inaktiv** erhält die Regel, berücksichtigt sie aber nicht bei der Farbauswertung. So können Sie ihre Wirkung vorübergehend aussetzen.
 
-Mit dem **×** einer Bedingung entfernen Sie diese Bedingung. Ist es die letzte Bedingung, dient das **×** zum Löschen der ganzen Regel. Bei einer Regel ohne Bedingungen steht dafür ein eigenes **×** in der Kopfzeile zur Verfügung. Das endgültige Löschen einer gespeicherten Regel bestätigen Sie mit **Regel löschen**. Dabei gehen auch ihre ungespeicherten Änderungen verloren. Anschliessend kann eine nachfolgende Regel oder die Standarddarstellung die Farbe bestimmen.
+Mit dem **×** einer Bedingung entfernen Sie nur diese Bedingung. Die letzte Bedingung lässt sich nicht entfernen. Zum Löschen der ganzen Regel verwenden Sie **Regel löschen** an der Regel. Die Löschung erfolgt ohne zusätzliche Rückfrage; anschliessend kann eine nachfolgende Regel oder die Standarddarstellung die Farbe bestimmen.
+
+Die Erfolgsmeldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit stellen Sie den zuletzt gespeicherten Stand einschliesslich **Aktiv/Inaktiv** wieder her, nicht die ungespeicherten Änderungen. Prüfen Sie danach Speicherstatus und Reihenfolge. Für einen nie gespeicherten Entwurf steht diese Wiederherstellung nicht zur Verfügung.
 
 ## Speicherstatus und Konflikte
 

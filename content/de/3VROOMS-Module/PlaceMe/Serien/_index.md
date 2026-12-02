@@ -37,6 +37,12 @@ Bei einzeln aus Outlook übernommenen Serienterminen kann nur **Termin einer Ser
 5. Korrigieren Sie nicht buchbare Termine mit den angebotenen Aktionen, beispielsweise **Wählen**, **Freie Räume suchen** oder einer anderen Zeit. **Auslassen** beziehungsweise **Ausgelassen** bedeutet, dass dieser Termin nicht gebucht wird. Nicht jede Raumregel erlaubt Auslassen. Prüfen Sie die verbleibende Anzahl und die Hinweise zu **Ohne Raum**.
 6. Prüfen Sie Status, Versandoptionen, Enddatum und die Anzahl in der Buchungsaktion. Erst die abschliessende Buchungsaktion erstellt die Serie. Prüfen Sie danach die Erfolgsmeldung und die gespeicherten Termine über **Alle Termine**.
 
+### Ablehnung durch konfigurierte Prüfungen
+
+[Prüfregeln Ihrer Organisation]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) können Termine unabhängig von einer freien Raumbelegung ablehnen, beispielsweise aufgrund des Titels. Die Vorschau nennt den Grund und zählt die **buchbaren** Termine. Prüfen Sie bei einer neuen Serie auch ausgelassene Termine; diese werden nicht gebucht.
+
+Bei einer Änderung zeigt **So lässt sich die Serie nicht speichern** die betroffenen Daten und Gründe. Warten Sie die vollständige Prüfung ab und korrigieren Sie Angaben, Zeit oder Wiederholung. Das Auslassen löst nicht jede Ablehnung: Bei einer Teilung können bestehende Buchungen auf ebenfalls abgelehnte Termine übergehen. Solange verbleibende Termine abgelehnt werden, bleibt das Speichern gesperrt. Wiederverwendete Buchungen werden als Änderung geprüft, zusätzliche Termine als Neuanlage. Beim Speichern gelten die dann aktuellen Regeln, auch wenn die Vorschau zuvor erlaubt war.
+
 ### Outlook-Regeln und fehlende Raumdeckung
 
 Ein synchronisierter Raum kann Serien verbieten, nur bis zu einem bestimmten Tag buchbar sein oder die Anzahl belegter Termine begrenzen. Die Prüfung nennt den Raum und die passende Regel. Verwenden Sie die angebotene Kürzung **Bis … kürzen** oder wählen Sie einen anderen Raum. Bei einer Konfliktgrenze des Serienraums können ausgelassene oder verschobene Termine weiterhin als belegt zählen; das Auslassen allein löst diese Ablehnung nicht.

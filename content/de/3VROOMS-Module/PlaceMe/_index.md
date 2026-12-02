@@ -7,7 +7,7 @@ description: 'In cordivo freie Zeitfenster finden, Buchungen verwalten und Ansic
 
 Die separate Weboberfläche cordivo ist auch unter dem Namen PlaceMe bekannt. Unter **Buchen** suchen Sie Ressourcen und freie Zeitfenster, unter **Übersichten** verwalten Sie vorhandene Buchungen. Die Suche und die gespeicherten Listen in der klassischen ROOMS-Oberfläche sind davon getrennt.
 
-Administratoren verwalten unter **Einstellungen → Farben** die [Buchungs- und Ressourcenfarben]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}). Die Farbregeln gelten auch für die klassische ROOMS-Oberfläche. Dafür sind zusätzliche Einstellungs- und Konfigurationsrechte erforderlich.
+Administratoren verwalten unter **Einstellungen → Farben** die [Buchungs- und Ressourcenfarben]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}). Die Farbregeln gelten auch für die klassische ROOMS-Oberfläche. Unter **Einstellungen → Buchungen → Prüfungen** richten Sie [Prüfregeln zur Ablehnung von Buchungen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) ein. Dafür sind zusätzliche Einstellungs- und Konfigurationsrechte erforderlich.
 
 ## Voraussetzung
 
@@ -526,6 +526,8 @@ Allgemeine Rückmeldungen erscheinen am Computer unten links, auf dem Telefon ob
 Fehler, Teilerfolge und Reservierungsmeldungen mit Ablaufhinweis bleiben bis zum Schliessen über das Kreuz oder eine Meldungsaktion stehen. Gewöhnliche Erfolgsmeldungen verschwinden üblicherweise nach fünf Sekunden, mit **Rückgängig** nach acht Sekunden; beim Zeigen darauf oder bei Tastaturfokus pausiert die Zeit. Eine temporäre Reservierung ohne Ablaufhinweis verwendet ebenfalls die gewöhnliche Erfolgsmeldung. Im eingeklappten Stapel sehen Sie höchstens drei Meldungen. **… weitere Meldungen** öffnet die zurückgehaltenen Einträge. Das Schliessen einer Meldung annulliert keine Buchung; eine darin angebotene Aktion wie **Rückgängig** kann dagegen eine gespeicherte Buchung verändern.
 
 Feld- und Seitenfehler stehen direkt bei der betroffenen Eingabe beziehungsweise über dem Formular. Ein abgewiesenes Ziehen im Kalender zeigt seinen Grund am Ziel der Geste. Scheitert eine Schnellbuchung unter **Jetzt frei**, steht der Grund beim Raum; über **Andere Zeit** wechseln Sie zur Eingabe.
+
+Konfigurierte [Buchungsprüfungen]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md#was-sehen-buchende-bei-einer-ablehnung" >}}) können das Anlegen oder Ändern auch bei einem freien Raum verhindern. Lesen Sie alle angezeigten Regelmeldungen und korrigieren Sie die Angaben. Bei einer unklaren Vorgabe wenden Sie sich an Ihre Administration.
 
 - **Ungültige Angaben:** Prüfen Sie die Zusammenfassung und die markierten Felder. Die Meldung erklärt die verletzte Buchungsregel, beispielsweise eine überschrittene Höchstdauer oder eine unpassende Personenanzahl. Meldungen ohne zugehöriges Eingabefeld stehen in der Zusammenfassung. Eine Feldmeldung verschwindet beim Ändern des Felds. Ob die Korrektur genügt, wird beim nächsten Speichern geprüft.
 - **Öffnungszeiten oder Vorbereitungsfrist verletzt:** Wählen Sie einen späteren Beginn beziehungsweise einen erlaubten Zeitraum oder eine andere Ressource. Die Öffnungszeiten werden auch beim Speichern unveränderter Zeiten geprüft. Ein gespeicherter Termin kann deshalb nach einer Änderung der Öffnungszeiten eine Korrektur erfordern, sofern Ihnen das Recht zum Buchen ausserhalb der Öffnungszeiten fehlt.
