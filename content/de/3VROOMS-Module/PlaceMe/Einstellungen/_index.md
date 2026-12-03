@@ -1,0 +1,60 @@
+---
+title: "Einstellungen in cordivo finden"
+linkTitle: "Einstellungen"
+weight: 5
+description: 'Einstellungsbereiche über die gruppierte Leiste oder die Suche öffnen und auf schmalen Bildschirmen navigieren'
+---
+
+In cordivo (PlaceMe) wählen Sie Einstellungsbereiche in einer gruppierten Leiste. Die Leiste lässt sich am Computer auf Symbole einklappen. Diese Navigation gehört zu cordivo; die Menüpfade der klassischen ROOMS-Oberfläche sind davon getrennt.
+
+## Voraussetzung
+
+- Sie sind in cordivo angemeldet und besitzen das globale Recht **Darf Sektion 'Einstellungen' nutzen** (105).
+- Für **Buchungen**, **Farben** und **Allgemein**, einschliesslich der Suche nach Kategorien und Systemeinstellungen, benötigen Sie zusätzlich **Darf Konfiguration System verwalten** (26). Ohne dieses Recht fehlen diese Bereiche in der Leiste und ihre Treffer in der Suche.
+
+Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
+
+## Wo finde ich die Einstellungen?
+
+Öffnen Sie am Computer das Zahnrad **Einstellungen**, auf dem Telefon **Mehr → Einstellungen**. Wählen Sie in der Leiste den gewünschten Eintrag:
+
+{{< bootstrap-table "table table-striped" >}}
+| Gruppe | Einträge |
+| --- | --- |
+| **Menschen** | **Personen**, **Berechtigungen** |
+| **Ressourcen** | **Ressourcen**, **Standorte**, **Catering und Services**, **Anlässe** |
+| **Regeln** | **Buchungen**, **Farben** |
+| **System** | **Allgemein** |
+{{< /bootstrap-table >}}
+
+Ein sichtbarer Eintrag allein bedeutet nicht, dass dort bereits Daten verwaltet werden können. Zeigt die Seite **Noch nicht umgesetzt**, verwenden Sie für die betreffende Verwaltung die klassische ROOMS-Oberfläche.
+
+- Unter **Buchungen → Prüfungen** verwalten Sie [Prüfregeln für Buchungen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}).
+- Unter **Farben** wählen Sie [**Buchungsfarben** oder **Ressourcenfarben**]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}).
+- Unter **Allgemein** wählen Sie eine Kategorie der Systemeinstellungen. **Aktualisieren** ist das Symbol mit dem kreisförmigen Pfeil im Inhaltskopf. Auf dem Telefon erreichen Sie es nach dem Öffnen einer Kategorie.
+
+Das persönliche **Erscheinungsbild** wählen Sie am Computer im Kontomenü über Ihr Profilbild, auf dem Telefon unter **Mehr**. Es gehört nicht zur Einstellungsleiste.
+
+## Mehr Platz durch Einklappen
+
+Mit **Leiste einklappen** neben der Überschrift **Einstellungen** reduzieren Sie die Leiste auf Symbole. Zeigen Sie auf ein Symbol oder erreichen Sie es mit der Tabulatortaste, um seinen Namen zu sehen. Mit **Leiste aufklappen** zeigen Sie die Namen und Gruppen wieder an.
+
+cordivo merkt sich diese Wahl pro Person in diesem Browser, sofern der Browser das Speichern zulässt. Die Wahl bleibt beim Wechsel zwischen Einstellungsbereichen und nach dem Neuladen erhalten; sie wird nicht auf andere Browser übertragen. Die Lupe **Einstellungen durchsuchen** klappt die Leiste auf und setzt den Cursor ins Suchfeld.
+
+## Eine Einstellung suchen
+
+{{% alert title="Offene Änderungen vor der Navigation speichern" color="warning" %}}
+Speichern Sie Änderungen unter **Allgemein** und prüfen Sie **Keine ungespeicherten Änderungen**, bevor Sie einen anderen Bereich öffnen. Auf einem schmalen Bildschirm führt auch das Öffnen der Suche mit **Strg + K** beziehungsweise **Cmd + K** zur Einstellungsübersicht. Ungespeicherte Eingaben können dabei verloren gehen. Für die automatisch speichernden Farb- und Prüfregeln warten Sie auf **Gespeichert** und beachten die Hinweise auf der jeweiligen Anleitungsseite.
+{{% /alert %}}
+
+1. Klicken Sie in der aufgeklappten Leiste auf **Einstellungen durchsuchen**. Bei eingeklappter Leiste verwenden Sie die Lupe. Alternativ drücken Sie innerhalb der Einstellungen **Strg + K**, auf dem Mac **Cmd + K**.
+2. Geben Sie einen Suchbegriff ein, beispielsweise `smtp`. Die Treffer ersetzen die Gruppen und sind nach **Bereiche**, **Kategorien** und **Systemeinstellungen** gegliedert. Die Suche berücksichtigt Namen und Beschreibungen; bei Systemeinstellungen auch den Kategorienamen. Gross- und Kleinschreibung wird nicht unterschieden.
+3. Öffnen Sie einen Treffer mit einem Klick oder wählen Sie ihn im Suchfeld mit den Pfeiltasten und Enter. Eine gefundene Systemeinstellung öffnet sich in ihrer Kategorie und wird hervorgehoben. Nach dem Öffnen ist das Suchfeld leer.
+
+**Nichts gefunden für «…»** bedeutet, dass der Suchbegriff keinen passenden Treffer in der verfügbaren Auswahl ergibt. Verkürzen oder ändern Sie den Begriff. Mit **Escape** im Suchfeld oder bei einem fokussierten Treffer leeren Sie die Suche und zeigen die Gruppen wieder an.
+
+## Auf dem Telefon oder in einem schmalen Fenster navigieren
+
+Bei wenig Bildschirmbreite zeigt cordivo die Einstellungsleiste als eigene Seite; sie lässt sich dort nicht einklappen. Nach dem Öffnen eines Eintrags sehen Sie dessen Seite statt der Leiste. Bei **Allgemein** öffnen Sie zuerst eine Kategorie; **Buchungen** und **Farben** haben eine zusätzliche Bereichsauswahl.
+
+Verwenden Sie den Zurück-Pfeil mit dem Namen des übergeordneten Bereichs, um zur Kategorie- oder Bereichsauswahl zurückzukehren. Von dort führt **Einstellungen** zurück zur gruppierten Leiste. **Strg + K** beziehungsweise **Cmd + K** öffnet auf einem schmalen Einstellungsbildschirm die Leiste und fokussiert die Suche. Eine am Computer eingeklappte Leiste verhindert die Navigation auf dem Telefon nicht.
