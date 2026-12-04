@@ -23,7 +23,7 @@ Sie sind in cordivo angemeldet und besitzen beide globalen Rechte:
 | --- | --- |
 | **Für** | **Alle Ressourcen** oder **Ausgewählte Ressourcen und Standorte**. Ein ausgewählter Standort schliesst seine Unterstandorte ein. |
 | **beim** | **Anlegen**, **Ändern** oder beide Vorgänge. Eine Regel nur für **Anlegen** verhindert nicht das Ändern einer vorhandenen Buchung. |
-| **durch** / **Wer speichert** | **Alle Benutzer**, **Nur bestimmte Gruppen** oder **Alle ausser bestimmten Gruppen**. Massgebend sind die aktuellen Gruppen der Person, die speichert, auch wenn sie für jemand anderen bucht. Nicht die organisierende Person entscheidet über diese Auswahl. |
+| **durch** / **Wer handelt** | **Alle Benutzer**, **Nur bestimmte Gruppen** oder **Alle ausser bestimmten Gruppen**. Massgebend sind die aktuellen Gruppen der Person, die speichert, auch wenn sie für jemand anderen bucht. Nicht die organisierende Person entscheidet über diese Auswahl. |
 {{< /bootstrap-table >}}
 
 Die Prüfungen beziehen sich auf die **Hauptbuchung**. Mitgebuchte Teilräume, Zusatzressourcen und Leistungen werden nicht unabhängig anhand dieser Prüfregeln geprüft. Andere Buchungsregeln und Berechtigungen gelten weiterhin. Diese Anleitung beschreibt Buchungen in cordivo; leiten Sie daraus keine gleichartige Durchsetzung in der klassischen Oberfläche, in Outlook oder in Importen ab.
@@ -37,15 +37,17 @@ Vollständige Änderungen werden automatisch gespeichert. Neue Regeln sind zunä
 {{% /alert %}}
 
 1. Wählen Sie **Regel hinzufügen** und schalten Sie die neue Regel auf **Inaktiv**.
-2. Geben Sie einen aussagekräftigen **Namen** ein. Legen Sie Ressourcen, Vorgänge und die Gruppen der speichernden Person fest.
+2. Geben Sie einen aussagekräftigen **Titel** ein. Legen Sie Ressourcen, Vorgänge und die Gruppen der speichernden Person fest.
 3. Wählen Sie unter **Wenn** ein Bedingungsfeld, den Vergleich und die nötigen Vergleichswerte. Mit **und** müssen Bedingungen gemeinsam zutreffen; **oder** beginnt eine alternative Gruppe. Eine vollständig erfüllte Gruppe genügt.
-4. Erfassen Sie unter **Meldung** den Grund der Ablehnung und eine mögliche Korrektur. Optional können Sie unter **Feld markieren** den **Titel** hervorheben.
+4. Erfassen Sie unter **Meldung** den Grund der Ablehnung und eine mögliche Korrektur. Optional können Sie unter **Feld markieren** den **Titel** oder **Kostenträger** hervorheben.
 5. Warten Sie auf **Gespeichert**. Vervollständigen oder korrigieren Sie Eingaben mit einer Fehlermeldung. Bei Speicherfehlern und Konflikten gelten dieselben [Speicherstatus und Aktionen wie für Farbregeln]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#speicherstatus-und-konflikte" >}}).
 6. Aktivieren Sie die geprüfte Regel und warten Sie erneut auf **Gespeichert**. Kontrollieren Sie mit abgestimmten Testfällen eine passende und eine nicht passende Buchung sowie die vorgesehenen Benutzergruppen. Eine erlaubte Testbuchung wird beim Abschluss tatsächlich gespeichert.
 
 ### Bedingungen und Vergleiche
 
 Neben **Buchungsstatus**, **Buchungsherkunft**, **Buchungsklassifikation**, **Abgleich** und verfügbaren Ressourcengliederungen stehen folgende Felder zur Verfügung:
+
+Aktive [eigene Buchungsfelder]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) finden Sie unter **Felder der Buchung**. Die angebotenen Vergleiche passen zum Typ, beispielsweise **Ja** / **Nein**, Textvergleiche oder Zahlen- und Datumsbereiche. Die Prüfungen sehen die Werte nach einer passenden [Wertregel]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#werte-vorbelegen-oder-ableiten" >}}) und den resultierenden Buchungsstatus. Eine Ableitung oder eine Regel zum provisorischen Status kann deshalb das Prüfergebnis beeinflussen.
 
 {{< bootstrap-table "table table-striped" >}}
 | Feld | Bedeutung und Vergleiche |
@@ -78,6 +80,8 @@ Beim Speichern werden die geltenden Regeln erneut geprüft. Auch eine zunächst 
 ## Deaktivieren oder löschen
 
 **Inaktiv** erhält die Regel und setzt ihre Wirkung aus. Warten Sie nach dem Umschalten auf den gespeicherten Stand.
+
+Beachten Sie die Kennzeichnung **Ersetzt altes Plugin**: Das Ausschalten kann die im Hinweis genannten Buchungsaktionen sperren. Stimmen Sie Änderungen an solchen Regeln mit Ihrer ROOMS-Betreuung ab. Die [Anleitung zu Buchungsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#deaktivieren-und-löschen" >}}) erläutert diese Warnung.
 
 **Regel löschen** an der Regel entfernt sie ohne zusätzliche Rückfrage. Die anschliessende Meldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit wird der zuletzt gespeicherte Stand einschliesslich **Aktiv/Inaktiv** wiederhergestellt, nicht der ungespeicherte Entwurf. Prüfen Sie danach Speicherstatus, Aktivierung und Position. Ein nie gespeicherter Entwurf lässt sich so nicht wiederherstellen.
 

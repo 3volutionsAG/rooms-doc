@@ -57,13 +57,17 @@ Ein synchronisierter Raum kann Serien verbieten, nur bis zu einem bestimmten Tag
 
 | Auswahl | Wirkung |
 | --- | --- |
-| **Nur dieser Termin** | Ändert nur die geöffnete Buchung. Andere Termine bleiben unverändert. Auch Verschieben im Kalender und die einzelnen Check-in-, Bestätigungs- oder No-show-Aktionen erweitern den Umfang nicht automatisch. |
+| **Nur dieser Termin** | Ändert die geöffnete Buchung. Ausnahme: Als serienweit gekennzeichnete eigene Felder können auch folgende, noch nicht begonnene Termine ändern; siehe den Hinweis unten. Verschieben im Kalender und die einzelnen Check-in-, Bestätigungs- oder No-show-Aktionen erweitern den Umfang nicht automatisch. |
 | **Dieser und alle folgenden** | Bezieht den geöffneten Termin und die danach liegenden Termine ein. Vorherige Termine bleiben unverändert. Beginnen Sie beim ersten Termin, um die Serie ab ihrem Anfang zu ändern. |
 
 1. Wählen Sie den Umfang, bevor Sie die Änderung abschliessen. Prüfen Sie Datum und Raum des geöffneten Termins.
 2. Ändern Sie die gewünschten Angaben. Unter **Termine, die mitgehen** prüfen Sie die einbezogenen Termine. Mit **Auswahl ändern** kontrollieren Sie die Monate und die einzelnen Häkchen. Abweichende Termine sind zunächst ausgenommen; beziehen Sie sie nur bewusst ein. Gesperrte, nicht erlaubte oder gerade anderweitig bearbeitete Termine können nicht mitgehen.
 3. Prüfen Sie vor dem Speichern die angekündigten Folgen: neue Status beziehungsweise Bestätigungen, entfallende Leistungen, Kosten, Annullierungen und Outlook-Einladungen. Raum und Zeit werden nicht allein durch die Übernahme anderer Angaben bei allen abweichenden Terminen vereinheitlicht.
 4. Prüfen Sie die Aktion, beispielsweise **… Termine speichern** oder **Ab … neu anlegen**, und führen Sie sie erst danach aus. Kontrollieren Sie die Erfolgsmeldung, ausgelassene Termine und die gespeicherte Auswahl. Ein Teilerfolg ist keine Bestätigung jeder vorgesehenen Änderung.
+
+{{% alert title="Eigene Felder mit Wirkung auf folgende Termine" color="warning" %}}
+Die Administration kann für ein [eigenes Buchungsfeld]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) **Gilt für die ganze Serie** festlegen. Ändern Sie dessen Wert, gilt die Änderung auch bei **Nur dieser Termin** für folgende, noch nicht begonnene Termine. Unverändert gelassene Felder behalten dort ihre eigenen Werte. Prüfen Sie den Hinweis am Feld und die gespeicherten Folgetermine.
+{{% /alert %}}
 
 **Anlass- und Lektionsbuchungen:** Ab einem damit verknüpften Termin ist **Dieser und alle folgenden** ausgeschlossen. Verknüpfte folgende Termine können auch bei einem anderen Starttermin nicht mitgehen. Bearbeiten Sie die einzelne Buchung im erlaubten Umfang; für die gemeinsame Änderung verwenden Sie die klassische ROOMS-Oberfläche. Beim Annullieren gelten stattdessen die Rechte je Termin, einschliesslich der zusätzlichen Rechte für importierte Lektionen; siehe [Anlass- und Lektionsbuchungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#eine-buchung-eines-anlasses-oder-einer-lektion-bearbeiten" >}}).
 

@@ -7,7 +7,7 @@ description: 'In cordivo freie Zeitfenster finden, Buchungen verwalten und Ansic
 
 Die separate Weboberfläche cordivo ist auch unter dem Namen PlaceMe bekannt. Unter **Buchen** suchen Sie Ressourcen und freie Zeitfenster, unter **Übersichten** verwalten Sie vorhandene Buchungen. Die Suche und die gespeicherten Listen in der klassischen ROOMS-Oberfläche sind davon getrennt.
 
-Administratoren verwalten unter **Einstellungen → Farben** die [Buchungs- und Ressourcenfarben]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}). Die Farbregeln gelten auch für die klassische ROOMS-Oberfläche. Unter **Einstellungen → Buchungen → Prüfungen** richten Sie [Prüfregeln zur Ablehnung von Buchungen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) ein. Dafür sind zusätzliche Einstellungs- und Konfigurationsrechte erforderlich.
+Administratoren verwalten unter **Einstellungen → Farben** die [Buchungs- und Ressourcenfarben]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}). Die Farbregeln gelten auch für die klassische ROOMS-Oberfläche. Unter **Einstellungen → Buchungen** richten Sie [eigene Felder]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}), [Prüfungen]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) und [Vorgaben für Werte, Status, Aktionen, Mails und Beenden]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md" >}}) ein. Dafür sind zusätzliche Einstellungs- und Konfigurationsrechte erforderlich.
 
 ## Voraussetzung
 
@@ -236,6 +236,8 @@ Die Anzeige berücksichtigt Vor- und Nachlaufzeiten, soweit sie für die Ressour
 
 ### Status beim Buchen wählen
 
+Konfigurierte [Statusregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#status-und-aktionen-begrenzen" >}}) können das Angebot anhand der eingegebenen Werte einschränken oder die Buchung provisorisch setzen. Prüfen Sie die Buchungsaktion nach Änderungen eigener Felder erneut. Wenn die Status nicht geladen werden können, verwenden Sie **Neu laden**; ein früher sichtbarer Status garantiert keinen erfolgreichen Abschluss.
+
 Die Buchungsaktion zeigt den gewählten Anfangsstatus: **Definitiv buchen**, **Provisorisch buchen**, **Unverbindlich buchen** oder bei einem eigenen Statusnamen **Buchen als «[Statusname]»**. Ohne eigene Wahl wird zuerst ein erlaubter definitiver, sonst ein provisorischer, sonst ein temporärer Status vorgeschlagen. Innerhalb derselben Art gilt der erste angebotene Status.
 
 Sind mehrere Status erlaubt, öffnet der Pfeil neben der Aktion das Menü **Buchen als** – in der Kalenderzeile, auf der vollständigen Seite und auf dem Telefon. Fehlen in der Kalenderzeile Pflichtangaben, führt dort zunächst **Weiter zu den Pflichtangaben** auf die vollständige Seite. Das Menü enthält die für Ihre Person, Ressource und Buchungszeit erlaubten Anfangsstatus in der Workflow-Reihenfolge. Wählen Sie einen Eintrag und prüfen Sie die geänderte Buchungsaktion. Die Auswahl allein bucht noch nicht. Bei genau einem Status fehlt der Pfeil; ohne erlaubten Status ist Buchen gesperrt. Prüfen Sie dann Zeitraum und Ressource.
@@ -330,11 +332,13 @@ Die gespeicherte Buchung unterscheidet:
 
 #### Dienstleister über den Bestellstand informieren
 
-Bei eingerichteten Dienstleisterbenachrichtigungen berücksichtigt cordivo je Angebotszone die genehmigten Positionen einer definitiven Buchung und die bereits zum Versand verarbeiteten Bestellnachrichten:
+Bei eingerichteten Dienstleisterbenachrichtigungen berücksichtigt cordivo je Angebotszone den Buchungs- und Genehmigungsstatus, die unten beschriebene Lieferanteneinstellung und die bereits zum Versand verarbeiteten Bestellnachrichten:
 
 - Liegt für die Zone noch keine entsprechend verarbeitete Bestellung vor, wird eine neue Bestellung angekündigt.
 - Liegt sie bereits vor, werden relevante Änderungen oder eine erneute Genehmigung als Bestelländerung angekündigt.
-- Bleibt für die Zone nichts Genehmigtes übrig, wird eine Absage veranlasst, sofern dort eine Bestellung als verarbeitet gilt. Das betrifft auch entfernte letzte Positionen, eine Annullierung oder den Wechsel von definitiv zu provisorisch. Eine noch ausstehende neue Bestellmail wird stattdessen entfernt.
+- Bleibt für die Zone keine zu meldende Bestellung übrig, wird eine Absage veranlasst, sofern dort eine Bestellung als verarbeitet gilt. Das betrifft auch entfernte letzte Positionen oder eine Annullierung. Eine noch ausstehende neue Bestellmail wird stattdessen entfernt. Ob der Wechsel von definitiv zu provisorisch eine Absage oder eine Änderung auslöst, hängt von **Lieferanten bei provisorischen Buchungen informieren** ab.
+
+Die Administration legt unter [**Einstellungen → Buchungen → Allgemein**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#allgemeine-vorgaben-für-beenden-und-bestellungen" >}}) fest, ob Lieferanten bereits über provisorische Bestellungen informiert werden. Mit dieser Einstellung können auch Bestellungen bei noch ausstehender Genehmigung gemeldet werden; ein Wechsel zurück zu provisorisch wird dann als Änderung statt als Absage behandelt. Die Einstellung ist keine Zusage einer Mail für jede einzelne Änderung.
 
 Ausstehende Nachrichten werden auf den aktuellen Bestellstand abgestimmt. Wird die Bestellung erneut genehmigt, bevor ihre Absage verarbeitet ist, wird die ausstehende Absage durch die passende Bestellnachricht ersetzt. Der Versandzeitpunkt richtet sich nach der Vorankündigungsfrist der Angebotszone; erforderlich sind die Empfängergruppe und eine passende Vorlage für die jeweilige Nachricht. Diese Beschreibung gilt für Änderungen in cordivo, nicht als Zusicherung desselben Ablaufs in der klassischen ROOMS-Oberfläche.
 
@@ -389,6 +393,8 @@ Unter **Erinnerungen** kann **Erinnerung in Outlook** angeboten werden. **Wie in
 
 ### Verfügbare Angaben und Grenzen
 
+Unter **Weitere Angaben** füllen Sie die [eigenen Buchungsfelder Ihrer Organisation]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#was-sehen-buchende" >}}) aus. Pflicht- und Formatmeldungen müssen vor dem Abschluss korrigiert werden. Ein Schloss kennzeichnet fehlende Änderungsrechte oder eine Ableitung durch Regeln. Beachten Sie den Hinweis auf die folgenden Serientermine: Bestimmte Felder wirken auch bei **Nur dieser Termin** über die geöffnete Buchung hinaus. Details, Listen, Filter und CSV-Ausgabe zeigen nur die dafür freigegebenen Felder gemäss Ihren Leserechten.
+
 Die vollständige Seite bietet Titel, Beschreibung, Datum und Uhrzeit, Personenanzahlen, eine private Kennzeichnung und Bemerkungen für Teilnehmende. Vertrauliche Bemerkungen sowie Vor- und Nachlaufzeiten sind von Ihren Rechten und der Ressource abhängig. Bei synchronisierten Ressourcen stehen keine Vor- und Nachlaufzeiten zur Eingabe zur Verfügung.
 
 Die vollständige Seite erreichen Sie aus der Kalenderzeile über **Mehr Angaben**, aus dem Panel über **Alle Angaben** beziehungsweise **Bearbeiten**. Sie bietet ausserdem **Dazu buchen**, **Catering und Services**, **Kosten**, **Erinnerungen**, **Weitere Angaben** und **Anhänge**, soweit Ihre Rechte und die Ressource diese anbieten. Über **Wiederholung** erstellen Sie mit dem entsprechenden Recht eine [Serie]({{< relref "3VROOMS-Module/PlaceMe/Serien/_index.md" >}}). Mit **Folgt** gekennzeichnete Bedienelemente sind deaktiviert.
@@ -429,7 +435,7 @@ Eine gemeinsame Serienänderung über **Dieser und alle folgenden** ist ab einer
 
 Öffnen Sie den gewünschten Termin wie eine Einzelbuchung. Bei einer ROOMS-Serie zeigt das Panel die Wiederholung und **Alle Termine**. Auf der vollständigen Bearbeitungsseite ist **Nur dieser Termin** die Vorgabe. Prüfen Sie diese Auswahl und das gespeicherte Datum vor dem Ändern. Für mehrere Termine verwenden Sie bewusst **Dieser und alle folgenden** gemäss [Serien buchen und verwalten]({{< relref "3VROOMS-Module/PlaceMe/Serien/_index.md" >}}). Bei einzeln übernommenen Terminen einer Outlook-Serie kann stattdessen nur **Termin einer Serie** mit einem Hinweis auf die Einzeltermin-Bearbeitung erscheinen.
 
-Mit **Nur dieser Termin** ändern Sie nur die geöffnete Buchung. Verschieben im Kalender, Einchecken, Freigeben, Terminieren, Bestätigen, Ablehnen und No-show gelten ebenfalls jeweils nur für den betreffenden Termin. Es gelten dieselben aktionsbezogenen Rechte, Zeitfenster und weiteren Buchungsregeln wie bei Einzelbuchungen. Zum Annullieren öffnet **Weitere Aktionen → Annullieren …** bei einer ROOMS-Serie die Auswahl **Was annullieren?**; wählen Sie dort ausdrücklich **Nur diesen Termin**. Fehlen die vollständigen Serieninformationen, kann das Menü weiterhin **Termin annullieren** anbieten. Prüfen Sie Umfang, Gebühren, Bestellungen und Zusatzressourcen vor der abschliessenden Bestätigung.
+Mit **Nur dieser Termin** ändern Sie die geöffnete Buchung; als serienweit gekennzeichnete eigene Felder können zusätzlich folgende, noch nicht begonnene Termine ändern. Prüfen Sie den Hinweis am Feld. Verschieben im Kalender, Einchecken, Freigeben, Terminieren, Bestätigen, Ablehnen und No-show gelten jeweils nur für den betreffenden Termin. Es gelten dieselben aktionsbezogenen Rechte, Zeitfenster und weiteren Buchungsregeln wie bei Einzelbuchungen. Zum Annullieren öffnet **Weitere Aktionen → Annullieren …** bei einer ROOMS-Serie die Auswahl **Was annullieren?**; wählen Sie dort ausdrücklich **Nur diesen Termin**. Fehlen die vollständigen Serieninformationen, kann das Menü weiterhin **Termin annullieren** anbieten. Prüfen Sie Umfang, Gebühren, Bestellungen und Zusatzressourcen vor der abschliessenden Bestätigung.
 
 Bei einer mit Outlook verknüpften ROOMS-Serie ist **Organisierende Person** gesperrt, auch bei einem Raumwechsel. Meldet die Zeitprüfung **Am … ist schon ein Termin dieser Serie.**, wählen Sie einen anderen Tag. Bei Organisierenden mit gültiger Exchange-Konfiguration darf die ROOMS-Serie höchstens einen aktiven Termin pro UTC-Kalendertag enthalten. Beim abgewiesenen Ziehen springt der Termin an seine gespeicherte Position zurück. Werden gerade Änderungen aus Outlook für einen Termin der ROOMS-Serie übernommen, warten Sie deren Abschluss vor Feldänderungen, Freigeben oder Terminieren ab.
 
@@ -487,28 +493,30 @@ Wählen Sie **Einchecken**. Danach zeigt die Maske **Eingecheckt** an. Im Schedu
 
 ### Freigeben oder terminieren
 
-Beide Aktionen ändern das Ende der Buchung und beenden die automatische Verlängerung. Der Unterschied betrifft die Nachlaufzeit:
+Die Aktionen ändern je nach Zeitpunkt das Buchungsende oder die verbleibende Nachlaufzeit und beenden die automatische Verlängerung. Prüfen Sie besonders die Wirkung auf den Nachlauf:
 
 | Aktion | Wirkung | Zeitfenster |
 | --- | --- | --- |
 | **Freigeben** | Die Nachlaufzeit entfällt. Die Ressource wird ab dem neuen Ende frei. | Ab Buchungsbeginn bis zum Ende der Nachlaufzeit. Nicht während der Vorlaufzeit. |
-| **Terminieren** | Die Nachlaufzeit bleibt im bisherigen Umfang reserviert und folgt auf das neue Ende. | Zwischen Buchungsbeginn und Buchungsende. |
+| **Beenden** (Terminieren) | Während der Buchung bleibt die Nachlaufzeit reserviert und folgt auf das neue Ende. Im Vor- oder Nachlauf gelten die unten beschriebenen Wirkungen. | Gemäss Einstellung **Beenden**: zwischen Buchungsbeginn und Buchungsende oder auch im Vor- und Nachlauf. |
+
+Die Administration legt dieses Zeitfenster unter [**Einstellungen → Buchungen → Allgemein**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#allgemeine-vorgaben-für-beenden-und-bestellungen" >}}) fest. **Beenden im Vorlauf** bedeutet: Die Buchung findet nicht statt, der Raum wird ab jetzt ohne Nachlauf frei. Im Nachlauf bleiben Beginn und Ende der eigentlichen Buchung unverändert; nur der Nachlauf wird beendet. Prüfen Sie den angezeigten Umfang, auch für mitgebuchte Ressourcen. Konfigurierte Regeln können Freigeben oder Beenden zusätzlich sperren und erteilen keine weiteren Rechte.
 
 Für jede Freigabe benötigen Sie das globale Recht **Darf Reservationen freigeben (eigene)** (ID 90). Für eine fremde Buchung benötigen Sie zusätzlich **Darf Reservationen freigeben (fremde)** (ID 91) auf der Ressource. Entsprechend erfordert jede Terminierung **Darf Reservationen terminieren (eigene)** (ID 49), bei fremden Buchungen zusätzlich **Darf Reservationen terminieren (fremde)** (ID 50). Bei einer fremden privaten Buchung ist zum Terminieren auch **Darf Reservationen für Dritte buchen (privat)** (ID 73) erforderlich. Als eigene Buchung gilt hier eine Buchung, bei der Sie erstellende, organisierende oder verantwortliche Person beziehungsweise deren Stellvertretung sind.
 
-1. Wählen Sie **Freigeben** oder **Terminieren**.
+1. Wählen Sie **Freigeben** oder **Beenden**.
 2. Prüfen Sie die Buchung und die angezeigte Wirkung auf die Nachlaufzeit.
-3. Falls **Endet um** angeboten wird, lassen Sie das Feld für ein sofortiges Ende leer oder wählen Sie eine Uhrzeit. Dafür ist zusätzlich **Darf Reservationen freigeben mit Zeitpunkt** (ID 131) beziehungsweise **Darf Reservationen terminieren mit Zeitpunkt** (ID 130) erforderlich. Die Uhrzeit bezieht sich auf die Zeitzone der Buchungsmaske und ihr nächstes Vorkommen ab jetzt, gegebenenfalls nach Mitternacht. Sie muss innerhalb des verbleibenden Buchungszeitraums liegen. Während der Nachlaufzeit kann nur sofort freigegeben werden.
-4. Bestätigen Sie **Freigeben** oder **Terminieren** und prüfen Sie das neue Ende. Mit **Abbrechen** schliessen Sie die Rückfrage ohne diese Aktion.
+3. Falls **Endet um** angeboten wird, lassen Sie das Feld für ein sofortiges Ende leer oder wählen Sie eine Uhrzeit. Dafür ist zusätzlich **Darf Reservationen freigeben mit Zeitpunkt** (ID 131) beziehungsweise **Darf Reservationen terminieren mit Zeitpunkt** (ID 130) erforderlich. Die Uhrzeit bezieht sich auf die Zeitzone der Buchungsmaske und ihr nächstes Vorkommen ab jetzt, gegebenenfalls nach Mitternacht. Sie muss im zulässigen verbleibenden Zeitfenster liegen. Beim Beenden im Nachlauf kann sie bis zum verbleibenden Nachlauf reichen. Beim Beenden im Vorlauf wird keine Zeitauswahl angeboten; beim Freigeben im Nachlauf ist nur die sofortige Freigabe möglich.
+4. Bestätigen Sie **Freigeben** oder **Beenden** und prüfen Sie das neue Ende beziehungsweise Nachlaufende. Mit **Abbrechen** schliessen Sie die Rückfrage ohne diese Aktion.
 
-Das Ende wird auf die nächste volle Minute aufgerundet. Die Buchung bleibt bestehen und die Preise werden neu berechnet. Das ist keine Annullierung. Falls gerade Änderungen aus Outlook übernommen werden, warten Sie deren Abschluss ab und versuchen Sie die Aktion danach erneut.
+Der Zeitpunkt der Beendigung wird auf die nächste volle Minute aufgerundet. Die Buchung bleibt bestehen und die Preise werden neu berechnet. Das ist keine Annullierung. Falls gerade Änderungen aus Outlook übernommen werden, warten Sie deren Abschluss ab und versuchen Sie die Aktion danach erneut.
 
 ### Als No-show markieren
 
 Verwenden Sie **No-show**, wenn eine Buchung nicht wahrgenommen wird. Sie benötigen **Darf Reservationen als No Show kennzeichnen** (ID 120) auf der Ressource, nicht die Annullierungsrechte. Auf Ihrer eigenen persönlichen Ressource können Sie keine Buchung als No-show markieren. Bereits markierte Buchungen können nicht erneut markiert werden.
 
 {{% alert title="No-show annulliert die Buchung" color="warning" %}}
-Die Aktion setzt nicht nur eine Kennzeichnung. Sie annulliert die Buchung, gibt die Ressource frei und berechnet die geltenden Annullierungsgebühren. Prüfen Sie die Buchung vor der Bestätigung. Verwenden Sie zum vorzeitigen Beenden einer tatsächlich genutzten Buchung **Freigeben** oder **Terminieren**.
+Die Aktion setzt nicht nur eine Kennzeichnung. Sie annulliert die Buchung, gibt die Ressource frei und berechnet die geltenden Annullierungsgebühren. Prüfen Sie die Buchung vor der Bestätigung. Verwenden Sie zum vorzeitigen Beenden einer tatsächlich genutzten Buchung **Freigeben** oder **Beenden**.
 {{% /alert %}}
 
 Wählen Sie **Weitere Aktionen → No-show**, prüfen Sie die Rückfrage und bestätigen Sie **Als No-show markieren**. **Behalten** schliesst die Rückfrage ohne Annullierung. Danach zeigt die Maske den annullierten Status und **No-show**. Die annullierte Buchung belegt die Ressource im Scheduling-Kalender nicht mehr.
