@@ -11,7 +11,7 @@ In cordivo öffnen Sie Ihr eigenes Profil und die Personenverwaltung auf derselb
 
 Öffnen Sie am Computer das Kontomenü über Ihr Profilbild und wählen Sie **Profil**. Auf dem Telefon wählen Sie **Mehr → Profil**. Es öffnet sich **Dein Profil**. Für die eigenen Angaben einer aktiven Person sind weder ein Personenverwaltungsrecht noch das Einstellungsrecht erforderlich.
 
-Nicht bearbeitbare, ausgefüllte Angaben stehen unter **Ändert die Administration**, auf breiten Bildschirmen rechts, sonst unter dem Formular. Dazu gehören je nach Rechten beispielsweise Organisation und Standardkostenträger. Dort sehen Sie auch Ihre Gruppen; sie lassen sich auf dieser Seite nicht ändern. Die Art des Outlook-Abgleichs und die Exchange-Adressen werden im eigenen Profil nicht als Eingabefelder angeboten.
+Nicht bearbeitbare, ausgefüllte Angaben stehen unter **Ändert die Administration**, auf breiten Bildschirmen rechts, sonst unter dem Formular. Dazu gehören je nach Rechten beispielsweise Organisation und Standardkostenträger. Dort sehen Sie auch Ihre Gruppen; sie lassen sich auf dieser Seite nicht ändern. Für **Abgleich** und die dazugehörige Exchange-Adresse benötigen Sie auch im eigenen Profil das passende Personenänderungsrecht; siehe **Kalender und Outlook** weiter unten.
 
 Die E-Mail-Adresse ist im eigenen Profil bearbeitbar. Übernimmt Ihre Organisation Name und E-Mail-Adresse bei der Anmeldung aus einem Verzeichnis, kann die nächste Anmeldung eine eigene Änderung ersetzen. Lassen Sie in diesem Fall die zugrunde liegenden Kontodaten durch Ihre Administration ändern.
 
@@ -75,11 +75,15 @@ Diese persönlichen Angaben werden auch von der klassischen ROOMS-Oberfläche ve
 
 ### Kalender und Outlook
 
+Mit dem passenden Personenänderungsrecht wählen Sie unter **Abgleich** die Art des Outlook-Abgleichs und ergänzen bei einer Exchange-Anbindung über EWS die dazugehörige Adresse. Das gilt auch für die eigene Person, sowohl unter **Profil** als auch unter **Einstellungen → Personen**. Für aktive interne Personen ist **Darf Personen editieren (intern)** (63), für aktive externe Personen **Darf Personen editieren (extern)** (64) erforderlich. Die Berechtigung, die eigenen allgemeinen Profilangaben zu ändern, genügt dafür nicht. Speichern Sie die Auswahl ausdrücklich.
+
 Bei eingerichtetem Abgleich erscheinen **Eigene Buchungen in Outlook eintragen** und **Mail an mich, wenn der Abgleich nicht klappt**; bei einer anderen Person sind die Beschriftungen entsprechend angepasst. Unter **Mitteilungen** legt **In Outlook** die Auswahl je Ressourcenart fest. Ohne Abgleich fehlen diese Outlook-Schalter. Die Einrichtung ist unter [Synchronisation auf einer Person aktivieren]({{< relref "Betrieb/Synchronisation/Rooms/SyncAufPersonAktivieren/_index.md" >}}) beschrieben.
 
-Bei Microsoft 365 zeigt die Verbindungskarte den Verbindungsstand. Verlangt Ihre Organisation eine persönliche Freigabe, können Sie im eigenen Profil **Verbinden** wählen und die Anmeldung beziehungsweise Freigabe bei Microsoft abschliessen. **Trennen** beendet diese persönliche Verbindung unmittelbar; dafür müssen Sie nicht erst **Speichern** wählen. Ohne Verbindung fehlt der benötigte Kalenderzugriff. Trennen Sie nur bewusst und prüfen Sie danach den Verbindungsstand.
+Bei Microsoft 365 bezieht sich die Verbindungskarte auf den gespeicherten Abgleich, nicht auf eine noch ungespeicherte Auswahl. Verlangt Ihre Organisation eine persönliche Freigabe, speichern Sie zuerst alle offenen Änderungen und warten Sie, bis der Speichervorgang abgeschlossen ist. Ist die persönliche Verbindung noch nicht hergestellt, erscheint **Verbinden** erst, wenn keine Änderung offen ist und kein Speichervorgang läuft; bis dahin fordert die Karte zum Speichern auf. Wählen Sie anschliessend im eigenen Profil **Verbinden** und schliessen Sie die Anmeldung beziehungsweise Freigabe bei Microsoft ab. Die Aktion führt aus cordivo zu Microsoft.
 
-Verwaltet die Organisation den Zugriff zentral, steht die persönliche Verbindungsaktion nicht zur Verfügung. Bei **Nicht mit Microsoft 365 verbunden** wenden Sie sich dann an die Administration. Die Karte ist kein Nachweis, dass jede einzelne Buchung bereits erfolgreich abgeglichen wurde; prüfen Sie dafür den [Abgleichstand der Buchung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#kalender-abgleich-prüfen-und-anstossen" >}}).
+**Trennen** beendet diese persönliche Verbindung unmittelbar; dafür müssen Sie nicht erst **Speichern** wählen. Ohne Verbindung fehlt der benötigte Kalenderzugriff. Trennen Sie nur bewusst und prüfen Sie danach den Verbindungsstand.
+
+Verwaltet die Organisation den Zugriff zentral, steht die persönliche Verbindungsaktion nicht zur Verfügung. Bei **Nicht mit Microsoft 365 verbunden** prüft die berechtigte Administration, ob die Microsoft-365-Freigabe das betroffene Postfach einschliesst. Ohne die entsprechenden Berechtigungen wenden Sie sich an die Administration. Die Karte ist kein Nachweis, dass jede einzelne Buchung bereits erfolgreich abgeglichen wurde; prüfen Sie dafür den [Abgleichstand der Buchung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#kalender-abgleich-prüfen-und-anstossen" >}}).
 
 ### Mitteilungen
 
