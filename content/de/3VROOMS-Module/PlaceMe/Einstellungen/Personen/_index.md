@@ -65,13 +65,21 @@ Bei einem Konflikt in **Mitteilungen** übernimmt **Übernehmen** die gespeicher
 | --- | --- |
 | **Person** und **Kontakt** | Unter anderem Name, Initialen, Funktion, E-Mail, Mobile und Adresse. Die Telefonnummer setzt eine Organisationszuordnung voraus. |
 | **Organisation** | Organisation, Standardkostenträger, Personalnummer und externe ID. Kostenträger mit Anteilen bleiben hier schreibgeschützt; ändern Sie die Aufteilung in der klassischen ROOMS-Oberfläche. |
-| **Buchen** | **Standardstandorte** und **Personen** als persönliche Vorgaben für **Buchen** und **Jetzt frei**. Eine eigene Suchauswahl oder gespeicherte Ansicht kann andere Kriterien vorgeben. Die Vorgaben erweitern keine Buchungsrechte. |
+| **Buchen** | **Standardstandorte** und **Personen** als persönliche Suchvorgaben, **Personenzahl aus den Teilnehmenden übernehmen** und **Dauer beim Schnellbuchen**. Eine eigene Suchauswahl oder gespeicherte Ansicht kann andere Kriterien vorgeben. Die Vorgaben erweitern keine Buchungsrechte. |
 | **Kalender und Outlook** | **Arbeitszeit** und **Wochenbeginn** für die Kalenderdarstellung sowie die zugänglichen Outlook-Einstellungen. Die Arbeitszeit wird in ganzen Stunden gewählt; **Übliche Zeit** verwendet die angezeigte Organisationsvorgabe. Sie ist keine Öffnungszeit der Ressource. |
-| **Mitteilungen** | Persönliche Mail-, Erinnerungs- und Outlook-Auswahl je buchbarer Ressourcenart. |
+| **Mitteilungen** | Persönliche Mail-, Erinnerungs- und Outlook-Auswahl je buchbarer Ressourcenart sowie **Erinnerung vor dem Ende einer Serie**. |
 | **Sprache und Region** | Sprache, Zeitzone und Format für Datum und Zeit. **Wie die Sprache** verwendet das zur Sprache passende Format. |
 {{< /bootstrap-table >}}
 
 Diese persönlichen Angaben werden auch von der klassischen ROOMS-Oberfläche verwendet. Prüfen Sie nach dem Speichern die betroffene Suche oder Kalenderansicht; ihre eigene Auswahl wird dadurch nicht pauschal zurückgesetzt.
+
+### Buchen
+
+**Personenzahl aus den Teilnehmenden übernehmen** steuert, ob das Buchungsformular beim Ändern der Teilnehmendenliste die Personenzahl anpasst. Ist die Auswahl ausgeschaltet, bleibt die Personenzahl dabei unverändert; prüfen und erfassen Sie sie selbst. Die Einstellung richtet sich nach der Person, die das Formular bedient, nicht nach einer abweichenden organisierenden Person.
+
+**Dauer beim Schnellbuchen** ist die persönliche Vorgabe für Schnellbuchungen über Türschild, Apps und Outlook-Add-in, wenn kein Ende gewählt wird. Wählen Sie eine angebotene Dauer oder **Bis zur nächsten Buchung oder Tagesende**. Die Dauerwahl unter **Jetzt frei** in cordivo ist davon unabhängig.
+
+Beide Einstellungen können Sie im eigenen Profil selbst ändern. Wählen Sie danach **Speichern** und prüfen Sie die Wirkung in einem neu geöffneten Buchungsformular.
 
 ### Kalender und Outlook
 
@@ -79,15 +87,57 @@ Mit dem passenden Personenänderungsrecht wählen Sie unter **Abgleich** die Art
 
 Bei eingerichtetem Abgleich erscheinen **Eigene Buchungen in Outlook eintragen** und **Mail an mich, wenn der Abgleich nicht klappt**; bei einer anderen Person sind die Beschriftungen entsprechend angepasst. Unter **Mitteilungen** legt **In Outlook** die Auswahl je Ressourcenart fest. Ohne Abgleich fehlen diese Outlook-Schalter. Die Einrichtung ist unter [Synchronisation auf einer Person aktivieren]({{< relref "Betrieb/Synchronisation/Rooms/SyncAufPersonAktivieren/_index.md" >}}) beschrieben.
 
+#### Bei einem Konflikt in Outlook
+
+Diese Auswahl erscheint bei eingerichtetem Abgleich. Sie legt fest, was geschieht, wenn ROOMS eine Änderung aus Outlook nicht übernehmen kann, etwa weil der Raum zur neuen Zeit besetzt ist:
+
+- **Outlook auf den Stand von Cordivo zurücksetzen:** Der Termin in Outlook erhält wieder Zeit und Ort der ROOMS-Buchung.
+- **Buchung annullieren:** ROOMS annulliert die Raumbuchung und entfernt den Raum aus dem Outlook-Termin. Die Besprechung bleibt in Outlook bestehen. Die Auswahl bedeutet deshalb nicht, dass der Termin samt Teilnehmenden gelöscht wird.
+
+Zum Ändern benötigen Sie dasselbe Personenänderungsrecht wie für **Abgleich**, auch im eigenen Profil. Ohne dieses Recht ist die Einstellung nur lesbar. Speichern Sie eine Änderung bewusst; beachten Sie die [Folgen für einzelne Termine und Serien]({{< relref "Betrieb/Synchronisation/Troubleshooting/_index.md#serien-raumbuchung-und-besprechung-unterscheiden" >}}).
+
+#### Kommende Buchungen beim Wechsel eintragen
+
+**Kommende Buchungen in Exchange Online eintragen** erscheint direkt unter **Abgleich**, solange Sie den gespeicherten Modus auf **Exchange Online (EWS)** geändert, aber noch nicht gespeichert haben. Die Auswahl veranlasst das einmalige Eintragen der kommenden Buchungen in den neuen Kalender; sie ist kein dauerhaft eingeschalteter Abgleichschalter. Beim Wechsel von **Microsoft 365** ist sie eingeschaltet und gesperrt. Prüfen Sie vor einem Kalenderwechsel mit Ihrer Administration beziehungsweise dem Support die bestehende Einrichtung und speichern Sie anschliessend den Wechsel samt Auswahl.
+
+#### Microsoft 365 verbinden und trennen
+
 Bei Microsoft 365 bezieht sich die Verbindungskarte auf den gespeicherten Abgleich, nicht auf eine noch ungespeicherte Auswahl. Verlangt Ihre Organisation eine persönliche Freigabe, speichern Sie zuerst alle offenen Änderungen und warten Sie, bis der Speichervorgang abgeschlossen ist. Ist die persönliche Verbindung noch nicht hergestellt, erscheint **Verbinden** erst, wenn keine Änderung offen ist und kein Speichervorgang läuft; bis dahin fordert die Karte zum Speichern auf. Wählen Sie anschliessend im eigenen Profil **Verbinden** und schliessen Sie die Anmeldung beziehungsweise Freigabe bei Microsoft ab. Die Aktion führt aus cordivo zu Microsoft.
 
 **Trennen** beendet diese persönliche Verbindung unmittelbar; dafür müssen Sie nicht erst **Speichern** wählen. Ohne Verbindung fehlt der benötigte Kalenderzugriff. Trennen Sie nur bewusst und prüfen Sie danach den Verbindungsstand.
 
 Verwaltet die Organisation den Zugriff zentral, steht die persönliche Verbindungsaktion nicht zur Verfügung. Bei **Nicht mit Microsoft 365 verbunden** prüft die berechtigte Administration, ob die Microsoft-365-Freigabe das betroffene Postfach einschliesst. Ohne die entsprechenden Berechtigungen wenden Sie sich an die Administration. Die Karte ist kein Nachweis, dass jede einzelne Buchung bereits erfolgreich abgeglichen wurde; prüfen Sie dafür den [Abgleichstand der Buchung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#kalender-abgleich-prüfen-und-anstossen" >}}).
 
+#### Abgleich testen
+
+Mit **Abgleich testen** prüfen Sie den gespeicherten Outlook-Abgleich einer Person. Erforderlich ist das Personenänderungsrecht für **Abgleich**. Der Test erscheint bei vollständig ausgefüllter gespeicherter Konfiguration: E-Mail-Adresse und Abgleichmodus sowie bei EWS die passende Exchange-Adresse. Eine ausgefüllte Konfiguration allein beweist noch keinen Kalenderzugriff.
+
+Der Test schreibt tatsächlich in den Outlook-Kalender der Person: Er legt einen Eintrag **TEST** zehn Jahre in der Zukunft an, ändert ihn und versucht, ihn wieder zu löschen. Ändern Sie während des Tests weder E-Mail-Adresse noch Abgleichmodus oder Exchange-Adresse.
+
+1. Öffnen Sie die Person beziehungsweise Ihr **Profil** und gehen Sie zu **Kalender und Outlook**.
+2. Speichern Sie Änderungen an E-Mail-Adresse, **Abgleich** oder Exchange-Adresse und warten Sie auf den Abschluss. Bei solchen offenen Änderungen ist der Teststart gesperrt; **Speichere zuerst. Der Test prüft den gespeicherten Abgleich.** erklärt den Grund.
+3. Wählen Sie **Abgleich testen**. Die Aktion startet den Test sofort, ohne einen weiteren Klick auf **Speichern**. Während **Test läuft** können Sie keinen zweiten Test starten. Sie können die Seite verlassen und später zurückkehren; speichern Sie andere offene Formulareingaben vorher separat.
+4. Prüfen Sie das Ergebnis und alle fünf Schritte: **Einstellungen prüfen**, **Testeintrag anlegen**, **Testeintrag ändern**, **Auf die Rückmeldung von Exchange warten** und **Testeintrag löschen**. Die Prüfung kann mehrere Minuten dauern.
+
+Am Testtag zeigt die Seite Ergebnis und Schritte, später die datierte Zusammenfassung **Zuletzt getestet am …**. **Nochmals testen** beziehungsweise **Abgleich testen** startet eine neue Prüfung und ersetzt das bisherige Ergebnis. Starten Sie nach einer Änderung der Einrichtung einen neuen Test, statt sich auf ein älteres Ergebnis zu verlassen.
+
+{{< bootstrap-table "table table-striped" >}}
+| Ergebnis oder Hinweis | Was ist zu tun? |
+| --- | --- |
+| **Der Abgleich ist richtig eingerichtet.** | Alle fünf Testschritte haben geklappt. Das prüft den Zugriff und die Rückmeldung für diesen Testeintrag, nicht die Raumbuchungsregeln oder den Abgleichstand sämtlicher Buchungen. |
+| **Der Abgleich funktioniert nur in eine Richtung.** | Die Rückmeldung aus Exchange fehlt. Lassen Sie insbesondere die Erreichbarkeit von ROOMS für Exchange-Rückmeldungen und die Firewall durch die Administration prüfen. |
+| **Der Abgleich ist nicht richtig eingerichtet.** | Lesen Sie den gescheiterten Schritt und gegebenenfalls **Meldung von Exchange**. Lassen Sie Adresse, Kalenderberechtigungen, Erreichbarkeit und Abgleichdienst prüfen und testen Sie danach erneut. |
+| **Der Test liess sich nicht abschliessen.** | Bei gleichzeitig laufenden Tests ist dies noch kein Nachweis einer falschen Einrichtung. Warten Sie und testen Sie erneut, ohne parallel einen weiteren Test zu starten. |
+| **Testeintrag löschen** ist gescheitert | Prüfen Sie in Outlook den angezeigten Tag und löschen Sie einen verbliebenen Eintrag **TEST** von Hand. Prüfen Sie auch nach einem abgebrochenen Test, ob ein Testeintrag zurückgeblieben ist. |
+{{< /bootstrap-table >}}
+
+Bleibt die Anzeige unerwartet auf einem alten Ergebnis oder unvollständig stehen, laden Sie die Seite nach dem Speichern offener Eingaben neu und prüfen Sie den Stand erneut. Ziehen Sie bei wiederholtem Scheitern die Administration oder den Support bei.
+
 ### Mitteilungen
 
 Die Zeilen beziehen sich auf die Ressourcenarten, die die Person buchen darf, einschliesslich eigener Ressourcenarten. Pro Zeile wählen Sie **Mail**, **Erinnerung** mit dem gewünschten Vorlauf oder **Keine** und, bei eingerichtetem Abgleich, **In Outlook**. Speichern Sie diese Auswahl mit der Leiste am Seitenende.
+
+Mit **Erinnerung vor dem Ende einer Serie** wählen Sie, wie viele Tage vor dem Beginn der letzten Buchung eine Erinnerungsmail vorgesehen ist. **Keine** verhindert das erneute Einplanen dieser Serienende-Erinnerung. Sie können die Vorgabe im eigenen Profil selbst ändern und ausdrücklich speichern; sie ist von der Erinnerung vor einer einzelnen Buchung zu unterscheiden. Eine Profiländerung passt bereits eingeplante Erinnerungen nicht automatisch an: Eine zuvor vorgesehene Mail kann weiterhin eintreffen. Bei einer erneuten Buchungsänderung wird die Erinnerung anhand der dann geltenden Vorgabe neu geplant, sofern die Voraussetzungen der Buchung und der Benachrichtigung erfüllt sind.
 
 Die persönlichen Einstellungen ersetzen weder die eingerichteten Benachrichtigungsvorlagen noch die Voraussetzungen der jeweiligen Buchung. Eine aktivierte Mail oder Erinnerung ist keine Zustellgarantie. Bei einer nur lesbaren anderen Person kann der Abschnitt fehlen, obwohl Einstellungen gespeichert sind; lassen Sie diese bei Bedarf durch eine berechtigte Administration prüfen.
 
