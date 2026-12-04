@@ -11,7 +11,7 @@ In cordivo (PlaceMe) wählen Sie Einstellungsbereiche in einer gruppierten Leist
 
 - Sie sind in cordivo angemeldet und besitzen das globale Recht **Darf Sektion 'Einstellungen' nutzen** (105).
 - Für **Personen** benötigen Sie zusätzlich ein Personenlese-, Personenänderungs- oder Personenerstellungsrecht; die [Anleitung zu Personen und Profil]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}) nennt die einzelnen Rechte. Ohne diese Rechte fehlt der Eintrag. Das eigene **Profil** bleibt davon getrennt erreichbar.
-- Für **Buchungen**, **Farben** und **Allgemein**, einschliesslich der Suche nach Kategorien und Systemeinstellungen, benötigen Sie zusätzlich **Darf Konfiguration System verwalten** (26). Ohne dieses Recht fehlen diese Bereiche in der Leiste und ihre Treffer in der Suche.
+- Für **Buchungen**, **Farben**, **Allgemein** und **Anwendungen**, einschliesslich der Suche nach Kategorien und Systemeinstellungen, benötigen Sie zusätzlich **Darf Konfiguration System verwalten** (26). Ohne dieses Recht fehlen diese Bereiche in der Leiste und ihre Treffer in der Suche.
 
 Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
 
@@ -25,7 +25,7 @@ Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VRO
 | **Menschen** | **Personen**, **Berechtigungen** |
 | **Ressourcen** | **Ressourcen**, **Standorte**, **Catering und Services**, **Anlässe** |
 | **Regeln** | **Buchungen**, **Farben** |
-| **System** | **Allgemein** |
+| **System** | **Allgemein**, **Anwendungen** |
 {{< /bootstrap-table >}}
 
 Ein sichtbarer Eintrag allein bedeutet nicht, dass dort bereits Daten verwaltet werden können. Zeigt die Seite **Noch nicht umgesetzt**, verwenden Sie für die betreffende Verwaltung die klassische ROOMS-Oberfläche.
@@ -34,6 +34,7 @@ Ein sichtbarer Eintrag allein bedeutet nicht, dass dort bereits Daten verwaltet 
 - Unter **Buchungen → Prüfungen** verwalten Sie [Prüfregeln für Buchungen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}).
 - Unter **Farben** wählen Sie [**Buchungsfarben** oder **Ressourcenfarben**]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}).
 - Unter **Allgemein** wählen Sie eine Kategorie der Systemeinstellungen. **Aktualisieren** ist das Symbol mit dem kreisförmigen Pfeil im Inhaltskopf. Auf dem Telefon erreichen Sie es nach dem Öffnen einer Kategorie.
+- Unter **Anwendungen** verwalten Sie [Anmeldungen anderer Anwendungen, deren Rückleitungsadressen, Berechtigungen und Geheimnisse]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Anwendungen/_index.md" >}}). Änderungen an Adressen und Berechtigungen speichern Sie ausdrücklich; Erneuern und Sperren sind eigene Aktionen.
 
 Das persönliche **Erscheinungsbild** wählen Sie am Computer im Kontomenü über Ihr Profilbild, auf dem Telefon unter **Mehr**. Es gehört nicht zur Einstellungsleiste.
 
@@ -46,7 +47,7 @@ cordivo merkt sich diese Wahl pro Person in diesem Browser, sofern der Browser d
 ## Eine Einstellung suchen
 
 {{% alert title="Offene Änderungen vor der Navigation speichern" color="warning" %}}
-Speichern Sie Änderungen unter **Allgemein** und prüfen Sie **Keine ungespeicherten Änderungen**, bevor Sie einen anderen Bereich öffnen. Auf einem schmalen Bildschirm führt auch das Öffnen der Suche mit **Strg + K** beziehungsweise **Cmd + K** zur Einstellungsübersicht. Ungespeicherte Eingaben können dabei verloren gehen. Für die automatisch speichernden Farb- und Prüfregeln warten Sie auf **Gespeichert** und beachten die Hinweise auf der jeweiligen Anleitungsseite.
+Speichern Sie Änderungen unter **Allgemein** und prüfen Sie **Keine ungespeicherten Änderungen**, bevor Sie einen anderen Bereich öffnen. Speichern Sie auch offene Änderungen an Rückleitungsadressen oder Berechtigungen unter **Anwendungen**. Auf einem schmalen Bildschirm führt auch das Öffnen der Suche mit **Strg + K** beziehungsweise **Cmd + K** zur Einstellungsübersicht. Ungespeicherte Eingaben können dabei verloren gehen. Für die automatisch speichernden Farb- und Prüfregeln warten Sie auf **Gespeichert** und beachten die Hinweise auf der jeweiligen Anleitungsseite.
 {{% /alert %}}
 
 1. Klicken Sie in der aufgeklappten Leiste auf **Einstellungen durchsuchen**. Bei eingeklappter Leiste verwenden Sie die Lupe. Alternativ drücken Sie innerhalb der Einstellungen **Strg + K**, auf dem Mac **Cmd + K**.
