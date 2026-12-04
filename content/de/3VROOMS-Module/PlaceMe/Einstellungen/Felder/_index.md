@@ -2,7 +2,7 @@
 title: "Eigene Buchungsfelder verwalten"
 linkTitle: "Buchungsfelder"
 weight: 15
-description: 'Eigene Angaben für Buchungen einrichten, Sichtbarkeit und Pflichtangaben festlegen und Felder zurückziehen'
+description: 'Eigene Angaben für Buchungen einrichten, Beschriftungen übersetzen, Zugriff festlegen und Felder zurückziehen oder löschen'
 ---
 
 Eigene Felder ergänzen eine Buchung um Angaben, die Ihre Organisation benötigt. Sie bestimmen den Datentyp, die Beschriftung, die Anzeigeorte und wer einen Wert sehen oder ändern darf. Die Reihenfolge der Felder gilt auch im Formular und in den Details.
@@ -19,13 +19,15 @@ Diese Verwaltung betrifft **Buchungsfelder**, nicht zusätzliche Felder für Per
 Stimmen Sie neue Pflichtangaben, Sichtbarkeitsänderungen und Serienfelder vor dem Speichern ab. Sie können das nächste Bearbeiten vorhandener Buchungen beeinflussen. Das Speichern eines Feldes füllt bestehende Buchungen nicht nachträglich aus.
 {{% /alert %}}
 
-1. Wählen Sie **Feld hinzufügen** und erfassen Sie die **Beschriftung**.
-2. Prüfen Sie den vorgeschlagenen **Schlüssel** und wählen Sie den **Typ**. Der Schlüssel beginnt mit einem Buchstaben von A bis Z und enthält nur solche Buchstaben, Ziffern und Unterstriche, höchstens 64 Zeichen. Er muss auch gegenüber zurückgezogenen Feldern eindeutig sein; Gross- und Kleinschreibung unterscheidet keine zwei Schlüssel.
-3. Öffnen Sie mit **Weiter** das Feldpanel. Ergänzen Sie Beschriftung und Hilfetext in **DE**, **EN** und **FR**, soweit benötigt. Bei einer Auswahl erfassen Sie zuerst die Optionen.
-4. Legen Sie unter **Erscheint in** die Anzeigeorte sowie unter **Wer es sieht** und **Wer es ändert** den Zugriff fest. Prüfen Sie **Pflicht**, Formate und **Gilt für die ganze Serie**, bevor Sie speichern.
-5. Wählen Sie **Speichern** und warten Sie auf **Feld angelegt.** Prüfen Sie danach mit einer berechtigten und einer eingeschränkten Person die Anzeige und eine abgestimmte Testbuchung. Eine abgeschlossene Testbuchung wird tatsächlich gespeichert.
+1. Wählen Sie **Feld hinzufügen**. Erfassen Sie im Dialog **Neues Feld** die deutsche **Beschriftung** und wählen Sie den **Typ**.
+2. Öffnen Sie mit **Weiter** das Feldpanel. Ergänzen Sie Beschriftung und Hilfetext in **DE**, **EN** und **FR**, soweit benötigt. Bei einer Auswahl erfassen Sie zuerst die Optionen.
+3. Legen Sie unter **Erscheint in** die Anzeigeorte sowie unter **Sichtbar für** und **Bearbeitbar für** den Zugriff fest. Prüfen Sie **Pflichtfeld**, Formate und **Gilt für die ganze Serie**, bevor Sie speichern.
+4. Wählen Sie **Speichern** und warten Sie auf **Feld angelegt.**
+5. Prüfen Sie danach mit einer berechtigten und einer eingeschränkten Person die Anzeige und eine abgestimmte Testbuchung. Eine abgeschlossene Testbuchung wird tatsächlich gespeichert.
 
-**Schlüssel und Typ bleiben nach dem Speichern unveränderlich.** Beschriftungen können Sie ändern, ohne den Schlüssel zu ändern. Ein aktives Feld in Gebrauch benötigt mindestens einen Anzeigeort. Soll es nicht mehr erfasst werden, ziehen Sie es zurück statt alle Anzeigeorte zu entfernen.
+cordivo erzeugt die technische Kennung beim Speichern aus der deutschen Beschriftung und unterscheidet sie von den Kennungen vorhandener, auch zurückgezogener Felder. Sie müssen keine Kennung eingeben. Nach dem Speichern können Sie sie unter **Technische Angaben → Kennung** schreibgeschützt nachsehen, etwa für Vorlagen.
+
+**Kennung und Typ bleiben nach dem Speichern unveränderlich.** Beschriftungen können Sie ändern, ohne die Kennung zu ändern. Ein aktives Feld in Gebrauch benötigt mindestens einen Anzeigeort. Soll es nicht mehr erfasst werden, ziehen Sie es zurück statt alle Anzeigeorte zu entfernen.
 
 ## Typen und Eingabevorgaben
 
@@ -37,24 +39,26 @@ Stimmen Sie neue Pflichtangaben, Sichtbarkeitsänderungen und Serienfelder vor d
 | **Datum** | Ein Kalendertag ohne Uhrzeit. |
 | **Datum und Zeit** | Ein Zeitpunkt; beachten Sie beim Erfassen und Anzeigen die Zeitzone der Buchungsmaske. |
 | **Ja/Nein** | Eine ausdrückliche Antwort. Bei einem Pflichtfeld genügt auch **Nein**; eine unbeantwortete Angabe ist etwas anderes. |
-| **Auswahl** | Genau eine Option aus einer Liste, keine Mehrfachauswahl. Jede Option hat einen festen Schlüssel und eine Beschriftung. Bereits gespeicherte Optionen können Sie aus dem Angebot nehmen; vorhandene Werte behalten ihre Bedeutung. |
+| **Auswahl** | Genau eine Option aus einer Liste, keine Mehrfachauswahl. Jede Option hat eine Beschriftung je Sprache und eine automatisch erzeugte, feste Kennung. Bereits gespeicherte Optionen können Sie aus dem Angebot nehmen; vorhandene Werte behalten ihre Bedeutung. |
 {{< /bootstrap-table >}}
 
-Auswahloptionen erfassen Sie im Editor mit deutscher Beschriftung. Die Feldbeschriftung und der Hilfetext haben eigene Sprachregister. Engere Längen-, Muster- oder Bereichsvorgaben bereinigen vorhandene Werte nicht automatisch; prüfen Sie die Folgen für die nächste Änderung eines Werts.
+Unter **Optionen** wählen Sie **Option hinzufügen** und erfassen die deutsche Beschriftung. Mit den dortigen Registern **DE**, **EN** und **FR** übersetzen Sie die Optionen unabhängig von Feldbeschriftung und Hilfetext. Eine neue Option beginnt auf **DE**. Fehlt eine Übersetzung, zeigt cordivo die deutsche Beschriftung; im Editor steht sie als Platzhalter. Die Kennung einer neuen Option entsteht beim Speichern und bleibt auch erhalten, wenn Sie die Option aus dem Angebot nehmen.
+
+Engere Längen-, Muster- oder Bereichsvorgaben bereinigen vorhandene Werte nicht automatisch; prüfen Sie die Folgen für die nächste Änderung eines Werts.
 
 ## Anzeige und Zugriff festlegen
 
 Unter **Erscheint in** wählen Sie **Formular**, **Details**, **Liste und Spalten**, **Filter**, **Mails und Dokumente** oder **Schnittstelle**. Ein Anzeigeort allein erteilt kein Leserecht. Die Platzierung in Mails und Dokumenten stellt das Feld als Platzhalter bereit; sie fügt den Wert nicht automatisch in jede Vorlage ein.
 
-Für **Wer es sieht** stehen zur Verfügung:
+Für **Sichtbar für** stehen zur Verfügung:
 
-- **Wer die Details sieht**: wie die übrigen vollständigen Buchungsangaben.
+- **Alle, die die Details sehen**: wie die übrigen vollständigen Buchungsangaben.
 - **Alle, die Titel und Zeit sehen**: zusätzlich auch Personen ohne vollständige Details, aber nicht Personen, die nur **Belegt** sehen.
-- **Wer ein Recht hat**: wählen Sie die erforderlichen Rechte aus. Prüfen Sie besonders sorgfältig, ob damit vertrauliche Angaben sichtbar werden.
+- **Nur mit einem bestimmten Recht**: wählen Sie unter **Rechte** mindestens ein Recht aus. Prüfen Sie besonders sorgfältig, ob damit vertrauliche Angaben sichtbar werden.
 
-Für **Wer es ändert** wählen Sie **Wer die Buchung ändern darf** oder **Wer ein Recht hat**. Ein zusätzliches Feldrecht ersetzt das Änderungsrecht an der Buchung und den Zugriff auf deren vollständige Details nicht. Fehlende Rechte oder eine Ableitung durch eine [Wertregel]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#werte-vorbelegen-oder-ableiten" >}}) können den Wert schreibgeschützt lassen.
+Für **Bearbeitbar für** wählen Sie **Alle, die die Buchung bearbeiten dürfen** oder **Nur mit einem bestimmten Recht** und die zugehörigen **Rechte**. Ein zusätzliches Feldrecht ersetzt das Änderungsrecht an der Buchung und den Zugriff auf deren vollständige Details nicht. Fehlende Rechte oder eine Ableitung durch eine [Wertregel]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#werte-vorbelegen-oder-ableiten" >}}) können den Wert schreibgeschützt lassen.
 
-**Pflicht** gilt für Personen, die das Feld ändern dürfen. Soll eine Angabe nur unter bestimmten Bedingungen erforderlich sein, verwenden Sie eine [Buchungsprüfung]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}).
+**Pflichtfeld** gilt für Personen, die das Feld ändern dürfen. Soll eine Angabe nur unter bestimmten Bedingungen erforderlich sein, verwenden Sie eine [Buchungsprüfung]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}).
 
 ## Was sehen Buchende?
 
@@ -77,3 +81,25 @@ Bei **Jemand hat die Felder inzwischen geändert.** wurde Ihre Speicherung nicht
 Mit **Zurückziehen** und der anschliessenden Bestätigung entfernen Sie das Feld aus dem Formular. Es wird nicht gelöscht: Gespeicherte Werte bleiben in den dafür freigegebenen Details, Listen und Filtern gemäss den Leserechten erhalten. **Wieder aktivieren** bietet das Feld erneut an. Eine bereits gespeicherte Auswahloption nehmen Sie ebenfalls aus dem Angebot, statt ihren Schlüssel für eine andere Bedeutung wiederzuverwenden.
 
 Bei **Kommt aus einem alten Plugin** ist das Zurückziehen gesperrt. Verändern Sie solche bestehenden Vorgaben nicht als Umgehung einer Buchungssperre; stimmen Sie die Änderung mit Ihrer ROOMS-Betreuung ab. Kundenindividuelle Erweiterungen und ihre Ablösung sind nicht Teil dieser Anleitung.
+
+## Ein zurückgezogenes Feld endgültig löschen
+
+**Zurückziehen** bewahrt die Werte und erlaubt **Wieder aktivieren**. **Löschen** entfernt dagegen das Feld endgültig aus den Einstellungen. Verwenden Sie es nur für entbehrliche Felder, etwa ein unbenutztes Testfeld. Ein aktives Feld müssen Sie zuerst zurückziehen.
+
+{{% alert title="Kennungen gelöschter Felder nicht wiederverwenden" color="warning" %}}
+Nach dem Löschen ist die Kennung wieder frei. Alte Übersichtslinks oder kurz darauf in der klassischen Oberfläche gespeicherte Vorbelegungen können noch darauf verweisen. Legen Sie ein Ersatzfeld mit einer deutlich anderen deutschen Beschriftung an und prüfen Sie nach dem Speichern unter **Technische Angaben**, dass seine Kennung von der des gelöschten Feldes abweicht. Soll die Bedeutung erhalten bleiben, verwenden Sie stattdessen **Wieder aktivieren** am zurückgezogenen Feld.
+{{% /alert %}}
+
+1. Öffnen Sie das Feld unter **Zurückgezogen**. Prüfen Sie, ob Sie es endgültig entfernen oder später wieder aktivieren möchten.
+2. Wählen Sie **Löschen**. Solange Buchungen Werte enthalten oder deren Anzahl noch nicht geladen ist, bleibt die Aktion gesperrt. Bei vorhandenen Werten nennt das Panel die Anzahl der Buchungen.
+3. Prüfen Sie **Feld «…» löschen?** und bestätigen Sie nur das gewünschte Feld mit **Löschen**. **Behalten** schliesst die Rückfrage ohne Löschung.
+4. Warten Sie auf **Feld «…» gelöscht.** Das Panel schliesst sich und das Feld verschwindet aus der Liste.
+
+Das Löschen kann auch bei null aktuellen Werten abgelehnt werden. Das Panel nennt den Grund:
+
+- Ein Buchungsverlauf enthält noch einen Wert des Felds.
+- Die Konfiguration der klassischen ROOMS-Oberfläche führt das Feld noch. Klären Sie dies mit Ihrer ROOMS-Betreuung.
+- Eine Regel verwendet es.
+- Eine gespeicherte Ansicht verwendet es als Filter, Spalte oder Sortierung. Bei einer privaten Ansicht einer anderen Person bleibt deren Name verborgen; die besitzende Person muss die Verwendung dort entfernen.
+
+Entfernen Sie keine benötigten Regeln, Ansichten oder Verlaufsdaten nur, um eine Löschung zu erzwingen. Lassen Sie das Feld im Zweifel zurückgezogen. Bei einer zwischenzeitlichen Änderung prüfen Sie den aktuellen Stand, bevor Sie die Aktion erneut ausführen.
