@@ -10,6 +10,7 @@ In cordivo (PlaceMe) wählen Sie Einstellungsbereiche in einer gruppierten Leist
 ## Voraussetzung
 
 - Sie sind in cordivo angemeldet und besitzen das globale Recht **Darf Sektion 'Einstellungen' nutzen** (105).
+- Für **Personen** benötigen Sie zusätzlich ein Personenlese-, Personenänderungs- oder Personenerstellungsrecht; die [Anleitung zu Personen und Profil]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}) nennt die einzelnen Rechte. Ohne diese Rechte fehlt der Eintrag. Das eigene **Profil** bleibt davon getrennt erreichbar.
 - Für **Buchungen**, **Farben** und **Allgemein**, einschliesslich der Suche nach Kategorien und Systemeinstellungen, benötigen Sie zusätzlich **Darf Konfiguration System verwalten** (26). Ohne dieses Recht fehlen diese Bereiche in der Leiste und ihre Treffer in der Suche.
 
 Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
@@ -29,6 +30,7 @@ Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VRO
 
 Ein sichtbarer Eintrag allein bedeutet nicht, dass dort bereits Daten verwaltet werden können. Zeigt die Seite **Noch nicht umgesetzt**, verwenden Sie für die betreffende Verwaltung die klassische ROOMS-Oberfläche.
 
+- Unter **Personen** suchen und verwalten Sie [Personen und deren persönliche Vorgaben]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}). Änderungen speichern Sie ausdrücklich mit **Speichern** am Seitenende. Ihr eigenes **Profil** öffnen Sie im Kontomenü, auf dem Telefon unter **Mehr → Profil**.
 - Unter **Buchungen → Prüfungen** verwalten Sie [Prüfregeln für Buchungen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}).
 - Unter **Farben** wählen Sie [**Buchungsfarben** oder **Ressourcenfarben**]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}).
 - Unter **Allgemein** wählen Sie eine Kategorie der Systemeinstellungen. **Aktualisieren** ist das Symbol mit dem kreisförmigen Pfeil im Inhaltskopf. Auf dem Telefon erreichen Sie es nach dem Öffnen einer Kategorie.

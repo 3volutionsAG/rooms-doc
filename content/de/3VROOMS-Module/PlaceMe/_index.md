@@ -39,6 +39,8 @@ Unter **Start** finden Sie **Heute**, **Kommende**, **Wartet auf andere**, **Ver
 
 Über das Zahnrad gelangen Sie zu **Einstellungen**, sofern Sie das Recht **Darf Sektion 'Einstellungen' nutzen** besitzen. Die [Anleitung zu den Einstellungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/_index.md" >}}) erklärt die gruppierte Leiste, das Einklappen, die Suche und die Navigation auf dem Telefon. Das persönliche **Erscheinungsbild** wählen Sie am Computer im Kontomenü über Ihr Profilbild, auf dem Telefon unter **Mehr**: **System**, **Hell** oder **Dunkel**. Die Auswahl gilt für diesen Browser. **System** richtet sich nach dem Gerät.
 
+Über **Profil** im Kontomenü, auf dem Telefon **Mehr → Profil**, ändern Sie Ihre [persönlichen Angaben, Buchungsvorgaben und Mitteilungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}). Dafür benötigen Sie kein Personenverwaltungsrecht. Berechtigte Personen öffnen die Personenliste unter **Einstellungen → Personen**.
+
 Bei wenig Platz am Computer zeigt die obere Leiste zunächst nur das cordivo-Zeichen statt des ganzen Logos. Weitere Navigationseinträge finden Sie bei Bedarf unter **Mehr**. Die aktuelle Seite, das vorhandene Einstellungszahnrad und das Kontomenü bleiben direkt erreichbar. Eine Aufgabenanzahl steht gegebenenfalls beim Eintrag **Aufgaben** im Menü.
 
 ## Einen Raum unter Heute sofort buchen
