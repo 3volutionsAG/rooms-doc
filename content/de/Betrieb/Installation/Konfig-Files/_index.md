@@ -85,6 +85,39 @@ Zeigt der Reverse Proxy **400 Request Header Or Cookie Too Large**, kann der Coo
 
 Geben Sie keine Cookie-Werte oder vollständigen Cookie-Header in Supportmeldungen weiter: Sie können gültige Anmeldesitzungen enthalten. Eine Anpassung des Proxy-Limits gehört in die kontrollierte Proxy-Konfiguration, nicht in `appsettings.operator.json`.
 
+## Gemeinsamer Verschlüsselungsschlüssel
+
+ROOMS-Website, RoomsPro API und RoomsPro Worker benötigen auf jedem Server derselben Installation denselben `DataProtection:EncryptionKey`. Dies gilt auch ohne eingerichtete Integrationen. Der Schlüssel schützt die in der Datenbank gespeicherten Data-Protection-Schlüsselbünde. Eine gemeinsame `MachineKey.config` ist dafür nicht vorgesehen.
+
+### Schlüssel erzeugen und hinterlegen
+
+Erzeugen Sie den Schlüssel einmal für die Installation. Verwenden Sie im installierten API-Verzeichnis folgenden Befehl; passen Sie einen abweichenden Installationspfad an:
+
+```powershell
+Set-Location 'C:\inetpub\wwwroot\API'
+dotnet .\RoomsPro.Web.dll keys new-dp
+```
+
+Übernehmen Sie nur die ausgegebene Base64-Schlüsselzeile, keine begleitenden Logmeldungen. Der Befehl speichert und verteilt den Schlüssel nicht. `keys new` erzeugt einen anderen Schlüsseltyp und ist hierfür ungeeignet.
+
+Ergänzen Sie in der zentralen `appsettings.operator.json` den folgenden Abschnitt. Ersetzen Sie den Platzhalter durch den erzeugten Wert; erhalten Sie alle übrigen Einstellungen:
+
+```json
+{
+  "DataProtection": {
+    "EncryptionKey": "HIER_DEN_ERZEUGTEN_BASE64_SCHLUESSEL_EINTRAGEN"
+  }
+}
+```
+
+Der Wert muss gültiges Base64 sein und genau **32 Bytes** ergeben. Alternativ verwenden Sie `DataProtection__EncryptionKey` als Umgebungsvariable. Verteilen Sie denselben Wert an alle installierten Komponenten und Knoten, bevor diese den Normalbetrieb aufnehmen. Starten Sie die betroffenen Prozesse nach einer Konfigurationsänderung neu.
+
+Prüfen Sie auch Umgebungsvariablen und bei der ROOMS-Website allfällige Befehlszeilenüberschreibungen: Identische Dateikopien allein beweisen keine identischen wirksamen Schlüssel. Der erste Host, der die Schlüsselbünde öffnet, bindet die Installation an den Schlüssel. Die Hosts prüfen beim Start, ob er zur gespeicherten Bindung und zum geschützten Schlüsselmaterial passt. Noch unverschlüsseltes Schlüsselmaterial wird dabei verschlüsselt. Ein fehlender, ungültiger oder abweichender Schlüssel verhindert den Normalbetrieb; ein bloss laufender Prozess bestätigt keinen erfolgreichen Start.
+
+{{% alert title="Schlüssel dauerhaft und geschützt aufbewahren" color="warning" %}}
+Bewahren Sie den Schlüssel mit den geschützten Wiederherstellungsunterlagen der Installation auf und beschränken Sie den Zugriff wie bei anderen Secrets. Erzeugen Sie nicht je Server oder Neustart einen neuen Wert. Auch eine unveränderte Datenbankkopie mit den Schlüsselbünden und der Bindung benötigt den bisherigen Schlüssel. Ein Ersatzwert macht die bestehenden Schlüsselbünde nicht lesbar. Löschen oder setzen Sie diese nicht als Fehlerbehebung zurück: Dabei können Anmeldesitzungen ungültig und gespeicherte Integrationszugangsdaten unlesbar werden. Klären Sie einen verlorenen Schlüssel mit dem zuständigen Betriebsteam.
+{{% /alert %}}
+
 ## RoomsPro-Konfiguration
 
 ### Schutz vor wiederholten Anmeldeversuchen
@@ -180,9 +213,7 @@ Prüfen Sie vor der Änderung, ob die Verbindung zur betroffenen Installation un
 
 Logstufen und Logziele der Legacy-Anwendungslogik werden über `Serilog` in der `appsettings.operator.json` konfiguriert. `Serilog:LegacySql` steuert auch die entsprechenden Einträge des Workers in der Ereignisanzeige. Dessen Service-Sessions protokollieren mit der Quelle `RoomsPro.Worker`. `DiagnosticsWeb.config` und `DiagnosticsWindowsService.config` steuern das Logging nicht. Beim Start weist eine Warnung auf solche vorhandenen Dateien hin.
 
-Die ROOMS-Website speichert ihren Data-Protection-Schlüsselbund in der Datenbank der Installation. Eine gemeinsame `MachineKey.config` ist dafür nicht vorgesehen.
-
-Für die von allen drei Komponenten verwendeten RoomsPro-Funktionen müssen auch die benötigten `CalendarSync`-Werte und gegebenenfalls `DataProtection:EncryptionKey` übereinstimmen. Verteilen Sie einen konfigurierten Verschlüsselungsschlüssel unverändert und schützen Sie ihn wie andere Secrets. RoomsPro API erzeugt den gemeinsamen RoomsPro-Schlüsselbund. Bei einer Datenbank ohne Schlüsselbund starten Sie zuerst die API. Die ROOMS-Website erzeugt diesen Schlüsselbund nicht selbst. `RoomsPro.Worker` muss für die Ausführung der Hintergrundaufträge laufen.
+Für die von allen drei Komponenten verwendeten RoomsPro-Funktionen müssen die benötigten `CalendarSync`-Werte übereinstimmen. Der [gemeinsame Verschlüsselungsschlüssel](#gemeinsamer-verschlüsselungsschlüssel) ist für alle drei Komponenten verpflichtend. `RoomsPro.Worker` muss für die Ausführung der Hintergrundaufträge laufen.
 
 Lizenzdateien mit der Endung `.lic` werden aus dem zentralen Configuration-Verzeichnis verteilt.
 
@@ -233,4 +264,4 @@ Für die lokale PDF-Erstellung mit FlexDoc kann das Betriebsteam unter `Document
    }
    ```
 
-Die Konfiguration ist damit verteilt. Fahren Sie im [Installationsablauf]({{< relref "Betrieb/Installation/_index.md" >}}) mit der IIS-Konfiguration fort. Bei einer Neuinstallation bleiben Websites und Dienste bis zum erfolgreichen Abschluss der Migration gestoppt.
+Die Dateikopien sind damit geprüft. Prüfen Sie zusätzlich die wirksamen Umgebungsvariablen und allfällige Befehlszeilenüberschreibungen; insbesondere muss der Verschlüsselungsschlüssel übereinstimmen. Fahren Sie im [Installationsablauf]({{< relref "Betrieb/Installation/_index.md" >}}) mit der IIS-Konfiguration fort. Bei einer Neuinstallation bleiben Websites und Dienste bis zum erfolgreichen Abschluss der Migration gestoppt.

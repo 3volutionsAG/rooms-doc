@@ -46,6 +46,10 @@ Das MSI prüft die installierte ASP.NET Core Runtime unabhängig von der gewähl
 - Aktuelles ROOMS-Baukasten-Backup aus dem Downloadbereich
 - Genau eine ROOMS-Datenbank pro Installation mit eigener Backup- und Wiederherstellungsstrategie
 
+## Gemeinsamer Verschlüsselungsschlüssel
+
+Vor dem Normalbetrieb benötigen alle installierten Komponenten auf allen Knoten denselben **Data-Protection-Verschlüsselungsschlüssel**. Erzeugen Sie ihn einmal für die Installation, bewahren Sie ihn geschützt auf und verteilen Sie ihn mit der Konfiguration. Die [Schlüsselanleitung]({{< relref "Betrieb/Installation/Konfig-Files/_index.md#gemeinsamer-verschlüsselungsschlüssel" >}}) beschreibt den Befehl und die Prüfung. Dies gilt unabhängig davon, ob Integrationen eingerichtet sind.
+
 ## Gemeinsamer ROOMS-Service-Account
 
 Stellen Sie vor der Installation einen dedizierten Domänen-Account bereit, zum Beispiel `Domäne\ROOMSSERVICE`. Derselbe Account wird verwendet für:
