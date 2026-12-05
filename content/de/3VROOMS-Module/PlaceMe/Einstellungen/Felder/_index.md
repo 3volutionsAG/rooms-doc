@@ -25,7 +25,7 @@ Stimmen Sie neue Pflichtangaben, Sichtbarkeitsänderungen und Serienfelder vor d
 4. Wählen Sie **Speichern** und warten Sie auf **Feld angelegt.**
 5. Prüfen Sie danach mit einer berechtigten und einer eingeschränkten Person die Anzeige und eine abgestimmte Testbuchung. Eine abgeschlossene Testbuchung wird tatsächlich gespeichert.
 
-cordivo erzeugt die technische Kennung beim Speichern aus der deutschen Beschriftung und unterscheidet sie von den Kennungen vorhandener, auch zurückgezogener Felder. Sie müssen keine Kennung eingeben. Nach dem Speichern können Sie sie unter **Technische Angaben → Kennung** schreibgeschützt nachsehen, etwa für Vorlagen.
+cordivo erzeugt die technische Kennung beim Speichern aus der deutschen Beschriftung. Für ein hier hinzugefügtes Feld sind die Kennungen vorhandener, zurückgezogener und gelöschter Felder belegt. Sie müssen keine Kennung eingeben. Nach dem Speichern können Sie sie unter **Technische Angaben → Kennung** schreibgeschützt nachsehen, etwa für Vorlagen.
 
 **Kennung und Typ bleiben nach dem Speichern unveränderlich.** Beschriftungen können Sie ändern, ohne die Kennung zu ändern. Ein aktives Feld in Gebrauch benötigt mindestens einen Anzeigeort. Soll es nicht mehr erfasst werden, ziehen Sie es zurück statt alle Anzeigeorte zu entfernen.
 
@@ -45,6 +45,25 @@ cordivo erzeugt die technische Kennung beim Speichern aus der deutschen Beschrif
 Unter **Optionen** wählen Sie **Option hinzufügen** und erfassen die deutsche Beschriftung. Mit den dortigen Registern **DE**, **EN** und **FR** übersetzen Sie die Optionen unabhängig von Feldbeschriftung und Hilfetext. Eine neue Option beginnt auf **DE**. Fehlt eine Übersetzung, zeigt cordivo die deutsche Beschriftung; im Editor steht sie als Platzhalter. Die Kennung einer neuen Option entsteht beim Speichern und bleibt auch erhalten, wenn Sie die Option aus dem Angebot nehmen.
 
 Engere Längen-, Muster- oder Bereichsvorgaben bereinigen vorhandene Werte nicht automatisch; prüfen Sie die Folgen für die nächste Änderung eines Werts.
+
+## Standardwerte für Datumsfelder
+
+Bei **Datum** und **Datum und Zeit** legen Sie im Feldpanel unter **Standardwert** fest, was eine neue Buchung in einem leer gelassenen Feld übernimmt:
+
+{{< bootstrap-table "table table-striped" >}}
+| Typ | Auswahl und Bedeutung |
+| --- | --- |
+| **Datum** | **Keiner**: kein Standardwert. **Heute**: der Tag, an dem die Buchung angelegt wird, in der Zeitzone des Ressourcenstandorts. **Ein festes Datum**: der gewählte Kalendertag für jede neue Buchung. |
+| **Datum und Zeit** | **Keiner**: kein Standardwert. **Jetzt**: der Zeitpunkt, an dem die Buchung angelegt wird. **Ein fester Zeitpunkt**: derselbe gewählte Zeitpunkt für jede neue Buchung. |
+{{< /bootstrap-table >}}
+
+**Heute** und **Jetzt** beziehen sich auf das Anlegen der Buchung, nicht auf ihren geplanten Beginn. Bei einem festen Zeitpunkt erfassen Sie Tag und Uhrzeit in der Zeitzone Ihres Profils; ist diese im Browser nicht verwendbar, gilt die Browserzeitzone. Prüfen Sie die Eingabe und wählen Sie ausdrücklich **Speichern**. Bei unlesbaren Eingaben oder einem Hinweis zur Zeitumstellung korrigieren Sie die betroffene Angabe, bevor Sie erneut speichern.
+
+Der Standardwert wird beim Speichern der neuen Buchung eingesetzt, wenn das Feld leer bleibt. Das gilt auch für ein Datums-Pflichtfeld: Es muss beim Anlegen nicht manuell ausgefüllt werden. Ein selbst eingetragener Wert bleibt erhalten, soweit keine Wertregel ihn ableitet. Eine passende Wertregel zur Vorbelegung hat Vorrang vor dem Standardwert des Feldes.
+
+Bestehende Buchungen behalten ihre Werte, auch leere. Wer das Feld bearbeiten darf, kann den gespeicherten Wert ändern oder leeren, sofern Pflichtangaben und Wertregeln dies zulassen. Ein **Heute**- oder **Jetzt**-Wert wird bei späteren Änderungen der Buchung nicht laufend aktualisiert. Die Standardwerte gelten auch beim Anlegen in der klassischen ROOMS-Oberfläche; daraus folgt dort kein allgemeiner Feldeditor.
+
+Bei einem Feld aus einem alten Plugin ist der angezeigte Standardwert gesperrt und bleibt beim Speichern erhalten. Stimmen Sie Änderungen solcher Vorgaben mit Ihrer ROOMS-Betreuung ab.
 
 ## Anzeige und Zugriff festlegen
 
@@ -86,9 +105,7 @@ Bei **Kommt aus einem alten Plugin** ist das Zurückziehen gesperrt. Verändern 
 
 **Zurückziehen** bewahrt die Werte und erlaubt **Wieder aktivieren**. **Löschen** entfernt dagegen das Feld endgültig aus den Einstellungen. Verwenden Sie es nur für entbehrliche Felder, etwa ein unbenutztes Testfeld. Ein aktives Feld müssen Sie zuerst zurückziehen.
 
-{{% alert title="Kennungen gelöschter Felder nicht wiederverwenden" color="warning" %}}
-Nach dem Löschen ist die Kennung wieder frei. Alte Übersichtslinks oder kurz darauf in der klassischen Oberfläche gespeicherte Vorbelegungen können noch darauf verweisen. Legen Sie ein Ersatzfeld mit einer deutlich anderen deutschen Beschriftung an und prüfen Sie nach dem Speichern unter **Technische Angaben**, dass seine Kennung von der des gelöschten Feldes abweicht. Soll die Bedeutung erhalten bleiben, verwenden Sie stattdessen **Wieder aktivieren** am zurückgezogenen Feld.
-{{% /alert %}}
+Ein hier neu hinzugefügtes Feld erhält eine andere Kennung als ein gelöschtes Feld, auch bei gleicher Beschriftung. Alte Werte oder Übersichtsverweise auf die gelöschte Kennung werden diesem neuen Feld nicht zugeordnet. Soll das bestehende Feld erhalten bleiben, lassen Sie es zurückgezogen und verwenden Sie bei Bedarf **Wieder aktivieren** statt **Löschen**.
 
 1. Öffnen Sie das Feld unter **Zurückgezogen**. Prüfen Sie, ob Sie es endgültig entfernen oder später wieder aktivieren möchten.
 2. Wählen Sie **Löschen**. Solange Buchungen Werte enthalten oder deren Anzahl noch nicht geladen ist, bleibt die Aktion gesperrt. Bei vorhandenen Werten nennt das Panel die Anzahl der Buchungen.
