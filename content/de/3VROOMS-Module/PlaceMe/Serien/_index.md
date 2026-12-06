@@ -95,6 +95,8 @@ Wird die Serie zwischen Vorschau und Speichern geändert, ist der Abschluss gesp
 Annullieren gibt Räume und Zusatzressourcen frei und annulliert zugehörige Bestellungen; Gebühren können entstehen. Die Buchungen bleiben mit annulliertem Status erhalten. Nicht erlaubte, gesperrte oder auf Outlook wartende Termine können bestehen bleiben, während andere annulliert werden. Prüfen Sie deshalb die tatsächliche Ergebnisliste. Bei einer Datumsbereichsauswahl zählt der beim Ausführen aktuelle Terminstand: Auch ein inzwischen in diesen Bereich verschobener Termin kann dazugehören. Eine gespeicherte Annullierung ist kein Zustellnachweis der Absagen.
 {{% /alert %}}
 
+Termine mit Zahlungen sind von **Dieser und alle folgenden** ausgeschlossen. Die Serienannullierung verarbeitet sie ebenfalls nicht, auch nicht mit **Nur diesen Termin** im Dialog **Was annullieren?**. Bei einer gemischten Auswahl können andere Termine annulliert werden, während Termine mit Zahlung bestehen bleiben. Prüfen Sie die Rückmeldung und verwenden Sie für diese Annullierungen die klassische ROOMS-Oberfläche. Die [Zahlungseinrichtung für einzelne Buchungsaktionen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#buchungen-mit-rechnung-oder-kostenstellenzahlung" >}}) hebt diese Seriengrenzen nicht auf.
+
 ## Einen Termin ergänzen
 
 Öffnen Sie **Alle Termine → Termin ergänzen**. Der Vorschlag folgt dem Serienmuster nach dem letzten aktiven Termin und kann über das bisher gespeicherte Ende hinausreichen. Er bestätigt keine Verfügbarkeit.
