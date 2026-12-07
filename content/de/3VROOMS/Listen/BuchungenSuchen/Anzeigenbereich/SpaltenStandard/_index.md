@@ -54,6 +54,8 @@ Weitere Informationen zur Detailansicht und Bearbeitungsmöglichkeiten finden Si
 
 __Einschub Anmerkungen zum Annullieren__
 
+Bei einer Vorauszahlung über eine Zahlungsverbindung verwenden Sie die [einzelne Annullierung mit Erstattung]({{< relref "3VROOMS/Listen/BuchungenSuchen/Anzeigenbereich/WeitereFunktionen/_index.md#vorauszahlung-über-eine-zahlungsverbindung-erstatten" >}}). Die Checkbox-Auswahl mit der unteren Schaltfläche **Annullieren** ist dafür ungeeignet, auch bei nur einer Buchung. Prüfen Sie Erstattungsrückmeldung und gespeicherten Buchungsstatus.
+
 -  Standardmässig wird eine Informationsmail an die erstellenden, organisierenden und verantwortlichen Personen sowie involvierte Dienstleister gesendet. Dies können Sie unterdrücken, in dem Sie die Checkbox deaktivieren.
 -  Bei der Annullierung können Stornierungskosten anfallen.
 In den Kalenderansichten sind stornierte Buchungen nicht mehr sichtbar, jedoch tauchen sie weiterhin in Reports und Statistiken auf. In den Listen sind annullierte Buchungen nur sichtbar, wenn Sie speziell nach diesen filtern.

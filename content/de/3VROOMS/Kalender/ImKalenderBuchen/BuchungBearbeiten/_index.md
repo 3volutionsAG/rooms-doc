@@ -100,6 +100,8 @@ Eine bestehende Buchung im Kalender verschieben
 {{< /imgproc >}}
 
 ### Buchung annullieren
+Bei einer Vorauszahlung über eine Zahlungsverbindung verwenden Sie im Buchungsfenster **Annullieren** für die einzelne Buchung. ROOMS erstattet zuerst und speichert erst danach die Annullierung. **Serie annullieren**, die Annullierung nach Checkbox-Auswahl, **No Show** und ein Wechsel auf einen annullierten Status sind dafür ausgeschlossen. Prüfen Sie Rückmeldung und gespeicherten Buchungsstand; siehe [Vorauszahlung erstatten und offene Fälle klären]({{< relref "3VROOMS/Listen/BuchungenSuchen/Anzeigenbereich/WeitereFunktionen/_index.md#vorauszahlung-über-eine-zahlungsverbindung-erstatten" >}}).
+
 Falls der Benutzer die Berechtigung "Darf Reservationen mit Kosten editieren" hat und die Buchung Kosten enthält, kann bei der Annullation angegeben werden, was mit den anfälligen Kosten auf der geschehen soll. Es gibt drei optionen:
 * Annullierungskosten verrechnen (Standardverhalten)
 * Alle kosten verrechnen
