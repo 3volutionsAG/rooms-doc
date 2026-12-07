@@ -508,7 +508,9 @@ Mit **Einchecken** bestätigen Sie, dass die Buchung genutzt wird. Die Ressource
 
 Ein bereits bestätigter Check-in kann nicht erneut ausgeführt werden. Ist für die organisierende Person **Check-In-Delegation erzwingen** (ID 169) wirksam, muss eine andere Person einchecken. Ein allgemeines Bearbeitungsrecht oder ein zusätzliches Check-in-Recht ist dafür nicht erforderlich.
 
-Wählen Sie **Einchecken**. Danach zeigt die Maske **Eingecheckt** an. Im Scheduling-Kalender kennzeichnet ein Symbol die eingecheckte Buchung, soweit deren Details für Sie sichtbar sind. Für Installationen, in denen der Check-in eine angebundene Türsteuerung auslöst, verwenden Sie die klassische ROOMS-Oberfläche. cordivo zeigt dazu eine Meldung.
+Wählen Sie **Einchecken**. Danach zeigt die Maske **Eingecheckt** an. Im Scheduling-Kalender kennzeichnet ein Symbol die eingecheckte Buchung, soweit deren Details für Sie sichtbar sind. Steuert die klassische ROOMS-Anbindung die Türen Ihrer Installation, verwenden Sie für den Check-in die klassische Oberfläche; cordivo zeigt dazu eine Meldung.
+
+Hat die Administration in cordivo eine Türzuordnung und eine passende Check-in-Regel eingerichtet, zeigt die Rückmeldung zusätzlich das Ergebnis der Türanfrage. Der verfügbare Connector **Türsystem (Simulator)** öffnet keine echten Türen. Auch bei einer fehlgeschlagenen, teilweisen oder unklaren Türöffnung bleibt der Check-in gespeichert. Wiederholen Sie ihn nicht auf Verdacht; prüfen Sie den gespeicherten Zustand und wenden Sie sich für den Zugang an den Empfang. Siehe [Türzuordnung, Regeln und Rückmeldungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
 
 ### Freigeben oder terminieren
 

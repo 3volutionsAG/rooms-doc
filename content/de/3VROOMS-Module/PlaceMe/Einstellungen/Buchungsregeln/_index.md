@@ -24,6 +24,7 @@ Diese Anleitung beschreibt die Regeln für Buchungen in cordivo. Sie ersetzt kei
 | **Wählbare Status** | Bestimmte Status aus der Auswahl entfernen. | Alle passenden Regeln schränken die Auswahl ein. |
 | **Gesperrte Aktionen** | Annullieren, Freigeben, Beenden oder **Als nicht erschienen melden** unter Bedingungen sperren. | Jede passende Regel kann die Aktion sperren. |
 | **Mails** | Eine Mail ergänzen, eine Standardmail ersetzen oder unterdrücken; eine Änderungsmail durch eine Regel auslösen. | Jede ergänzte Mail wird eingeplant. Je Standardmail entscheidet die erste passende Regel, die sie sendet, ersetzt oder unterdrückt. |
+| **Türen** | Beim Check-in die am Raum zugeordneten Türen ansprechen; siehe [Türzuordnung und Simulator]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}). | Mehrere passende Regeln führen zu einer gemeinsamen Türanfrage. Eine nicht zuverlässig auswertbare Türregel verhindert das Öffnen. |
 {{< /bootstrap-table >}}
 
 Wo die erste passende Regel entscheidet, ordnen Sie spezielle Fälle oberhalb allgemeiner Regeln an. Eine neue Regel prüft oder verändert bestehende Buchungen nicht rückwirkend; ihre Wirkung zeigt sich beim nächsten passenden Vorgang.

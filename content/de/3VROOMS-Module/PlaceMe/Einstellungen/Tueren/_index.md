@@ -1,0 +1,57 @@
+---
+title: "Türen am Raum zuordnen und Check-in-Regeln prüfen"
+linkTitle: "Türen"
+weight: 35
+description: 'Türzuordnung, Regeln, Pausieren und Rückmeldungen beim Check-in mit dem Türsystem-Simulator'
+---
+
+Eine Türzuordnung legt fest, welche Türen zu einem Raum gehören und über welche Verbindung sie angesprochen werden. Eine Regel unter **Einstellungen → Buchungen → Türen** bestimmt, bei welchem Check-in cordivo diese Türen öffnet. Ohne passende Regel öffnet cordivo keine Tür.
+
+{{% alert title="Der Simulator öffnet keine echten Türen" color="warning" %}}
+Der verfügbare Connector **Türsystem (Simulator)** dient zum Prüfen der Zuordnung, Regeln und Rückmeldungen. Auch eine Meldung wie **Eingecheckt. Haupteingang ist offen.** bestätigt beim Simulator keine physische Türöffnung. Er ersetzt keine Zutrittslösung.
+{{% /alert %}}
+
+## Voraussetzung
+
+- Globale Rechte **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26).
+- Eine Verbindung zum **Türsystem (Simulator)** unter [**Einstellungen → Integrationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md" >}}).
+- Eine Raumbuchung, deren [Check-in-Voraussetzungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#einchecken" >}}) erfüllt sind. Eine Türregel erweitert keine Check-in-Berechtigung.
+
+Steuert die klassische ROOMS-Anbindung die Türen der Installation, fehlt die Türzuordnung in cordivo. Verwenden Sie für den Check-in in dieser Installation die klassische Oberfläche.
+
+## Türen zuordnen
+
+1. Öffnen Sie **Einstellungen → Ressourcen** und wählen Sie den Raum. Die übrigen Ressourcenangaben bearbeiten Sie in der klassischen ROOMS-Oberfläche.
+2. Wählen Sie im Abschnitt **Türen** **Türen zuordnen** und die Verbindung zum Türsystem.
+3. Erfassen Sie je Tür **Name** und **Kennung im Türsystem**. Der Name erscheint in Rückmeldungen; die Kennung dient der Zuordnung und wird nur in der Administration gezeigt. Mit **Tür hinzufügen** ergänzen Sie weitere Türen.
+4. Prüfen Sie den Schalter **Türen öffnen** und wählen Sie **Speichern**. **Pausiert** bewahrt die Zuordnung, verhindert aber das regelgesteuerte Öffnen für diesen Raum.
+
+Für einen Kombiraum ordnen Sie die benötigten Türen direkt diesem Raum zu. Ein Check-in der Hauptbuchung verwendet nur deren Türzuordnung; er öffnet nicht zusätzlich die Türen der Ressourcen ihrer Unterbuchungen.
+
+Warten Sie den Abschluss des Speicherns ab, bevor Sie den Raum wechseln. Bei einer zwischenzeitlichen Änderung durch eine andere Person lädt **Neu laden** den gespeicherten Stand; sichern Sie benötigte eigene Eingaben vorher separat.
+
+## Regel für den Check-in einrichten
+
+1. Öffnen Sie **Einstellungen → Buchungen → Türen**, wählen Sie **Regel hinzufügen** und stellen Sie den Entwurf zunächst auf **Inaktiv**.
+2. Erfassen Sie einen Titel und begrenzen Sie die betroffenen Ressourcen beziehungsweise Standorte, Benutzergruppen und Bedingungen. Für die Gruppen zählt die handelnde Person. Der angebotene Vorgang ist **Einchecken**.
+3. Warten Sie auf **Gespeichert**, aktivieren Sie die geprüfte Regel und warten Sie erneut auf den Speicherabschluss. Die Regeln speichern automatisch; siehe [Regeln sicher einrichten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#regeln-sicher-einrichten" >}}).
+4. Prüfen Sie mit einer abgestimmten Buchung passende und nicht passende Fälle. Kontrollieren Sie die Check-in-Rückmeldung und den **Verlauf** der Verbindung unter **Integrationen**.
+
+Mehrere passende Regeln lösen beim selben Check-in keine mehrfachen Türanfragen aus. Kann cordivo eine Türregel nicht zuverlässig auswerten, öffnet es die Türen nicht. Eine Regel öffnet keine Türen rückwirkend für bereits eingecheckte Buchungen und gewährt keinen zeitgesteuerten Zutritt vor Buchungsbeginn.
+
+## Rückmeldung beim Check-in verstehen
+
+Die Türanfrage erfolgt erst nach dem Speichern des Check-ins. Der Check-in bleibt auch bei einem Türproblem gespeichert. Ohne passende Regel oder ohne zugeordnete Türen erscheint die gewöhnliche Check-in-Bestätigung ohne Türmeldung.
+
+{{< bootstrap-table "table table-striped" >}}
+| Rückmeldung | Bedeutung und nächster Schritt |
+| --- | --- |
+| **Eingecheckt. … ist/sind offen.** | Das Türsystem hat die angefragten Türen als geöffnet gemeldet. Beim Simulator ist dies nur ein simuliertes Ergebnis. |
+| Beispielsweise **2 von 3 Türen geöffnet** | Nur ein Teil wurde als geöffnet gemeldet. Beachten Sie die genannten geschlossenen Türen. |
+| **Die Tür ging nicht auf** / **Die Türen gingen nicht auf** | Das Türsystem meldet einen Fehlschlag. |
+| **Ob die Tür aufging, ist unklar** / **Ob die Türen aufgingen, ist unklar** | Das Türsystem hat nicht rechtzeitig geantwortet; die Rückmeldung bestätigt weder Öffnung noch Nichtöffnung. |
+| **Türöffnen pausiert** | Das Öffnen ist an diesem Raum pausiert. |
+| **Die Tür wurde nicht geöffnet** / **Die Türen wurden nicht geöffnet** | Beispielsweise konnte eine Regel nicht ausgewertet werden oder die Buchung, Türzuordnung beziehungsweise Verbindung hat sich vor dem Senden geändert. |
+{{< /bootstrap-table >}}
+
+Ein wiederholter Check-in-Versuch startet keine zweite Türöffnung. Verwenden Sie Aus- und erneutes Einchecken nicht als Fehlerbehebung auf Verdacht: Ein tatsächlich neuer Check-in nach einem Auschecken kann eine neue Anfrage auslösen. Prüfen Sie bei einem Türproblem den gespeicherten Check-in und wenden Sie sich für den Zugang an den Empfang; die Administration prüft Zuordnung, Pausenzustand, Regeln und Verbindungsverlauf.
