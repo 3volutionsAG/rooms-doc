@@ -417,7 +417,7 @@ Allgemeine Eingaben und Anhänge bleiben erhalten. Bestuhlung, Klassifikationen 
 2. Prüfen Sie Buchungsnummer, Ressource, Zeitraum und Status im Panel. Unter dem Titel stehen der Status und gegebenenfalls **Eingecheckt** oder **No-show** sowie die Buchungsnummer. Bei annullierten Buchungen wird **Eingecheckt** ausgeblendet. Ist die Buchung als No-show markiert, ergänzt **No-show** den annullierten Status. Wählen Sie oben rechts das Stiftsymbol **Bearbeiten**, um die vollständige Seite zu öffnen. Wenn Sie die vollständigen Buchungsdetails sehen, aber nicht bearbeiten dürfen, öffnet dort **Alle Angaben** die schreibgeschützte Seite. Bei eingeschränkten Leserechten fehlt diese Aktion. Sichtbar bleiben nur die erlaubten Angaben, beispielsweise unter **Belegt**.
 3. Ändern Sie die verfügbaren Angaben und prüfen Sie vor **Speichern** die Versandzeile. Ein Klick öffnet **Beim Speichern**, beispielsweise für Ihre Bestätigung oder die angebotene Outlook-Empfängerauswahl. Danach speichern Sie die Änderung; es erscheint wieder das Detailpanel. Mit **Zurück** kehren Sie zur Ausgangsseite zurück. Die angebotenen Aktionen ersetzen die Prüfung beim Speichern nicht. Auch eine sichtbare Aktion kann für eine nicht unterstützte Buchung abgewiesen werden.
 
-Zum Annullieren öffnen Sie oben rechts im Panel das Dreipunktmenü **Weitere Aktionen** und wählen **Buchung annullieren**. Auf der vollständigen Seite steht dasselbe Menü neben dem Titel. Prüfen Sie die angezeigte Buchung, allfällige Annullierungskosten sowie die Folgen für Bestellungen und Zusatzressourcen, bevor Sie **Buchung annullieren** bestätigen. **Behalten** schliesst die Rückfrage ohne Annullierung. Bearbeiten und Annullieren richten sich nach den jeweiligen Buchungsrechten. Eine direkt geöffnete Buchungsseite lässt sich neu laden. Ungespeicherte Feldeingaben sind dadurch nicht gesichert.
+Zum Annullieren öffnen Sie oben rechts im Panel das Dreipunktmenü **Weitere Aktionen** und wählen **Buchung annullieren**. Auf der vollständigen Seite steht dasselbe Menü neben dem Titel. Prüfen Sie die angezeigte Buchung, allfällige Annullierungskosten sowie die Folgen für Bestellungen und Zusatzressourcen, bevor Sie **Buchung annullieren** bestätigen. Bei einer unterstützten Vorauszahlung gilt stattdessen der unten beschriebene Ablauf **Annullieren und erstatten**. **Behalten** schliesst die Rückfrage ohne Annullierung. Bearbeiten und Annullieren richten sich nach den jeweiligen Buchungsrechten. Eine direkt geöffnete Buchungsseite lässt sich neu laden. Ungespeicherte Feldeingaben sind dadurch nicht gesichert.
 
 Vor **Speichern** prüfen Sie **Status nach dem Speichern** und die Folgen der Änderung. Eine bisher definitive Buchung kann erneut provisorisch werden, beispielsweise nach einer Zeit- oder Ressourcenänderung. Dann kann die Aktion **Ändern und neu bestätigen lassen** heissen. Das Speichern ist in diesem Fall keine definitive Bestätigung.
 
@@ -435,8 +435,33 @@ Für zugelassene Buchungen ohne Vorauszahlung gelten folgende Folgen:
 {{% alert title="Exportierte Zahlungen und verbleibende Grenzen" color="warning" %}}
 Bei einer gewöhnlichen Änderung bleibt eine bereits exportierte Zahlung unverändert, auch wenn sich der Buchungspreis ändert. Beim Annullieren wird sie für die Gegenbuchung im nächsten Export bereitgestellt. Das Speichern der Buchung bestätigt keinen abgeschlossenen Export. Prüfen Sie die [Zahlungsdetails in der klassischen Oberfläche]({{< relref "3VROOMS/Buchen/BuchungErstellen/Detailbuchung/RechnungZahlung/_index.md" >}}) und stimmen Sie Korrekturen mit der Verrechnungsstelle ab.
 
-**Einchecken** bleibt für Buchungen mit Zahlung ausgeschlossen. Auch externe Zahlungsdienste wie Saferpay werden auf diesem Weg nicht unterstützt. Gemeinsame Serienänderungen und die [Serienannullierung]({{< relref "3VROOMS-Module/PlaceMe/Serien/_index.md#termine-annullieren" >}}) lassen Termine mit Zahlungen aus beziehungsweise lehnen sie ab. Verwenden Sie für solche Aktionen die klassische ROOMS-Oberfläche.
+**Einchecken** bleibt für Buchungen mit Zahlung ausgeschlossen. Auch externe Zahlungsdienste wie Saferpay werden auf diesem Weg nicht unterstützt. Gemeinsame Serienänderungen und die [Serienannullierung]({{< relref "3VROOMS-Module/PlaceMe/Serien/_index.md#termine-annullieren" >}}) lassen Termine mit Zahlungen aus beziehungsweise lehnen sie ab. Die unten beschriebene einzelne Erstattung über den Simulator ist davon getrennt. Verwenden Sie für die übrigen nicht unterstützten Aktionen die klassische ROOMS-Oberfläche, jedoch nicht zur Umgehung einer offenen Erstattung.
 {{% /alert %}}
+
+### Vorausbezahlte Buchung annullieren und erstatten
+
+Für diesen Ablauf steht **Zahlungsanbieter (Simulator)** zur Verfügung. Er bewegt **kein echtes Geld**. Voraussetzung ist eine definitive Buchung mit einer bereits als bezahlt gespeicherten Vorauszahlung über diese Verbindung sowie Ihr Annullierungsrecht für die Buchung. **Zahlungen in Cordivo** für Rechnungen und Kostenstellen ist dafür nicht erforderlich. Das Bezahlen beim Buchen und Erstattungen über echte Anbieter wie Saferpay gehören nicht zu diesem Ablauf.
+
+1. Öffnen Sie die gespeicherte Buchung und prüfen Sie die Zeile **Zahlung**. Sie zeigt den Zahlungs- beziehungsweise Erstattungsstand und bei einer bezahlten Buchung den Verbindungsnamen. Beträge sehen Sie mit **Darf Kosten sehen** (ID 154); ohne dieses Recht bleiben die Statusangaben sichtbar.
+2. Wählen Sie **Weitere Aktionen → Buchung annullieren**. Bei einem vorausbezahlten Serientermin heisst die Aktion **Termin annullieren**; sie betrifft nur diesen Termin und öffnet keine gemeinsame Serienannullierung.
+3. Prüfen Sie **Bezahlt**, **Geht zurück** und die angekündigten Folgen. Bestätigen Sie erst danach **Annullieren und erstatten**. cordivo fordert zuerst die Erstattung an und annulliert erst nach deren Bestätigung. **Behalten** schliesst ohne Ausführung.
+4. Prüfen Sie die Rückmeldung und den gespeicherten Buchungsstand. Eine gestartete Erstattung allein bestätigt weder die Annullierung noch die Freigabe des Raums.
+
+#### Erstattungsstand und nächste Aktion
+
+| Anzeige | Bedeutung und Vorgehen |
+| --- | --- |
+| **Nicht erstattet** | Der Anbieter hat abgelehnt oder cordivo konnte die Anfrage nicht senden. Die Buchung bleibt bestehen. Prüfen Sie den angezeigten Grund; bei einem Verbindungsproblem ziehen Sie die Administration bei. |
+| **Erstattung offen** | Es liegt keine eindeutige Antwort vor. Die Buchung bleibt bestehen. Mit Annullierungsrecht wählen Sie im Hinweis **Erneut versuchen**: cordivo klärt dieselbe Erstattung und erstattet höchstens einmal. |
+| **Erstattung läuft** | Eine Anfrage wird bereits verarbeitet. Warten Sie deren Ergebnis ab. Bleibt die Anzeige stehen, laden Sie die Buchung neu und prüfen den aktuellen Hinweis, bevor Sie weiterarbeiten. |
+| **Erstattet, aber nicht annulliert** | Die Erstattung ist bestätigt, die Buchung gilt jedoch noch. Wird **Annullierung abschliessen** angeboten, schliessen Sie damit nur die Annullierung ab; es wird nicht nochmals erstattet. Nennt der Hinweis eine zwischenzeitliche Änderung im alten ROOMS, bleibt die Buchung gesperrt und diese Abschlussaktion fehlt. Ziehen Sie den Support bei. |
+| **erstattet am …** in der Zeile **Zahlung** | Die Erstattung ist mit der Annullierung abgeschlossen. Prüfen Sie zusätzlich den annullierten Buchungsstatus. Beim Simulator ist dies kein Nachweis einer echten Geldbewegung. |
+
+{{% alert title="Offene Erstattung nicht umgehen" color="warning" %}}
+Solange eine Erstattung oder deren Annullierung offen ist, sind Änderungen und No-show in cordivo gesperrt; die gewöhnliche Annullierungsaktion wartet ebenfalls. Verwenden Sie die angebotene Wiederholungs- beziehungsweise Abschlussaktion im Hinweis. Ändern oder annullieren Sie die Buchung währenddessen nicht im alten ROOMS: Eine dortige Änderung kann eine bereits bestätigte Erstattung ohne abgeschlossene Annullierung zurücklassen. Fehlt eine passende Aktion oder bleibt die Klärung erfolglos, ziehen Sie den Support bei. Eine erstattete Zahlung bedeutet für sich allein nicht, dass der Raum frei ist.
+{{% /alert %}}
+
+Die Administration prüft Anfragen unter [**Integrationen → Verbindung → Verlauf**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md#zahlungsverbindung-und-erstattungen-prüfen" >}}). Eine zur Trennung vorgemerkte Zahlungsverbindung kann bestehende Zahlungen weiterhin erstatten.
 
 ### Eine Buchung eines Anlasses oder einer Lektion bearbeiten
 

@@ -2,7 +2,7 @@
 title: "Verbindungen, Exportdateien und Automationen verwalten"
 linkTitle: "Integrationen"
 weight: 30
-description: 'Eine Verbindung mehrfach nutzen, Buchungsdateien vorbereiten und ihren Versand per SFTP überwachen'
+description: 'Verbindungen verwalten, Buchungsdateien per SFTP versenden und simulierte Erstattungen prüfen'
 ---
 
 Für einen Dateiversand richten Sie drei getrennte Bausteine ein. Mehrere Automationen können dieselbe Verbindung und dieselbe Exportdatei verwenden.
@@ -15,11 +15,12 @@ Für einen Dateiversand richten Sie drei getrennte Bausteine ein. Mehrere Automa
 | **Automationen** | Eine Automation vom Typ **Datei senden** verschickt eine Exportdatei über eine Verbindung. Sie hat einen eigenen Zielordner, Dateinamen, Versandmodus, Zeitplan, Pausenzustand und Verlauf. |
 {{< /bootstrap-table >}}
 
-Eine Verbindung kann auch einem anderen Zweck dienen. Für [Türregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}) steht **Türsystem (Simulator)** zur Verfügung; es öffnet keine echten Türen.
+Eine Verbindung kann auch einem anderen Zweck dienen. Für [Türregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}) steht **Türsystem (Simulator)** zur Verfügung; es öffnet keine echten Türen. **Zahlungsanbieter (Simulator)** dient zum Prüfen von Erstattungen vorausbezahlter Buchungen und bewegt kein echtes Geld.
 
 ## Voraussetzung
 
 - Globale Rechte **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26); siehe [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
+- Für die Zahlungsverbindung zusätzlich **Darf Zahlungprovider verwalten** (174). Deren Verlauf und Trennungsübersicht zeigen Beträge unabhängig vom Buchungsrecht **Darf Kosten sehen**.
 - Für SFTP: Server und Port, Benutzer sowie Passwort oder privater Schlüssel. Beschaffen Sie den Fingerabdruck des Server-Schlüssels beim Betreiber zum Abgleich. Für jede sendende Automation benötigen Sie einen vorhandenen, beschreibbaren Zielordner.
 - Für den geplanten Versand stellt das Betriebsteam die [gemeinsame Konfiguration]({{< relref "Betrieb/Installation/Konfig-Files/_index.md" >}}), den laufenden RoomsPro Worker und den Netzwerkzugriff zum Zielserver sicher.
 
@@ -124,6 +125,19 @@ Eine Verbindungsänderung betrifft alle darauf laufenden Automationen. Pausieren
 
 {{% alert title="Neue Automation hat einen eigenen Übertragungsstand" color="warning" %}}
 Eine neue Automation übernimmt nicht den Übertragungsstand einer anderen Automation, auch nicht bei derselben Exportdatei und Verbindung. Bereits versandte passende Buchungen können erneut gesendet werden. Stimmen Sie Umstellungen und den Umgang mit Doppelzustellungen vorher mit dem Empfänger ab.
+{{% /alert %}}
+
+## Zahlungsverbindung und Erstattungen prüfen
+
+Unter **Einstellungen → Austausch → Integrationen** öffnen Sie die Verbindung **Zahlungsanbieter (Simulator)**. Zum Verbinden steht sie unter **Connector verbinden** zur Auswahl. Eine Verbindung allein erzeugt keine bezahlte Buchung; das Bezahlen beim Buchen und echte Zahlungsanbieter werden durch diesen Simulator nicht eingerichtet.
+
+- **Verlauf** zeigt die gespeicherten Anfragen zur Erstattung und ihre Ergebnisse. Wiederholte Anfragen zur Klärung einer offenen Erstattung sind nicht gleichbedeutend mit mehrfacher Erstattung. Prüfen Sie zusätzlich den [Erstattungs- und Buchungsstand]({{< relref "3VROOMS-Module/PlaceMe/_index.md#erstattungsstand-und-nächste-aktion" >}}).
+- **Trennen** annulliert keine Buchungen und erstattet nicht automatisch. Solange noch eine Zahlung erstattbar oder eine Erstattung offen ist, bleibt die Verbindung auf **Trennung ausstehend**. Sie nimmt keine neuen Zahlungen an, ermöglicht aber weiterhin die Erstattung beim Annullieren der betreffenden Buchung.
+- **Noch erstattbar** und **Erstattung offen** zeigen Anzahl und Beträge je Währung. Klären Sie offene Fälle an der jeweiligen Buchung. Bleibt eine bereits erstattete Buchung wegen einer Änderung im alten ROOMS gesperrt, hält sie auch die Trennung auf; ziehen Sie den Support bei.
+- Sobald die letzte Erstattung mit ihrer Annullierung abgeschlossen ist und nichts mehr offen oder erstattbar ist, wird die reine Zahlungsverbindung automatisch getrennt. Wird danach weiterhin **Trennen** angeboten, führen Sie die Aktion erneut aus und prüfen den Zustand **Getrennt**.
+
+{{% alert title="Simulator ist kein Zahlungsdienst" color="warning" %}}
+Erfolgsmeldungen, Beträge und Verlauf dieses Connectors beschreiben nur den simulierten Ablauf. Sie bestätigen weder eine echte Zahlung noch eine Geldgutschrift. Verwenden Sie sie nicht als Beleg gegenüber Kundinnen und Kunden.
 {{% /alert %}}
 
 ## Anbindungen des alten ROOMS ansehen
