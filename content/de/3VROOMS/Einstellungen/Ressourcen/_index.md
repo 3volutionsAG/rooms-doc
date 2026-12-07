@@ -4,6 +4,8 @@ linkTitle: "Ressourcen"
 weight: 6
 description: 'In diesem Bereich speichern und bearbeiten Sie die Ressourcen. Sie erstellen Ressourcenlisten, fügen neue Ressourcen hinzu oder bearbeiten bestehende Ressourcen.'
 ---
+Diese Anleitung beschreibt die klassische ROOMS-Oberfläche. In cordivo verwenden Sie die separate Anleitung [Ressourcen verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md" >}}), insbesondere für Anlegen, Buchbarkeit, Outlook-Abgleich und die dort eingeschränkte Löschaktion.
+
 ## Ansicht Ressourcen
 
 Im linken Sidepanel können Sie nach bestimmten Ressourcen suchen und die Filterkriterien hierfür einstellen.

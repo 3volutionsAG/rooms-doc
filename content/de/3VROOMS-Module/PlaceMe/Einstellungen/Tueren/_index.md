@@ -13,7 +13,8 @@ Der verfügbare Connector **Türsystem (Simulator)** dient zum Prüfen der Zuord
 
 ## Voraussetzung
 
-- Globale Rechte **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26).
+- Zum Öffnen des Raums: **Darf Sektion 'Einstellungen' nutzen** (105), **Darf Ressourcetyp Raum verwalten** (7) und das standortbezogene Recht **Darf Ressource bearbeiten** (1006) auf Raum oder Standort; siehe [Ressourcen verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#voraussetzung" >}}).
+- Zum Ändern der Türzuordnung und der zentralen Türregeln zusätzlich **Darf Konfiguration System verwalten** (26). Ohne dieses Zusatzrecht sehen Sie am bearbeitbaren Raum Verbindung, Türnamen und Zustand, aber keine Kennungen im Türsystem.
 - Eine Verbindung zum **Türsystem (Simulator)** unter [**Einstellungen → Integrationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md" >}}).
 - Eine Raumbuchung, deren [Check-in-Voraussetzungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#einchecken" >}}) erfüllt sind. Eine Türregel erweitert keine Check-in-Berechtigung.
 
@@ -21,14 +22,20 @@ Steuert die klassische ROOMS-Anbindung die Türen der Installation, fehlt die T�
 
 ## Türen zuordnen
 
-1. Öffnen Sie **Einstellungen → Ressourcen** und wählen Sie den Raum. Die übrigen Ressourcenangaben bearbeiten Sie in der klassischen ROOMS-Oberfläche.
+1. Öffnen Sie **Einstellungen → Ressourcen** und wählen Sie den Raum. Die Türzuordnung steht im Abschnitt **Türen** seiner Detailseite.
 2. Wählen Sie im Abschnitt **Türen** **Türen zuordnen** und die Verbindung zum Türsystem.
 3. Erfassen Sie je Tür **Name** und **Kennung im Türsystem**. Der Name erscheint in Rückmeldungen; die Kennung dient der Zuordnung und wird nur in der Administration gezeigt. Mit **Tür hinzufügen** ergänzen Sie weitere Türen.
-4. Prüfen Sie den Schalter **Türen öffnen** und wählen Sie **Speichern**. **Pausiert** bewahrt die Zuordnung, verhindert aber das regelgesteuerte Öffnen für diesen Raum.
+4. Prüfen Sie den Schalter **Türen öffnen** und wählen Sie **Speichern** in der gemeinsamen Leiste am Seitenende. **Pausiert** bewahrt die Zuordnung, verhindert aber das regelgesteuerte Öffnen für diesen Raum.
 
 Für einen Kombiraum ordnen Sie die benötigten Türen direkt diesem Raum zu. Ein Check-in der Hauptbuchung verwendet nur deren Türzuordnung; er öffnet nicht zusätzlich die Türen der Ressourcen ihrer Unterbuchungen.
 
-Warten Sie den Abschluss des Speicherns ab, bevor Sie den Raum wechseln. Bei einer zwischenzeitlichen Änderung durch eine andere Person lädt **Neu laden** den gespeicherten Stand; sichern Sie benötigte eigene Eingaben vorher separat.
+Pro Raum können Sie bis zu 20 Türen zuordnen. Namen müssen innerhalb des Raums eindeutig sein, auch bei unterschiedlicher Gross-/Kleinschreibung; Kennungen dürfen nicht doppelt vorkommen. Entfernen Sie die letzte Tür und speichern Sie, entfällt die Zuordnung. Pausieren erhält sie dagegen.
+
+Warten Sie auf **Gespeichert**, bevor Sie den Raum wechseln. Bei einer zwischenzeitlichen Türänderung durch eine andere Person lädt **Neu laden** den gespeicherten Türstand und verwirft Ihren Türentwurf; sichern Sie benötigte eigene Eingaben vorher separat.
+
+{{% alert title="Ressourcendaten und Türen können getrennt gespeichert sein" color="warning" %}}
+Die gemeinsame Leiste speichert zuerst die übrigen Ressourcendaten und danach die Türen. Scheitert die Türzuordnung, können die übrigen Änderungen bereits gespeichert sein. Prüfen Sie die Meldung im Abschnitt **Türen**, den gespeicherten Ressourcenstand und den verbleibenden Entwurf, bevor Sie erneut speichern. **Verwerfen** macht eine erfolgreiche Teilspeicherung nicht rückgängig.
+{{% /alert %}}
 
 ## Regel für den Check-in einrichten
 

@@ -1,0 +1,143 @@
+---
+title: "Ressourcen in cordivo verwalten"
+linkTitle: "Ressourcen"
+weight: 20
+description: 'Ressourcen suchen, anlegen und pflegen, Buchbarkeit einstellen und den Outlook-Abgleich prüfen'
+---
+
+Unter **Einstellungen → Ressourcen** verwalten Sie die Ressourcen, die Sie bearbeiten dürfen. Eine Ressource öffnet sich als eigene Seite mit Stammdaten, Buchbarkeit und Outlook-Einstellungen. Die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) bleibt davon getrennt; insbesondere unterscheidet sich das Löschen.
+
+## Voraussetzung
+
+- **Darf Sektion 'Einstellungen' nutzen** (105).
+- Das globale Verwaltungsrecht der Ressourcenart: **Darf Ressourcetyp Raum verwalten** (7), **Darf Ressourcetyp Equipment verwalten** (8), **Darf Ressourcetyp Arbeitsplatz verwalten** (9), **Darf Ressourcetyp Parkplatz verwalten** (10), **Darf Ressourcetyp Fahrzeug verwalten** (111) oder **Darf benutzerdefinierte Ressourcentypen verwalten** (140).
+- Das standortbezogene Recht **Darf Ressource bearbeiten** (1006) auf der Ressource oder ihrem Standort. Bei fixem Equipment kann dieses Recht auch vom zugehörigen Raum stammen. Zum Anlegen und für einen Standortwechsel benötigen Sie es am Zielstandort.
+
+Die Liste enthält nur Ressourcen, die diese Bearbeitungsrechte erfüllen. Ein Konfigurationsrecht allein genügt nicht. Für eigene Sperrzeiten benötigen Sie zusätzlich **Darf Ressourcetypen mit Sperrzeiten verwalten** (34); für Türzuordnungen zusätzlich **Darf Konfiguration System verwalten** (26). Die Administration vergibt Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
+
+## Eine Ressource finden und die Liste exportieren
+
+1. Öffnen Sie **Einstellungen → Ressourcen**.
+2. Wählen Sie **Räume**, **Arbeitsplätze**, **Parkplätze**, **Equipment** oder **Inaktive**. Ohne eigene Standardansicht beginnt die Liste mit **Räume**. Die Ansichten nach Art enthalten auch inaktive Ressourcen; ergänzen Sie bei Bedarf **Status → Aktiv**.
+3. Nutzen Sie die Suche und **+ Filter**, beispielsweise für **Art**, **Standort**, **Verantwortlich**, **Plätze**, **Hat Postfach**, **Hat Fotos** oder die vorhandene Ausstattung. Fahrzeuge und benutzerdefinierte Ressourcen finden Sie über den Filter **Art**.
+4. Öffnen Sie die Ressource über ihren Namen oder ihre Zeile, auf dem Telefon durch Antippen. **Ressourcen** oberhalb der Detailseite führt zur bisherigen Liste zurück.
+
+Am Computer lassen sich Spalten auswählen und ordnen, darunter **Kurzname**, **Telefon**, **Kommende Buchungen** und die Ausstattungsarten. Nicht jede Spalte ist sortierbar. Auf dem Telefon zeigt die Liste kompakte Zeilen mit Art und Standort; inaktive Ressourcen sind gekennzeichnet.
+
+Die Liste verwendet das [Ansichtskonzept von cordivo]({{< relref "3VROOMS-Module/PlaceMe/_index.md#ansichten-speichern-und-teilen" >}}). Ressourcenansichten sind von Personen- und Buchungsansichten getrennt. **CSV exportieren** exportiert die passenden Treffer mit den gewählten Spalten und der gewählten Sortierung, nicht nur die sichtbare Seite. Teilen Sie einen Export nur mit den dafür vorgesehenen Personen.
+
+## Angaben ändern und speichern
+
+1. Öffnen Sie die gewünschte Ressource. Auf breiten Bildschirmen führt das Verzeichnis zu den Abschnitten; **Auf einen Blick** zeigt ergänzende gespeicherte Angaben.
+2. Ändern Sie die zugänglichen Felder. **Bezeichnung** und **Beschreibung** werden je Sprache gepflegt; leere Übersetzungen zeigen die Systemsprache als Platzhalter. **Kurzname** ist die eindeutige Ressourcen-ID der klassischen Oberfläche, nicht das Outlook-Postfach.
+3. Prüfen Sie **Geändert: …** am unteren Rand und wählen Sie **Speichern**. Die Seite speichert nicht automatisch. Korrigieren Sie gemeldete Pflichtangaben oder ungültige Werte.
+4. Warten Sie auf **Gespeichert**. Bleiben Änderungen offen, prüfen und speichern Sie diese ebenfalls.
+
+Unter **Allgemein** und **Ort** bearbeiten Sie auch Telefon, Info-Link, Standort und verantwortliche Person. **Ausstattung** ordnet vorhandene Gliederungen zu, etwa Raumtyp oder Ausstattung. Die Katalogeinträge selbst werden hier nicht angelegt.
+
+Bei fixem Equipment und Teilräumen stammen Standort und Aktivstatus vom übergeordneten Raum. Die gesperrte Angabe verweist auf diesen Raum. Ein Standortwechsel des Raums nimmt seine untergeordneten Ressourcen mit. Dabei werden geerbte Rechte, Feiertage und Sperrzeiten durch die Vorgaben des Zielstandorts ersetzt; eigene Zuordnungen bleiben erhalten. Fixes Equipment ist von dieser direkten Übernahme der Standortvorgaben ausgenommen. Prüfen Sie deshalb auch den Zugang und die Buchbarkeit vor dem Speichern.
+
+**Verwerfen** nimmt nur ungespeicherte Eingaben zurück. Beim Verlassen innerhalb von cordivo fragt die Seite bei offenen Änderungen nach; **Weiter bearbeiten** behält den Entwurf. Speichern Sie vor dem Neuladen oder Schliessen des Browsers und verlassen Sie sich nicht auf eine Wiederherstellung.
+
+### Wenn jemand gleichzeitig speichert
+
+Änderungen an unterschiedlichen Feldern kann cordivo zusammenführen und speichern. Bei abweichenden Änderungen desselben Feldes erscheint **Inzwischen von jemand anderem gespeichert** mit dem gespeicherten Wert. **Übernehmen** setzt diesen Wert in Ihren Entwurf. Möchten Sie Ihren eigenen Wert behalten, prüfen Sie ihn und speichern Sie erneut bewusst. Prüfen Sie bei Listen wie Fotos, Bestuhlungen oder Sperrzeiten die ganze betroffene Liste, nicht nur den zuletzt bearbeiteten Eintrag.
+
+Für Türen gilt eine eigene Konfliktbehandlung; siehe [Türzuordnungen speichern]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md#türen-zuordnen" >}}).
+
+## Fotos und Dokumente pflegen
+
+Fügen Sie Dateien unter **Fotos und Dokumente** hinzu. Beachten Sie das angezeigte Dateigrössenlimit und die zugelassenen Fotoformate Ihrer Installation. Dateinamen müssen über Fotos und Dokumente hinweg eindeutig sein, auch bei unterschiedlicher Gross-/Kleinschreibung.
+
+- Das erste Foto ist das **Titelbild**. Ändern Sie die Reihenfolge durch Ziehen oder mit **Als Titelbild**, **Nach vorne** und **Nach hinten**.
+- Dokumente bieten **Herunterladen**, **Nur intern zeigen** beziehungsweise **Auch extern zeigen** und **Entfernen**. Neue Dokumente sind zunächst **Auch extern sichtbar**. Prüfen Sie diese Auswahl, bevor Sie vertrauliche Unterlagen speichern.
+- Hinzufügen, Entfernen, Reihenfolge und Sichtbarkeit werden erst mit **Speichern** am Seitenende übernommen.
+
+## Buchbarkeit einstellen
+
+{{< bootstrap-table "table table-striped" >}}
+| Einstellung | Bedeutung |
+| --- | --- |
+| **Eine Buchung dauert** | Mindest- und Höchstdauer; **0** bedeutet keine entsprechende Begrenzung. Die belegte Zeit einschliesslich Vor- und Nachlauf zählt. Eine tatsächlich angewendete Exchange-Höchstdauer ersetzt die lokale Höchstdauer. |
+| **Frei halten** | Minuten vor und nach der Buchung. Bei Outlook-Abgleich sind diese Werte gesperrt und wirken nicht; die gespeicherten Vorgaben bleiben für einen späteren Betrieb ohne Abgleich erhalten. |
+| **Check-in verlangen** | Gilt für organisierende Personen in Gruppen, die Check-in verlangen. Ohne eine solche Gruppe weist die Seite darauf hin, dass der Schalter nichts bewirkt. |
+| **Einchecken ab** | Wie viele Minuten vor Beginn eingecheckt werden kann. |
+| **Ohne Check-in** | Wie viele Minuten nach Beginn die Freigabe ohne Check-in vorgesehen ist. Prüfen Sie den tatsächlichen Buchungsstatus; die Vorgabe ist keine Bestätigung einer bereits erfolgten Freigabe. |
+| **Verlängern** | Vorgabe für das automatische Verlängerungsintervall neuer Buchungen; **0** schaltet es aus. Weitere Buchungs- und Verfügbarkeitsprüfungen bleiben wirksam. |
+| **Teams-Besprechung** | Vorgabe für neue Buchungen, keine nachträgliche Ergänzung bestehender Buchungen. |
+| **Mehrfach buchbar** | Erlaubt mehrere Buchungen zur gleichen Zeit. Andere Buchungsregeln und Rechte bleiben wirksam. |
+{{< /bootstrap-table >}}
+
+Speichern Sie die Änderungen ausdrücklich. Das Ausschalten von **Check-in verlangen** blendet die zugehörigen Zeitfelder aus, ohne deren gespeicherte Werte zu löschen. Die [Check-in-Einstellungen der Gruppen]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Benutzergruppen/_index.md#checkin-einzelbuchungen" >}}) und die [Buchungsaktionen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/_index.md#einchecken" >}}) sind davon getrennt.
+
+## Bestuhlungen und Sperrzeiten pflegen
+
+**Bestuhlungen** stehen bei Räumen zur Verfügung. Fügen Sie vorhandene Bestuhlungstypen hinzu und wählen Sie die Standardbestuhlung. Die erste hinzugefügte wird Standard. Bevor Sie den Standard entfernen, bestimmen Sie eine andere Bestuhlung als Standard; die letzte Standardbestuhlung lässt sich hier deshalb nicht entfernen. **Gültigkeit ändern** begrenzt die Zuordnung mit **Ab** und **Bis**; leere Grenzen sind unbefristet. Kapazitäten stammen aus dem Katalog, Preise werden hier nicht bearbeitet.
+
+**Sperrzeiten** sind in **Kommende** und **Vergangene** gegliedert. Mit dem zusätzlichen Sperrzeitrecht können Sie eigene Einträge über **Sperrzeit hinzufügen**, **Ändern** und **Löschen** bearbeiten. Erfassen Sie Bezeichnung, Beginn und Ende. Geerbte Sperrzeiten ändern Sie an ihrem Standort. Ein als **Teil einer Serie** gekennzeichneter Eintrag wird hier einzeln bearbeitet; zum Anlegen einer Sperrzeitserie verwenden Sie die klassische Ressourcenverwaltung.
+
+Beide Bereiche gehören zum Entwurf der Ressource. Schliessen Sie Änderungen mit **Speichern** am Seitenende ab.
+
+## Outlook einrichten
+
+Unter **Outlook** erfassen Sie das **Postfach** und wählen **Abgleich**. Angeboten werden die eingerichteten Modi, etwa **Microsoft 365**, **Exchange Online (EWS)** oder **Exchange 1/2 (EWS)**, sowie der bereits gespeicherte Modus. Bei EWS gehört die passende **Exchange-Adresse** dazu. Eine angebotene Auswahl beweist noch keinen funktionierenden Kalenderzugriff. Stimmen Sie die Einrichtung mit der Administration ab; siehe [Synchronisation]({{< relref "Betrieb/Synchronisation/_index.md" >}}).
+
+**Im Outlook-Add-in** steuert unabhängig davon **Buchbar**, **Nur sichtbar** oder **Ausgeblendet**. Bei gewähltem Abgleich bestimmen Sie zusätzlich **In Outlook belegt als**, beispielsweise **Beschäftigt**.
+
+{{% alert title="Folgen des Kalenderabgleichs prüfen" color="warning" %}}
+Beim Einschalten entfällt der Vor- und Nachlauf, auch für Bestuhlungen und Bestellungen. Angewendete Exchange-Regeln bestimmen unter anderem Höchstdauer, Buchungshorizont, Serien und Überschneidungen. Die organisierende Person benötigt Kalenderabgleich. Prüfen Sie die angezeigten Folgen und speichern Sie bewusst.
+
+Aktivieren Sie **Verwaiste Termine im Raumkalender löschen** nur nach Prüfung der Postfachberechtigungen: Kann ROOMS Organisatorpostfächer nicht lesen, können auch echte Termine aus dem Raumkalender gelöscht werden.
+{{% /alert %}}
+
+Verhindert eine Pflicht-Klassifikation ohne Standardwert das Speichern, ergänzen Sie deren Standard in der klassischen ROOMS-Oberfläche unter **Klassifikationen** und prüfen Sie die Outlook-Einstellungen erneut.
+
+### Buchungsregeln aus Exchange verstehen
+
+**Buchungsregeln aus Exchange** zeigt den gespeicherten Abrufstand mit Datum und den Spalten **Regel**, **Gilt** und **Festgelegt in**. Das ist keine Live-Abfrage. Beachten Sie den Hinweis zu noch fehlenden, gescheiterten oder veralteten Abrufen und dazu, ob die gemeldeten Regeln tatsächlich angewendet werden. Bei veralteten oder nicht angewendeten Regeln gilt die lokale Höchstdauer; ein angezeigter Exchange-Wert allein beweist keine wirksame Beschränkung. Regeln ändern Sie in Exchange, nicht in dieser Tabelle. Ein Abgleichtest aktualisiert diese Regeln nicht.
+
+### Abgleich testen
+
+Der Test steht für eine aktive Ressource mit vollständig gespeicherten Outlook-Einstellungen zur Verfügung. Er schreibt tatsächlich in deren Kalender: Er legt einen einstündigen Eintrag **TEST** rund zehn Jahre in der Zukunft an und versucht, ihn wieder zu löschen. Anders als beim Personentest wird der Eintrag nicht zusätzlich geändert.
+
+1. Öffnen Sie die Ressource und gehen Sie zu **Outlook**.
+2. Speichern Sie Änderungen an **Postfach**, **Abgleich** und **Exchange-Adresse** und warten Sie auf den Speicherabschluss. Bei solchen offenen Änderungen ist der Teststart gesperrt.
+3. Wählen Sie **Abgleich testen**. Während **Test läuft** können Sie keinen weiteren Test über diesen Kasten starten. Ändern Sie währenddessen weder die Einrichtung noch den Aktivstatus der Ressource. Die Prüfung kann mehrere Minuten dauern; sie läuft auch nach dem Verlassen der Seite weiter.
+4. Prüfen Sie alle vier Schritte: **Einstellungen prüfen**, **Testeintrag anlegen**, **Auf die Rückmeldung von Exchange warten** und **Testeintrag löschen**.
+
+Am Testtag erscheinen Ergebnis und Schritte, später **Zuletzt getestet am …**. Ein Erfolg belegt Zugriff und Rückmeldung für diesen Testeintrag, nicht den Abgleichstand aller Buchungen oder die Annahme jeder Raumeinladung. Nach Änderungen an der Einrichtung laden Sie den gespeicherten Stand neu und testen erneut.
+
+Eine einzelne Zeitüberschreitung bei der Rückmeldung beweist noch keine fehlerhafte Einrichtung. Prüfen Sie den Teststand und die Bereinigung und starten Sie bei Bedarf mit **Nochmals testen** einen neuen Test. Bei wiederholt fehlender Exchange-Rückmeldung oder einem gescheiterten Schritt lässt die Administration Postfachzugriff, Adressen, Erreichbarkeit und Abgleichdienst prüfen. Ein bekannter verbliebener Testeintrag wird beim neuen Test erneut zur Bereinigung vorgesehen; das garantiert seine Entfernung nicht.
+
+{{% alert title="Zurückgebliebene Testeinträge entfernen" color="warning" %}}
+Scheitert **Testeintrag löschen**, prüfen Sie den angezeigten Tag im Raumkalender und entfernen Sie einen verbliebenen Eintrag **TEST** von Hand. Prüfen Sie dies auch nach einem abgebrochenen Test. Wiederholen Sie Tests nicht parallel oder als Ersatz für die Kontrolle der Bereinigung.
+{{% /alert %}}
+
+## Anlegen, deaktivieren und löschen
+
+### Eine neue Ressource anlegen
+
+1. Wählen Sie in der Liste **Neue Ressource**.
+2. Erfassen Sie **Art**, **Bezeichnung**, **Beschreibung**, **Kurzname** (eindeutig), **Standort** und **Ablauf**. Sie können nur Arten mit dem passenden Verwaltungsrecht anlegen; am Zielstandort benötigen Sie das Recht **Darf Ressource bearbeiten**.
+3. Wählen Sie **Anlegen**. Die Ressource entsteht **inaktiv** und ihre Detailseite öffnet sich.
+4. Ergänzen Sie die Angaben und speichern Sie. Aktivieren Sie die Ressource erst, wenn ihre Einrichtung geprüft ist.
+
+Die Art lässt sich nach dem Anlegen nicht ändern. Den gewählten Ablauf ändern Sie anschliessend in der klassischen Oberfläche. Bei Überschreitung der Ressourcenlizenz verlangt die Aktivierung eine Bestätigung; sie kann trotzdem ausgeführt werden.
+
+### Deaktivieren und wieder aktivieren
+
+Öffnen Sie **Mehr → Deaktivieren**, lesen Sie die Folgen und bestätigen Sie. Die Aktion speichert den Aktivstatus separat; offene Formularänderungen sind damit nicht gespeichert. **Aktivieren** schaltet eine inaktive Ressource wieder ein. Fixes Equipment und Teilräume folgen dem übergeordneten Raum.
+
+{{% alert title="Deaktivieren annulliert keine Buchungen" color="warning" %}}
+Die Ressource und ihre untergeordneten Ressourcen werden für neue Buchungen deaktiviert; vorhandene Buchungen bleiben bestehen. Prüfen Sie über **Mehr → Buchungen in «Übersichten»**, welche kommenden Buchungen separat bearbeitet werden müssen. Inaktive Ressourcen zählen nicht zum Ressourcen-Lizenzlimit.
+{{% /alert %}}
+
+### Endgültig löschen
+
+**Mehr → Löschen** ist nur möglich, wenn keine gespeicherten Buchungsreferenzen und keine sperrenden Verknüpfungen bestehen. Das betrifft auch vergangene Buchungen. Weitere Sperren sind beispielsweise Preise, Benachrichtigungen, Firmen, Fragenkataloge, Türschild, Türen, Outlook-Abgleich und Planungsregeln. Die deaktivierte Aktion nennt den Grund. Deaktivieren Sie eine weiterhin referenzierte Ressource, statt Verknüpfungen nur zum Erzwingen einer Löschung zu entfernen.
+
+Beim bestätigten Löschen gehen unter anderem Fotos, Dokumente, Ausstattung, Bestuhlungen und Sperrzeiten endgültig verloren. Zugeordnetes fixes Equipment bleibt als eigene Ressource ohne diesen Raum erhalten. Ist es danach keiner anderen übergeordneten Ressource mehr zugeordnet, übernimmt es Rechte, Feiertage und Sperrzeiten seines Standorts; andernfalls bleibt es fixes Equipment. Buchungen werden in cordivo nicht mit der Ressource gelöscht. Verwechseln Sie diese Aktion nicht mit **Entfernen** in der klassischen Ressourcenliste.
+
+## Welche Angaben verwalte ich in der klassischen Oberfläche?
+
+Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Preise und Tarifkategorie, Änderungen am Ablauf, fixes Equipment und Kombiräume, Berechtigungen, Feiertage, Türschild und weitere hier nicht bearbeitbare Angaben. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
