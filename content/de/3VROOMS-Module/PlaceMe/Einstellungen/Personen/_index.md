@@ -73,6 +73,8 @@ Bei einem Konflikt in **Mitteilungen** übernimmt **Übernehmen** die gespeicher
 
 Diese persönlichen Angaben werden auch von der klassischen ROOMS-Oberfläche verwendet. Prüfen Sie nach dem Speichern die betroffene Suche oder Kalenderansicht; ihre eigene Auswahl wird dadurch nicht pauschal zurückgesetzt.
 
+Eigene Personenfelder konfiguriert die berechtigte Administration unter [**Einstellungen → System → Felder → Personen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#personenfelder-einrichten" >}}). Die Definition eines Felds macht dessen Wert nicht auf dieser Personenseite, im eigenen Profil oder unter **Neue Person** bearbeitbar. Verwechseln Sie die Feldverwaltung nicht mit der Erfassung persönlicher Angaben.
+
 ### Buchen
 
 **Personenzahl aus den Teilnehmenden übernehmen** steuert, ob das Buchungsformular beim Ändern der Teilnehmendenliste die Personenzahl anpasst. Ist die Auswahl ausgeschaltet, bleibt die Personenzahl dabei unverändert; prüfen und erfassen Sie sie selbst. Die Einstellung richtet sich nach der Person, die das Formular bedient, nicht nach einer abweichenden organisierenden Person.

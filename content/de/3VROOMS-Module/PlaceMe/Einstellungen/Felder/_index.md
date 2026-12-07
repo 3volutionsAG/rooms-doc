@@ -1,17 +1,17 @@
 ---
-title: "Eigene Buchungsfelder verwalten"
-linkTitle: "Buchungsfelder"
+title: "Eigene Felder für Buchungen und Personen verwalten"
+linkTitle: "Eigene Felder"
 weight: 15
-description: 'Eigene Angaben für Buchungen einrichten, Beschriftungen übersetzen, Zugriff festlegen und Felder zurückziehen oder löschen'
+description: 'Felder unter System einrichten, Buchungsregeln direkt am Feld bearbeiten und die Grenzen von Personenfeldern beachten'
 ---
 
-Eigene Felder ergänzen eine Buchung um Angaben, die Ihre Organisation benötigt. Sie bestimmen den Datentyp, die Beschriftung, die Anzeigeorte und wer einen Wert sehen oder ändern darf. Die Reihenfolge der Felder gilt auch im Formular und in den Details.
+Eigene Felder ergänzen Buchungen oder Personen um Angaben, die Ihre Organisation benötigt. Sie bestimmen den Datentyp, die Beschriftung, die Anzeigeorte und wer einen Wert sehen oder ändern darf. Buchungs- und Personenfelder werden getrennt verwaltet; ein gleich benanntes Feld überträgt keine Werte zwischen beiden Objekten.
 
 ## Voraussetzung und Zugang
 
-Sie benötigen beide globalen Rechte **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26). Öffnen Sie **Einstellungen → Buchungen → Felder** in cordivo.
+Sie benötigen beide globalen Rechte **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26). Öffnen Sie **Einstellungen → System → Felder** in cordivo. Unter **Felder für** wählen Sie **Buchungen** oder **Personen**. Die Auswahl zeigt die Anzahl aktiver Felder je Objekt.
 
-Diese Verwaltung betrifft **Buchungsfelder**, nicht zusätzliche Felder für Personen oder das eigene Profil. Die klassische ROOMS-Oberfläche bietet keinen allgemeinen Editor für hier konfigurierte Felder. Leiten Sie aus einer Anzeige in cordivo keine Bearbeitungsmöglichkeit in Outlook oder anderen Oberflächen ab.
+Die folgenden Abschnitte beschreiben **Buchungsfelder**. Für die Konfiguration und die Grenzen von Personenfeldern siehe [Personenfelder einrichten](#personenfelder-einrichten). Die klassische ROOMS-Oberfläche bietet keinen allgemeinen Editor für hier konfigurierte Buchungsfelder. Leiten Sie aus einer Anzeige in cordivo keine Bearbeitungsmöglichkeit in Outlook oder anderen Oberflächen ab.
 
 ## Ein Feld hinzufügen
 
@@ -19,7 +19,7 @@ Diese Verwaltung betrifft **Buchungsfelder**, nicht zusätzliche Felder für Per
 Stimmen Sie neue Pflichtangaben, Sichtbarkeitsänderungen und Serienfelder vor dem Speichern ab. Sie können das nächste Bearbeiten vorhandener Buchungen beeinflussen. Das Speichern eines Feldes füllt bestehende Buchungen nicht nachträglich aus.
 {{% /alert %}}
 
-1. Wählen Sie **Feld hinzufügen**. Erfassen Sie im Dialog **Neues Feld** die deutsche **Beschriftung** und wählen Sie den **Typ**.
+1. Wählen Sie unter **System → Felder → Buchungen** die Aktion **Feld hinzufügen**. Erfassen Sie im Dialog **Neues Feld** die deutsche **Beschriftung** und wählen Sie den **Typ**.
 2. Öffnen Sie mit **Weiter** das Feldpanel. Ergänzen Sie Beschriftung und Hilfetext in **DE**, **EN** und **FR**, soweit benötigt. Bei einer Auswahl erfassen Sie zuerst die Optionen.
 3. Legen Sie unter **Erscheint in** die Anzeigeorte sowie unter **Sichtbar für** und **Bearbeitbar für** den Zugriff fest. Prüfen Sie **Pflichtfeld**, Formate und **Gilt für die ganze Serie**, bevor Sie speichern.
 4. Wählen Sie **Speichern** und warten Sie auf **Feld angelegt.**
@@ -91,9 +91,27 @@ Für **Liste und Spalten** freigegebene Felder können in **Übersichten** als S
 
 Eine Kopie oder ein ergänzter Serientermin übernimmt die eigenen Angaben seiner Vorlage. Kontrollieren Sie diese vor dem Speichern; insbesondere können geerbte Angaben für den neuen Termin unpassend sein. Mitgebuchte Teilräume zeigen die Angaben ihrer Hauptbuchung statt eigener unabhängiger Werte.
 
+## Regeln direkt am Buchungsfeld bearbeiten
+
+Öffnen Sie ein bereits gespeichertes Buchungsfeld und wählen Sie **Regeln** neben **Feld**. Das Register zeigt zwei Gruppen:
+
+- **Werte**: Regeln, die dieses Feld vorbelegen oder ableiten. Das Zielfeld ist hier fest vorgegeben. Die Anzeige nennt ihre Positionen auf der Seite **Werte**; die erste passende Regel je Feld gilt.
+- **Prüfungen**: Regeln, deren Bedingungen dieses Buchungsfeld lesen. Jede passende Prüfung kann die Buchung ablehnen. Es werden nicht automatisch sämtliche anderen Regelarten angezeigt, die das Feld ebenfalls verwenden könnten.
+
+Die Regelanzahl unter einem Feld in der Liste zählt diese Wert- und Prüfregeln zusammen, auch inaktive. Sie ist kein Nachweis, dass das Feld von keiner anderen Konfiguration verwendet wird.
+
+1. Öffnen Sie das Register **Regeln** und prüfen Sie die vorhandenen Karten und ihre Geltungsbereiche.
+2. Bearbeiten Sie eine Karte oder wählen Sie **Wert** beziehungsweise **Prüfung**, um eine Regel für dieses Feld hinzuzufügen. Diese Aktionen stehen erst zur Verfügung, wenn das aktive Feld in der Regelauswahl angeboten wird. Eine neue Regel kommt ans Ende ihrer jeweiligen Regelseite. Stellen Sie den Entwurf vor dem Vervollständigen auf **Inaktiv**, wenn er noch nicht wirken soll.
+3. Vervollständigen Sie das Ergebnis und die Bedingungen. Eine neue Wertregel beginnt ohne Bedingung; Ressourcen, Vorgänge und Benutzergruppen begrenzen sie weiterhin. Prüfen Sie eine neue Prüfregel samt Meldung und Bedingung für dieses Feld.
+4. Warten Sie auf **Gespeichert**. Für die Reihenfolge und den Vergleich mit anderen Regeln öffnen Sie den Link **Werte** oder **Prüfungen** über der jeweiligen Gruppe. Prüfen Sie insbesondere allgemeine Wertregeln oberhalb spezieller Fälle.
+
+{{% alert title="Regeln speichern unabhängig vom Feld" color="warning" %}}
+Hier bearbeiten Sie dieselben zentralen Regeln wie unter **Regeln → Buchungen**, keine Kopien. Vollständige Regeländerungen speichern automatisch und wirken nach erfolgreicher Speicherung. **Abbrechen** im Register **Feld** verwirft nur ungespeicherte Feldeigenschaften, nicht bereits gespeicherte Regeländerungen. Auch **Schliessen** ist kein Rückgängigmachen. Warten Sie vor dem Verlassen auf **Gespeichert** und prüfen Sie die [Speicherstatus und Konflikte]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#speicherstatus-und-konflikte" >}}).
+{{% /alert %}}
+
 ## Ändern, Konflikte und Zurückziehen
 
-Öffnen Sie ein Feld, ändern Sie seine Eigenschaften und wählen Sie ausdrücklich **Speichern**. **Abbrechen** speichert die Eingaben im Panel nicht. Speichern Sie vor dem Wechsel zu einem anderen Feld oder Einstellungsbereich; eine Rückfrage ist kein allgemeiner Schutz für jede ungespeicherte Änderung. Umordnen in der Liste, Zurückziehen und Wiederaktivieren sind eigene Speicheraktionen.
+Öffnen Sie ein Feld, ändern Sie seine Eigenschaften im Register **Feld** und wählen Sie ausdrücklich **Speichern**. **Abbrechen** speichert diese Feldeigenschaften nicht; bereits gespeicherte Regeln bleiben erhalten. Speichern Sie vor dem Wechsel zu einem anderen Feld oder Einstellungsbereich; eine Rückfrage ist kein allgemeiner Schutz für jede ungespeicherte Änderung. Umordnen in der Liste, Zurückziehen und Wiederaktivieren sind eigene Speicheraktionen.
 
 Bei **Jemand hat die Felder inzwischen geändert.** wurde Ihre Speicherung nicht übernommen. Prüfen Sie den nun gespeicherten Stand. Hat jemand dasselbe Feld geändert, zeigt das Panel dessen aktuellen Stand; erfassen Sie Ihre Änderung erneut. Wiederholen Sie das Speichern erst nach diesem Vergleich.
 
@@ -120,3 +138,19 @@ Das Löschen kann auch bei null aktuellen Werten abgelehnt werden. Das Panel nen
 - Eine gespeicherte Ansicht verwendet es als Filter, Spalte oder Sortierung. Bei einer privaten Ansicht einer anderen Person bleibt deren Name verborgen; die besitzende Person muss die Verwendung dort entfernen.
 
 Entfernen Sie keine benötigten Regeln, Ansichten oder Verlaufsdaten nur, um eine Löschung zu erzwingen. Lassen Sie das Feld im Zweifel zurückgezogen. Bei einer zwischenzeitlichen Änderung prüfen Sie den aktuellen Stand, bevor Sie die Aktion erneut ausführen.
+
+## Personenfelder einrichten
+
+Unter **Einstellungen → System → Felder → Personen** verwalten Sie die Definitionen eigener Personenfelder. Das ist nicht das Erfassen eines Werts auf einer Person oder im eigenen Profil: Die Personenseite und **Neue Person** bieten hier konfigurierte eigene Felder nicht zur Eingabe an. Ein Anzeigeort in der Definition allein schafft dort keine Eingabemöglichkeit.
+
+1. Wählen Sie **Feld hinzufügen**, erfassen Sie die deutsche **Beschriftung** und wählen Sie den **Typ**.
+2. Öffnen Sie mit **Weiter** das Panel und ergänzen Sie Beschriftungen, Hilfetexte und gegebenenfalls Auswahloptionen in **DE**, **EN** und **FR**. Legen Sie Anzeigeorte und Zugriff fest.
+3. Wählen Sie **Speichern** und warten Sie auf **Feld angelegt.** Die Definition ist damit gespeichert, aber noch kein Wert auf einer Person erfasst.
+
+Für Personenfelder gelten eigene Grenzen:
+
+- **Sichtbar für** bietet **Alle, die die Person sehen** oder **Nur mit einem bestimmten Recht**. **Bearbeitbar für** bietet **Alle, die die Person bearbeiten dürfen** oder ein bestimmtes Recht. Diese Vorgaben ersetzen weder Personenrechte noch einen verfügbaren Eingabeort.
+- Personenfelder haben weder **Gilt für die ganze Serie** noch ein Register **Regeln**.
+- Ein freiwilliges Personenfeld können Sie nicht zum **Pflichtfeld** machen. Ein vorhandenes Pflicht-Personenfeld kann das Anlegen unter **Neue Person** verhindern, weil der Dialog es nicht ausfüllen kann. Stimmen Sie das weitere Vorgehen mit Ihrer ROOMS-Betreuung ab, statt eine fachlich benötigte Pflichtangabe ungeprüft abzuschalten. Bei einem bereits als Pflichtfeld gespeicherten Feld können Sie die Pflicht ausschalten; danach lässt sie sich hier nicht wieder einschalten.
+- Bei **Datum** und **Datum und Zeit** bietet **Standardwert** nur **Keiner** oder einen festen Tag beziehungsweise Zeitpunkt. **Heute** und **Jetzt** stehen nicht zur Wahl.
+- **Zurückziehen** löscht vorhandene Werte nicht. Daraus folgt keine Anzeige dieser Werte auf der Personenseite in cordivo.

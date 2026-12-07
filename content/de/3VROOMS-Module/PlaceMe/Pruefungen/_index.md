@@ -14,7 +14,7 @@ Sie sind in cordivo angemeldet und besitzen beide globalen Rechte:
 - **Darf Sektion 'Einstellungen' nutzen** (105).
 - **Darf Konfiguration System verwalten** (26).
 
-Öffnen Sie **Einstellungen → Buchungen → Prüfungen**. Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
+Öffnen Sie **Einstellungen → Regeln → Buchungen → Prüfungen**. Prüfregeln zu einem eigenen Buchungsfeld können Sie auch direkt an diesem [Feld im Register **Regeln**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#regeln-direkt-am-buchungsfeld-bearbeiten" >}}) bearbeiten. Beide Zugänge ändern dieselben zentralen Regeln. Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
 
 ## Geltungsbereich festlegen
 
@@ -37,7 +37,7 @@ Vollständige Änderungen werden automatisch gespeichert. Neue Regeln sind zunä
 {{% /alert %}}
 
 1. Wählen Sie **Regel hinzufügen** und schalten Sie die neue Regel auf **Inaktiv**.
-2. Geben Sie einen aussagekräftigen **Titel** ein. Legen Sie Ressourcen, Vorgänge und die Gruppen der speichernden Person fest.
+2. Geben Sie in der obersten Zeile einen aussagekräftigen **Titel** ein. Buchende sehen ihn, wenn die Prüfung ablehnt. Legen Sie Ressourcen, Vorgänge und die Gruppen der speichernden Person fest.
 3. Wählen Sie unter **Wenn** ein Bedingungsfeld, den Vergleich und die nötigen Vergleichswerte. Mit **und** müssen Bedingungen gemeinsam zutreffen; **oder** beginnt eine alternative Gruppe. Eine vollständig erfüllte Gruppe genügt.
 4. Erfassen Sie unter **Meldung** den Grund der Ablehnung und eine mögliche Korrektur. Optional können Sie unter **Feld markieren** den **Titel** oder **Kostenträger** hervorheben.
 5. Warten Sie auf **Gespeichert**. Vervollständigen oder korrigieren Sie Eingaben mit einer Fehlermeldung. Bei Speicherfehlern und Konflikten gelten dieselben [Speicherstatus und Aktionen wie für Farbregeln]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#speicherstatus-und-konflikte" >}}).

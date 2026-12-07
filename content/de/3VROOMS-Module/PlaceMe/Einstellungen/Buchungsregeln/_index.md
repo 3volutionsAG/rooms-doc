@@ -2,10 +2,10 @@
 title: "Buchungsregeln und allgemeine Vorgaben verwalten"
 linkTitle: "Buchungsregeln"
 weight: 16
-description: 'Feldwerte, Statuswahl, gesperrte Aktionen, Mails und die allgemeinen Buchungsvorgaben in cordivo einstellen'
+description: 'Genehmigung, Feldwerte, Statuswahl, gesperrte Aktionen und Mails regeln sowie allgemeine Buchungsvorgaben finden'
 ---
 
-Unter **Einstellungen → Buchungen** legen Sie fest, wie cordivo Buchungen verarbeitet. Wählen Sie den Bereich nach dem gewünschten Ergebnis. Die [eigenen Buchungsfelder]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) verwalten Sie separat unter **Felder**, Ablehnungen mit Meldungen unter [**Prüfungen**]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}).
+Unter **Einstellungen → Regeln → Buchungen** legen Sie fest, wie cordivo Buchungen verarbeitet. Wählen Sie **Genehmigung**, **Prüfungen**, **Werte**, **Gesperrte Aktionen**, **Mails** oder **Türen** nach dem gewünschten Ergebnis. Die [eigenen Felder]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) verwalten Sie unter **System → Felder**, allgemeine Vorgaben unter **System → Allgemein**.
 
 ## Voraussetzung
 
@@ -20,8 +20,8 @@ Diese Anleitung beschreibt die Regeln für Buchungen in cordivo. Sie ersetzt kei
 | --- | --- | --- |
 | **Werte** | Ein eigenes Feld beim Anlegen vorbelegen oder beim Anlegen und Ändern aus anderen Angaben ableiten. | Die erste passende Regel **je Feld** gilt. |
 | **Prüfungen** | Die Buchung mit einer Meldung ablehnen. | Alle passenden Prüfungen lehnen ab; cordivo zeigt ihre Meldungen. |
-| **Provisorisch setzen** | Eine neue oder geänderte Buchung zur Bestätigung auf provisorisch setzen, nie automatisch definitiv bestätigen. | Die erste passende Regel gilt. |
-| **Wählbare Status** | Bestimmte Status aus der Auswahl entfernen. | Alle passenden Regeln schränken die Auswahl ein. |
+| **Genehmigung → Bestätigung verlangen** | Eine neue oder geänderte Buchung zur Bestätigung auf provisorisch setzen, nie automatisch definitiv bestätigen. | Die erste passende Regel gilt. |
+| **Genehmigung → Wählbare Status** | Bestimmte Status aus der Auswahl entfernen. | Alle passenden Regeln schränken die Auswahl ein. |
 | **Gesperrte Aktionen** | Annullieren, Freigeben, Beenden oder **Als nicht erschienen melden** unter Bedingungen sperren. | Jede passende Regel kann die Aktion sperren. |
 | **Mails** | Eine Mail ergänzen, eine Standardmail ersetzen oder unterdrücken; eine Änderungsmail durch eine Regel auslösen. | Jede ergänzte Mail wird eingeplant. Je Standardmail entscheidet die erste passende Regel, die sie sendet, ersetzt oder unterdrückt. |
 | **Türen** | Beim Check-in die am Raum zugeordneten Türen ansprechen; siehe [Türzuordnung und Simulator]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}). | Mehrere passende Regeln führen zu einer gemeinsamen Türanfrage. Eine nicht zuverlässig auswertbare Türregel verhindert das Öffnen. |
@@ -29,16 +29,18 @@ Diese Anleitung beschreibt die Regeln für Buchungen in cordivo. Sie ersetzt kei
 
 Wo die erste passende Regel entscheidet, ordnen Sie spezielle Fälle oberhalb allgemeiner Regeln an. Eine neue Regel prüft oder verändert bestehende Buchungen nicht rückwirkend; ihre Wirkung zeigt sich beim nächsten passenden Vorgang.
 
+**Genehmigung** zeigt beide Teile auf einer Seite, jeweils mit eigener Reihenfolge und **Regel hinzufügen**. Wer eine Buchung bestätigt, legen Sie weiterhin im Ablauf der Ressource fest. Gespeicherte Produktlinks zu den früheren Einzelbereichen öffnen den zugehörigen Teil; Links zu **Felder** oder **Allgemein** führen zu deren Verwaltung unter **System**.
+
 ## Regeln sicher einrichten
 
 {{% alert title="Automatische Speicherung und unmittelbare Wirkung" color="warning" %}}
 Vollständige Änderungen an Regeln speichern automatisch. Neue Regeln sind zunächst **Aktiv**. Schalten Sie einen neuen Entwurf vor dem Vervollständigen auf **Inaktiv**, wenn er noch nicht wirken soll. Auch eine Änderung an einer vorhandenen aktiven Regel wirkt nach erfolgreicher Speicherung. Testen Sie mit abgestimmten Buchungen und Empfängern; gespeicherte Testbuchungen und versandte Mails sind keine Simulation.
 {{% /alert %}}
 
-1. Öffnen Sie den gewünschten Bereich unter **Einstellungen → Buchungen**, wählen Sie **Regel hinzufügen** und stellen Sie den Entwurf auf **Inaktiv**.
-2. Erfassen Sie den **Titel** der Regel. Bei sperrenden Regeln muss er den Grund für Buchende verständlich benennen.
+1. Öffnen Sie den gewünschten Bereich unter **Einstellungen → Regeln → Buchungen**, wählen Sie **Regel hinzufügen** und stellen Sie den Entwurf auf **Inaktiv**. Unter **Genehmigung** wählen Sie die Aktion im gewünschten Teil.
+2. Falls die Karte einen **Titel** anbietet, erfassen Sie ihn in der obersten Zeile. Bei **Prüfungen**, **Bestätigung verlangen**, **Wählbare Status** und **Gesperrte Aktionen** sehen Buchende ihn, wenn die Regel etwas verhindert. Benennen Sie den Grund verständlich.
 3. Begrenzen Sie die Ressourcen und Standorte sowie die angebotenen Vorgänge und Benutzergruppen. Für Gruppen zählt die **handelnde Person**, nicht automatisch die organisierende Person einer Buchung. Ausgewählte Standorte schliessen ihre Unterstandorte ein.
-4. Legen Sie unter **Wenn** die Bedingungen fest. **und** verbindet gemeinsam erforderliche Bedingungen; **oder** beginnt eine Alternative. Eine vollständig erfüllte Gruppe genügt. Unter **Felder der Buchung** stehen aktive eigene Felder mit typgerechten Vergleichen zur Verfügung. Mailregeln dürfen auch ohne Bedingung für den gesamten gewählten Geltungsbereich gelten.
+4. Legen Sie unter **Wenn** die Bedingungen fest. **und** verbindet gemeinsam erforderliche Bedingungen; **oder** beginnt eine Alternative. Eine vollständig erfüllte Gruppe genügt. Unter **Felder der Buchung** stehen aktive eigene Felder mit typgerechten Vergleichen zur Verfügung. Wert- und Mailregeln dürfen ohne Bedingung für den gesamten gewählten Geltungsbereich gelten. Dann zeigt die Karte **Bedingung hinzufügen**; damit schränken Sie die Regel bei Bedarf ein.
 5. Vervollständigen Sie das Ergebnis, beispielsweise Zielfeld und Wert, gesperrten Status oder Mailvorlage und Empfänger. Warten Sie auf **Gespeichert**. Prüfen Sie Reihenfolge und [Speicherstatus, Wiederholen und Konflikte]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#speicherstatus-und-konflikte" >}}).
 6. Aktivieren Sie die geprüfte Regel, warten Sie erneut auf **Gespeichert** und testen Sie passende und nicht passende Fälle sowie die betroffenen Benutzergruppen. Prüfen Sie beim Buchen Status, Meldungen und tatsächlich gespeicherte Werte; bei Mails zusätzlich die Empfänger und die Zustellung.
 
@@ -50,11 +52,13 @@ Die Vorschau oder das Statusangebot ersetzt die Prüfung beim Speichern nicht. E
 
 **leite ab** übernimmt den Wert aus einer angebotenen passenden Quelle, etwa einem anderen eigenen Feld der Buchung oder der organisierenden Person. Das abgeleitete Feld ist für Benutzende schreibgeschützt. Verwenden Sie nur die angebotenen Quellen; daraus folgt keine allgemeine Übernahme sämtlicher Anlass- oder Personendaten.
 
+Soll ein Feld bei jeder passenden Buchung vorbelegt oder abgeleitet werden, können Sie die letzte Bedingung einer Wertregel entfernen. Ressourcen, Vorgänge und Benutzergruppen begrenzen die Wirkung weiterhin. Prüfen Sie dabei die Reihenfolge: Eine allgemeine Regel oberhalb spezieller Regeln kann deren Wirkung für dieses Feld verhindern. Am [gespeicherten Buchungsfeld im Register **Regeln**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#regeln-direkt-am-buchungsfeld-bearbeiten" >}}) können Sie dieselben Wertregeln bearbeiten.
+
 ### Status und Aktionen begrenzen
 
 **Wählbare Status** nimmt **Provisorisch**, **Temporär** oder **Definitiv** aus der erlaubten Auswahl. Es erteilt kein Buchungsrecht. Bleibt kein zulässiger Status übrig, kann die Buchung nicht abgeschlossen werden.
 
-**Provisorisch setzen** ist davon getrennt: Eine passende Regel führt die Buchung in den provisorischen Anfangsstatus des Ressourcenworkflows. Fehlt ein solcher Status, wird der Vorgang mit einem Hinweis abgelehnt. Prüfen Sie deshalb den Workflow, nicht nur das Statusmenü. Folgen wie Kosten, Bestellungen und weitere Prüfungen richten sich nach dem resultierenden Status.
+**Bestätigung verlangen** ist davon getrennt: Eine passende Regel führt die Buchung in den provisorischen Anfangsstatus des Ressourcenworkflows. Fehlt ein solcher Status, wird der Vorgang mit einem Hinweis abgelehnt. Prüfen Sie deshalb den Workflow, nicht nur das Statusmenü. Folgen wie Kosten, Bestellungen und weitere Prüfungen richten sich nach dem resultierenden Status.
 
 **Gesperrte Aktionen** schränkt bestehende Rechte ein und kann sie nie erweitern. Die Entscheidung bezieht sich auf die gespeicherte Buchung und die handelnde Person. Eine gesperrte Aktion wird in cordivo nicht angeboten; eine Regel, die eine Aktion erlaubt erscheinen lässt, ersetzt deren sonstige Voraussetzungen nicht.
 
@@ -72,12 +76,12 @@ Als Empfänger stehen **Ersteller**, **Organisator**, **Verantwortlich**, Gruppe
 **Inaktiv** erhält eine Regel, setzt aber ihre normale Wirkung aus. **Regel löschen** entfernt sie ohne zusätzliche Rückfrage; die anschliessende Meldung kann den zuletzt gespeicherten Stand mit **Rückgängig** wiederherstellen, solange der Editor geöffnet bleibt. Prüfen Sie danach Aktivierung, Position und Speicherstatus. Ungespeicherte Eingaben werden dadurch nicht wiederhergestellt.
 
 {{% alert title="Hinweis «Ersetzt altes Plugin» beachten" color="warning" %}}
-Das Ausschalten einer so gekennzeichneten Regel kann die im Hinweis genannten Buchungsaktionen sperren, statt nur eine Einschränkung zu entfernen. cordivo fragt vor dem Ausschalten nach. Stimmen Sie das Ausschalten oder Löschen mit Ihrer ROOMS-Betreuung ab. Ändern Sie diese Vorgaben nicht als Umgehung einer Sperre.
+Das Ausschalten einer so gekennzeichneten Regel kann die im Hinweis genannten Buchungsaktionen sperren, statt nur eine Einschränkung zu entfernen. cordivo fragt vor dem Ausschalten nach. Für solche Regeln ist **Regel löschen** nicht verfügbar. Stimmen Sie das Ausschalten mit Ihrer ROOMS-Betreuung ab. Ändern Sie diese Vorgaben nicht als Umgehung einer Sperre.
 {{% /alert %}}
 
 ## Allgemeine Vorgaben für Beenden und Bestellungen
 
-Öffnen Sie **Einstellungen → Buchungen → Allgemein**. Diese Vorgaben gelten unabhängig von einzelnen Regeln. **Änderungen speichern hier unmittelbar beim Ändern der Auswahl oder des Schalters.** Warten Sie den Abschluss ab. Bei einem Konflikt laden Sie den Stand mit **Neu laden** neu und erfassen Ihre Änderung danach erneut. Der separate Bereich **Einstellungen → Allgemein** hat dagegen eine ausdrückliche Speicheraktion.
+Öffnen Sie **Einstellungen → System → Allgemein**. Die Vorgabe zum **Beenden** liegt in der Kategorie **Buchungen**, **Lieferanten bei provisorischen Buchungen informieren** unter **Catering & Bestellungen**. Diese Vorgaben gelten unabhängig von einzelnen Regeln. Wählen Sie nach einer Änderung ausdrücklich **Speichern** und prüfen Sie **Keine ungespeicherten Änderungen**. Bei einem Konflikt vergleichen Sie den gespeicherten Stand, bevor Sie Ihre Änderung erneut erfassen und speichern.
 
 {{< bootstrap-table "table table-striped" >}}
 | Einstellung | Wirkung |
