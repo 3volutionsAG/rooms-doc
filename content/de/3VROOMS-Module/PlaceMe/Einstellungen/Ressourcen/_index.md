@@ -49,6 +49,10 @@ Für Türen gilt eine eigene Konfliktbehandlung; siehe [Türzuordnungen speicher
 
 Fügen Sie Dateien unter **Fotos und Dokumente** hinzu. Beachten Sie das angezeigte Dateigrössenlimit und die zugelassenen Fotoformate Ihrer Installation. Dateinamen müssen über Fotos und Dokumente hinweg eindeutig sein, auch bei unterschiedlicher Gross-/Kleinschreibung.
 
+Dateien laden bereits beim Hinzufügen hoch. Währenddessen sehen Sie Prozentanzeige und Fortschrittsbalken; ein Foto erscheint nach erfolgreichem Upload als Vorschaukachel. Eine zu grosse Datei wird beim Hinzufügen abgelehnt. Bei Fotos prüft ROOMS auch den tatsächlichen Bildinhalt: Das Umbenennen einer Datei in eine zugelassene Endung genügt nicht. Die Meldung nennt die erlaubten Fotoformate.
+
+**Speichern** wartet auf laufende Uploads und übernimmt die Änderungen anschliessend; bei einer Datei erscheint **Wartet auf 1 Datei …**. Bei **Liess sich nicht hochladen.** wählen Sie **Erneut versuchen** und speichern nach erfolgreichem Upload erneut. Entfernen oder ersetzen Sie abgelehnte Dateien. Solange eine hinzugefügte Datei fehlgeschlagen oder abgelehnt ist, werden die Ressourcenänderungen nicht gespeichert. Ein Upload allein übernimmt die Datei noch nicht in die Ressource.
+
 - Das erste Foto ist das **Titelbild**. Ändern Sie die Reihenfolge durch Ziehen oder mit **Als Titelbild**, **Nach vorne** und **Nach hinten**.
 - Dokumente bieten **Herunterladen**, **Nur intern zeigen** beziehungsweise **Auch extern zeigen** und **Entfernen**. Neue Dokumente sind zunächst **Auch extern sichtbar**. Prüfen Sie diese Auswahl, bevor Sie vertrauliche Unterlagen speichern.
 - Hinzufügen, Entfernen, Reihenfolge und Sichtbarkeit werden erst mit **Speichern** am Seitenende übernommen.
