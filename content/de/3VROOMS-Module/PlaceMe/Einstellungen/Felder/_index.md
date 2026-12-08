@@ -2,7 +2,7 @@
 title: "Eigene Felder für Buchungen und Personen verwalten"
 linkTitle: "Eigene Felder"
 weight: 15
-description: 'Felder unter System einrichten, Buchungsregeln direkt am Feld bearbeiten und die Grenzen von Personenfeldern beachten'
+description: 'Felder unter System einrichten, Buchungsregeln direkt am Feld bearbeiten und Personenfelder für Formular und Details freigeben'
 ---
 
 Eigene Felder ergänzen Buchungen oder Personen um Angaben, die Ihre Organisation benötigt. Sie bestimmen den Datentyp, die Beschriftung, die Anzeigeorte und wer einen Wert sehen oder ändern darf. Buchungs- und Personenfelder werden getrennt verwaltet; ein gleich benanntes Feld überträgt keine Werte zwischen beiden Objekten.
@@ -141,16 +141,17 @@ Entfernen Sie keine benötigten Regeln, Ansichten oder Verlaufsdaten nur, um ein
 
 ## Personenfelder einrichten
 
-Unter **Einstellungen → System → Felder → Personen** verwalten Sie die Definitionen eigener Personenfelder. Das ist nicht das Erfassen eines Werts auf einer Person oder im eigenen Profil: Die Personenseite und **Neue Person** bieten hier konfigurierte eigene Felder nicht zur Eingabe an. Ein Anzeigeort in der Definition allein schafft dort keine Eingabemöglichkeit.
+Unter **Einstellungen → System → Felder → Personen** verwalten Sie die Definitionen eigener Personenfelder. Die Werte erfassen Sie unter **Neue Person**, auf der Seite einer Person oder im eigenen **Profil**; siehe [Weitere Angaben]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#weitere-angaben" >}}). Anzeigeorte und Feldzugriff bestimmen, was dort angeboten wird.
 
 1. Wählen Sie **Feld hinzufügen**, erfassen Sie die deutsche **Beschriftung** und wählen Sie den **Typ**.
-2. Öffnen Sie mit **Weiter** das Panel und ergänzen Sie Beschriftungen, Hilfetexte und gegebenenfalls Auswahloptionen in **DE**, **EN** und **FR**. Legen Sie Anzeigeorte und Zugriff fest.
+2. Öffnen Sie mit **Weiter** das Panel und ergänzen Sie Beschriftungen, Hilfetexte und gegebenenfalls Auswahloptionen in **DE**, **EN** und **FR**. Wählen Sie **Formular** für die Eingabe und bei Bedarf **Details** für die Anzeige gespeicherter Werte. Legen Sie **Sichtbar für**, **Bearbeitbar für**, **Pflichtfeld** und die Eingabevorgaben fest.
 3. Wählen Sie **Speichern** und warten Sie auf **Feld angelegt.** Die Definition ist damit gespeichert, aber noch kein Wert auf einer Person erfasst.
+4. Prüfen Sie die Felder in **Neue Person** und auf einer Personenseite mit den vorgesehenen Berechtigungen. **Anlegen** erstellt tatsächlich eine Person; stimmen Sie einen solchen Test vorher ab.
 
 Für Personenfelder gelten eigene Grenzen:
 
-- **Sichtbar für** bietet **Alle, die die Person sehen** oder **Nur mit einem bestimmten Recht**. **Bearbeitbar für** bietet **Alle, die die Person bearbeiten dürfen** oder ein bestimmtes Recht. Diese Vorgaben ersetzen weder Personenrechte noch einen verfügbaren Eingabeort.
+- **Sichtbar für** bietet **Alle, die die Person sehen** oder **Nur mit einem bestimmten Recht**. **Bearbeitbar für** bietet **Alle, die die Person bearbeiten dürfen** oder ein bestimmtes Recht. Ein Feldrecht ersetzt weder den Zugriff auf die Person noch deren Bearbeitungsberechtigung.
 - Personenfelder haben weder **Gilt für die ganze Serie** noch ein Register **Regeln**.
-- Ein freiwilliges Personenfeld können Sie nicht zum **Pflichtfeld** machen. Ein vorhandenes Pflicht-Personenfeld kann das Anlegen unter **Neue Person** verhindern, weil der Dialog es nicht ausfüllen kann. Stimmen Sie das weitere Vorgehen mit Ihrer ROOMS-Betreuung ab, statt eine fachlich benötigte Pflichtangabe ungeprüft abzuschalten. Bei einem bereits als Pflichtfeld gespeicherten Feld können Sie die Pflicht ausschalten; danach lässt sie sich hier nicht wieder einschalten.
+- **Pflichtfeld** verlangt eine Angabe von Personen, die das Feld bearbeiten dürfen. Sorgen Sie dafür, dass diese das Feld sehen und im **Formular** ausfüllen können. Das Aktivieren der Pflicht füllt bestehende Personen nicht nachträglich aus. Prüfen Sie neue Pflichtangaben auch an bestehenden Personen, bevor Sie sie allgemein einsetzen.
 - Bei **Datum** und **Datum und Zeit** bietet **Standardwert** nur **Keiner** oder einen festen Tag beziehungsweise Zeitpunkt. **Heute** und **Jetzt** stehen nicht zur Wahl.
-- **Zurückziehen** löscht vorhandene Werte nicht. Daraus folgt keine Anzeige dieser Werte auf der Personenseite in cordivo.
+- **Zurückziehen** entfernt das Feld aus der Eingabe, löscht vorhandene Werte aber nicht. Ausgefüllte Werte bleiben mit **Details** und dem entsprechenden Leserecht auf der Personenseite sichtbar.

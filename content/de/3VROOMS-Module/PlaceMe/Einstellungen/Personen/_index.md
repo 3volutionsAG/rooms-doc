@@ -73,7 +73,13 @@ Bei einem Konflikt in **Mitteilungen** übernimmt **Übernehmen** die gespeicher
 
 Diese persönlichen Angaben werden auch von der klassischen ROOMS-Oberfläche verwendet. Prüfen Sie nach dem Speichern die betroffene Suche oder Kalenderansicht; ihre eigene Auswahl wird dadurch nicht pauschal zurückgesetzt.
 
-Eigene Personenfelder konfiguriert die berechtigte Administration unter [**Einstellungen → System → Felder → Personen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#personenfelder-einrichten" >}}). Die Definition eines Felds macht dessen Wert nicht auf dieser Personenseite, im eigenen Profil oder unter **Neue Person** bearbeitbar. Verwechseln Sie die Feldverwaltung nicht mit der Erfassung persönlicher Angaben.
+### Weitere Angaben
+
+Unter **Weitere Angaben** erscheinen die für Sie sichtbaren eigenen Personenfelder in der Reihenfolge der Einstellungen. Das gilt auch im eigenen Profil. Aktive Felder mit dem Anzeigeort **Formular** können Sie bearbeiten, wenn Sie sowohl die Person als auch das Feld ändern dürfen. Ein Feldrecht allein ersetzt das Personenänderungsrecht nicht; im eigenen aktiven Profil gilt die eigene Bearbeitungsmöglichkeit zusammen mit dem Feldzugriff.
+
+Ausgefüllte Felder mit dem Anzeigeort **Details** bleiben auch nach dem Zurückziehen sichtbar, soweit Ihre Leserechte dies erlauben. Reine Detailfelder sind schreibgeschützt. Ohne Änderungsrecht zeigt die Seite die sichtbaren ausgefüllten Werte als Text. Fehlt eine erwartete Angabe, lassen Sie Anzeigeort und **Sichtbar für** durch die Administration prüfen.
+
+Ändern Sie die zugänglichen Werte und wählen Sie **Speichern**. Pflichtangaben und Formatfehler stehen am Feld; bei einem **Ja/Nein**-Pflichtfeld zählt auch **Nein** als Antwort. Bei gleichzeitigen Änderungen gilt die oben beschriebene Konfliktbehandlung je Feld. Die Definitionen verwaltet die berechtigte Administration unter [**Einstellungen → System → Felder → Personen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#personenfelder-einrichten" >}}).
 
 ### Buchen
 
@@ -147,8 +153,9 @@ Die persönlichen Einstellungen ersetzen weder die eingerichteten Benachrichtigu
 
 1. Öffnen Sie **Einstellungen → Personen** und wählen Sie **Neue Person**. Erforderlich ist **Darf Personen erstellen** (1).
 2. Geben Sie **Vorname**, **Nachname** und **Sprache** an. Ergänzen Sie bei Bedarf **E-Mail** und, wenn angeboten und erlaubt, **Organisation**.
-3. Prüfen Sie die Angaben und wählen Sie **Anlegen**. Gruppen, Kostenträger und Einstellungen stammen aus der Vorlage für neue Personen; ohne angegebene Personalnummer wird eine erzeugt.
-4. Prüfen Sie die anschliessend geöffnete Personenseite und ergänzen Sie die zugänglichen Angaben. Speichern Sie weitere Änderungen ausdrücklich.
+3. Ergänzen Sie die angebotenen eigenen Personenfelder. Der Dialog zeigt die aktiven, für Sie sichtbaren **Formular**-Felder in Einstellungsreihenfolge und berücksichtigt die Standardwerte. Prüfen Sie vorbelegte Werte. Leer gelassene Datumsfelder übernehmen beim Anlegen den konfigurierten Standardwert, sofern vorhanden. Nicht mehr angebotene Auswahloptionen werden nicht als Standardwert übernommen.
+4. Prüfen Sie die Angaben und wählen Sie **Anlegen**. Bei **Diese Angabe fehlt.** ergänzen Sie das genannte Pflichtfeld; korrigieren Sie Formatfehler direkt am Feld. Gruppen, Kostenträger und Einstellungen stammen aus der Vorlage für neue Personen; ohne angegebene Personalnummer wird eine erzeugt.
+5. Prüfen Sie die anschliessend geöffnete Personenseite und ergänzen Sie die zugänglichen Angaben. Speichern Sie weitere Änderungen ausdrücklich.
 
 Das Anlegen einer Person richtet auf dieser Seite keine Anmeldung mit Passwort oder sonstige Zugangsmittel ein. Verwenden Sie für die Zugangsverwaltung die dafür vorgesehenen Funktionen der klassischen ROOMS-Oberfläche.
 

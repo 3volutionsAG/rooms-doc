@@ -57,6 +57,12 @@ Tragen Sie im Feld **Wert** für jeden dieser drei Parameter einen ganzzahligen 
 Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROOMS Worker nicht. Die Webanwendung bleibt verfügbar, damit Sie die Konfiguration korrigieren können. Prüfen Sie vertragliche und gesetzliche Aufbewahrungspflichten, bevor Sie einen Wert verringern: Beim nächsten Bereinigungslauf kann ROOMS dadurch weitere ältere Daten löschen.
 {{% /alert %}}
 
+### Maximale Dateigrösse für Uploads
+
+**KonfigurationIdMaxUploadFileSize** (ID 3) legt die maximale Grösse je hochgeladener Datei in Bytes fest. Ein positiver ganzzahliger Wert gilt als Grenze; eine Datei genau an der Grenze ist zulässig. Fehlt der Wert, ist er ungültig oder nicht positiv, verwendet ROOMS **10 MB (10485760 Bytes)**. **0** sperrt Uploads deshalb nicht. Ein vorhandener positiver Grenzwert bleibt massgebend.
+
+Diese Vorgabe gilt für die entsprechenden Datei-Uploads in cordivo und der klassischen ROOMS-Oberfläche, auch für Buchungsbeilagen über das Outlook-Add-in. Zulässige Dateitypen werden unabhängig von der Grösse geprüft. Beachten Sie in cordivo den am Upload angezeigten Grenzwert.
+
 ### Liste der Konfigurationen
 
 {{< bootstrap-table "table table-striped" >}}
@@ -102,7 +108,7 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 | 19 | IntelliboxMaxRecords | Hält die Anzahl der maximalen visualisierten Einträge (falls das Such-resultat grösser ist). | 15 |
 | 52 | Kalender max. Anzahl dargestellter Ressourcen. | Konfiguriert, wieviele Ressourcen im Kalender maximal angezeigt werden sollen. Achtung: bei mehr als 100 Ressourcen ist eine schlechte Performance möglich. | 100 |
 | 108 | KalenderViewTeilnehmerAnzeigen | Wenn aktiviert, können über die Kalender Ansicht Teilnehmer und dessen Free/Busy Informationen angezeigt werden. | true |
-| 3 | KonfigurationIdMaxUploadFileSize | Definiert die maximale Dateigrösse beim Datei- Upload. | 5242880 |
+| 3 | KonfigurationIdMaxUploadFileSize | Maximale Dateigrösse je Upload in Bytes. Ohne gültigen positiven Wert gelten 10 MB; 0 deaktiviert Uploads nicht. | 10485760 |
 | 66 | Laufende Buchungen gelten als vergangen | Falls aktiviert können Benutzer ohne Vergangenheitsrecht keine bereits laufenden Buchungen bearbeiten. | true |
 | 34 | Listen: Anzahl Stunden vor laufender Reservation | Anzahl Stunden vorher zu Berücksichtigen beim Suchen einer Reservation | 2 |
 | 2 | Lock-Timeout | Standardwert für die Zeitdauer, nach der ein ausgecheckter Record wieder bearbeitet werden kann (Anzahl Minuten). | 5 |
