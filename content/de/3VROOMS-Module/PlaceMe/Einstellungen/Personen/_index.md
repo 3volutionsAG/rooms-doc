@@ -37,7 +37,7 @@ Für die Zuordnung einer Organisation und den Standardkostenträger gelten zusä
 3. Nutzen Sie die Suche für Vorname, Nachname, E-Mail, Telefon, Mobile oder externe ID. Mit **+ Filter** schränken Sie die Treffer beispielsweise nach Status, Sprache oder Organisation ein. **Organisation ist innerhalb** schliesst untergeordnete Organisationen ein.
 4. Öffnen Sie die Person über ihren Namen oder ihre Zeile. Über **Personen** oberhalb der geöffneten Seite kehren Sie zur Liste mit derselben Ansicht, denselben Filtern, derselben Suche und Seite zurück.
 
-Am Computer zeigt die Tabelle zunächst **Name**, **Organisation**, **E-Mail**, **Telefon** und **Status**. Über die Spaltenauswahl ergänzen und ordnen Sie weitere Angaben. **Name** zeigt Vorname und Nachname, sortiert aber nach Nachname und danach Vorname. Auf dem Telefon zeigt die Liste kompakte Zeilen mit Name und Organisation; inaktive Personen sind gekennzeichnet.
+Am Computer zeigt die Tabelle zunächst **Name**, **Organisation**, **E-Mail**, **Telefon** und **Status**. Über die Spaltenauswahl ergänzen und ordnen Sie weitere Angaben. **Name** zeigt **Vorname Nachname** und sortiert nach diesem angezeigten Namen. Die Personenauswahl in anderen Formularen behält dagegen ihre Sortierung nach Nachname. Auf dem Telefon zeigt die Liste kompakte Zeilen mit Name und Organisation; inaktive Personen sind gekennzeichnet.
 
 Die Liste verwendet das [Ansichtskonzept von cordivo]({{< relref "3VROOMS-Module/PlaceMe/_index.md#ansichten-speichern-und-teilen" >}}). Eigene Personenansichten sind von Buchungsansichten getrennt. Speichern Sie eine angepasste Auswahl als eigene Ansicht, wenn Sie sie wiederverwenden möchten.
 

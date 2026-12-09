@@ -46,6 +46,16 @@ Vollständige Änderungen an Regeln speichern automatisch. Neue Regeln sind zun�
 
 Die Vorschau oder das Statusangebot ersetzt die Prüfung beim Speichern nicht. Eine zwischenzeitliche Regeländerung kann einen zuvor erlaubten Abschluss verhindern.
 
+### Beginn, Beginndatum und Dauer unterscheiden
+
+Wählen Sie die angebotenen Felder nach ihrer Bedeutung. Die Bezeichnungen entsprechen denen in Filtern, Listen und Exportzuordnungen; je nach Regelart steht nur ein Teil der Felder zur Verfügung. Eine Beziehung nennt die betroffene Angabe, beispielsweise **Organisiert von** oder **Ressource: Kurzname**.
+
+- **Beginn** ist Datum und Uhrzeit der Buchung. In Regeln wird der eingegebene Vergleichswert mit der Uhrzeit am Ressourcenstandort verglichen, nicht automatisch mit Ihrer Profilzeitzone. Prüfen Sie Regeln für Ressourcen in unterschiedlichen Zeitzonen besonders sorgfältig.
+- **Beginndatum** ist nur der Kalendertag des Buchungsbeginns am Ressourcenstandort. Eine Buchung kurz vor Mitternacht kann deshalb zu einem anderen Tag gehören als in UTC oder in Ihrer Profilzeitzone.
+- **Dauer** ist die Zeit zwischen Beginn und Ende ohne Vor- und Nachlauf. Erfassen Sie den Vergleichswert in den im Editor angegebenen **Stunden**.
+
+Prüfen Sie die Regel vor der Aktivierung mit passenden und nicht passenden Zeitpunkten, bei Datumsgrenzen auch mit einer Buchung nahe Mitternacht.
+
 ### Werte vorbelegen oder ableiten
 
 **belege vor** setzt beim Anlegen einen konstanten Wert, wenn das betreffende Feld im Vorschlag leer ist. Eine vorhandene Eingabe bleibt erhalten.

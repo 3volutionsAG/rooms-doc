@@ -51,6 +51,22 @@ Die Verbindungsprüfung prüft Anmeldung und Server-Schlüssel, nicht den Zielor
 
 Die Formatvorgaben sind Semikolon, UTF-8 ohne BOM, Windows-Zeilenende (CRLF) und keine Kopfzeile. Den Dateinamen für den Versand stellen Sie an der Automation ein.
 
+### Angaben und Auswahlwerte zuordnen
+
+Die angebotenen Angaben verwenden dieselben Feldbezeichnungen wie Regeln, Filter und Listen. Wählen Sie die Quelle nach ihrer Bedeutung: **Beginn** enthält Datum und Uhrzeit, **Beginndatum** nur den Kalendertag am Ressourcenstandort. **Dauer** liefert die Zeit zwischen Beginn und Ende als Dezimalstunden, beispielsweise `1.5` für eineinhalb Stunden, ohne Vor- und Nachlauf. Das ist ein anderes Format als `h:mm` beim CSV-Download aus **Übersichten**.
+
+Bei Auswahlfeldern wie **Status** oder **Standort** legen Sie unter **Senden als** die Form fest:
+
+{{< bootstrap-table "table table-striped" >}}
+| Form | Inhalt |
+| --- | --- |
+| **Schlüssel** | Der technische Schlüssel des gewählten Werts, beispielsweise die Status-ID. Verwenden Sie ihn, wenn das Zielsystem diesen Schlüssel erwartet. |
+| **Bezeichnung** | Der lesbare Text in der Übertragungssprache, beispielsweise die Statusbezeichnung. |
+| **Pfad** | Bei hierarchischen Auswahlen wie dem Standort die übersetzte Hierarchie, beispielsweise **Bern, 2. OG**. Diese Form steht nur bei dafür geeigneten Angaben zur Verfügung. |
+{{< /bootstrap-table >}}
+
+Die Auswahl zeigt für eine vorhandene Vorschaubuchung Beispielwerte. Prüfen Sie die erwartete Form mit dem Empfänger und kontrollieren Sie auch die Vorschau nach Umformungen oder einer **Übersetzung**. Ihre selbst vergebenen Spaltennamen und die optionale Kopfzeile richten sich nach der Exportdatei, nicht nach der Spaltenauswahl unter **Übersichten**.
+
 ### Vorschau, Download und Änderungen
 
 Die Vorschau berücksichtigt die aktuellen Eingaben und zeigt bis zu **fünf Buchungen** sowie die ersten Dateizeilen. Sie berücksichtigt keinen Übertragungsstand einer Automation. Bei aufwendigeren Auswahlen oder Wertetabellen kann die Prüfung begrenzt sein; beachten Sie Hinweise wie **mindestens** bei den Anzahlen.
