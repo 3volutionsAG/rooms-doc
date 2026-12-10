@@ -209,6 +209,35 @@ Mit `Persist Security Info=True` bleibt das Passwort über die Verbindungszeiche
 
 Prüfen Sie vor der Änderung, ob die Verbindung zur betroffenen Installation und Datenbank gehört. Sichern Sie die bisherige Konfiguration und verteilen Sie die geänderte Datei an alle drei Komponenten. Starten Sie die betroffenen Komponenten in einem abgestimmten Wartungsfenster neu. Wiederholen Sie anschliessend den zuvor fehlgeschlagenen Auftrag und prüfen Sie dessen Ergebnis sowie die Ereignisanzeige. Eine erfolgreiche Anmeldung allein bestätigt noch keinen erfolgreichen Export.
 
+### Personenupdates gezielt protokollieren
+
+Aktivieren Sie zusätzliche Request-Diagnosedaten nur für einen konkreten Supportfall. Diese Protokollierung ist für den Legacy-Personenupdate und das Erstellen beziehungsweise Aktualisieren von Personen über RoomsPro vorgesehen, nicht für beliebige Anfragen. Auf Information-Stufe werden Methode, Route und Antwortstatus protokolliert. Auf Debug-Stufe kommen gefilterte Eingangsdaten hinzu. Ohne passende Freigabe für das SQL-Logziel erscheinen diese Einträge nicht in der Ereignisanzeige; dessen Standardschwelle ist `Warning`.
+
+Ergänzen Sie für den Legacy-Personenupdate die folgenden Werte im vorhandenen `Serilog`-Abschnitt der zentralen `appsettings.operator.json`. Führen Sie die Einträge mit bestehenden Overrides zusammen, statt andere Einstellungen zu ersetzen:
+
+```json
+{
+  "Serilog": {
+    "MinimumLevel": {
+      "Override": {
+        "Garaio.Products.Rooms.Web.Controllers.Api.V1.PersonController.RequestPayload": "Debug"
+      }
+    },
+    "LegacySql": {
+      "Override": {
+        "Garaio.Products.Rooms.Web.Controllers.Api.V1.PersonController.RequestPayload": "Debug"
+      }
+    }
+  }
+}
+```
+
+Beide Overrides sind erforderlich: `Serilog:MinimumLevel:Override` erlaubt die Debug-Meldung in der Anwendung; `Serilog:LegacySql:Override` erlaubt ihre Speicherung für die Ereignisanzeige. Für das Erstellen von Personen über RoomsPro verwenden Sie stattdessen in beiden Abschnitten `RoomsPro.Web.Api.Users.CreateUser.RequestPayload`, für Aktualisierungen `RoomsPro.Web.Api.Users.UpdateUser.RequestPayload`. Aktivieren Sie nur den benötigten Kontext, nicht pauschal Debug für die ganze Anwendung.
+
+Verteilen Sie die Datei wie unter [Konfiguration verteilen und prüfen](#konfiguration-verteilen-und-prüfen) beschrieben. Starten Sie die betroffenen ROOMS-Web- beziehungsweise RoomsPro-API-Prozesse in einem abgestimmten Wartungsfenster neu. Prüfen Sie nach dem nächsten betroffenen Vorgang den passenden Kontext mit Ereignistyp **Alle** in der [Ereignisanzeige]({{< relref "3VROOMS/Einstellungen/System/Ereignisanzeige/_index.md#personenupdates-untersuchen" >}}). Die Einträge können trotz Filterung Personendaten enthalten und auch an weitere konfigurierte Debug-Logziele wie Datei, Konsole oder Telemetrie gelangen. Stimmen Sie Zugriff, Weitergabe und Aufbewahrung ab.
+
+Stellen Sie nach Abschluss der Diagnose die vorherigen Werte wieder her, verteilen Sie die Konfiguration erneut und starten Sie die betroffenen Prozesse neu. Das Entfernen eines Overrides aus der Operator-Datei hebt einen gleichnamigen Wert in einer früher geladenen Konfigurationsdatei nicht auf. Bereits geschriebene Logeinträge bleiben davon unberührt.
+
 ### Logging und Lizenzen
 
 Logstufen und Logziele der Legacy-Anwendungslogik werden über `Serilog` in der `appsettings.operator.json` konfiguriert. `Serilog:LegacySql` steuert auch die entsprechenden Einträge des Workers in der Ereignisanzeige. Dessen Service-Sessions protokollieren mit der Quelle `RoomsPro.Worker`. `DiagnosticsWeb.config` und `DiagnosticsWindowsService.config` steuern das Logging nicht. Beim Start weist eine Warnung auf solche vorhandenen Dateien hin.
