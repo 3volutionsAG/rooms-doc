@@ -5,6 +5,8 @@ weight: 1
 description: 'In diesem Bereich legen Sie die Standorte der Ressourcen fest, fügen neue hinzu oder löschen Standorte.'
 ---
 
+Diese Anleitung beschreibt die klassische ROOMS-Oberfläche unter **Einstellungen → Basisdaten für Ressourcen → Standorte**. Für cordivo verwenden Sie [Standorte in cordivo verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md" >}}). Die dortigen Rechte, Verschiebevorschauen und Löschsperren sind vom klassischen Editor getrennt.
+
 ## Ansicht Standorte
 
 

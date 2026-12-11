@@ -7,6 +7,10 @@ description: ''
 
 Sie führen eine Massenannullation von Buchungen ebenfalls in den Menüs _Plan_, _Kalender_ und _Listen_ durch.
 
+{{% alert title="Vorauszahlung über eine Zahlungsverbindung" color="warning" %}}
+Solche Buchungen müssen Sie [einzeln mit Erstattung annullieren]({{< relref "3VROOMS/Listen/BuchungenSuchen/Anzeigenbereich/WeitereFunktionen/_index.md#vorauszahlung-über-eine-zahlungsverbindung-erstatten" >}}). Die Massenannullierung weist sie ab, auch wenn Sie nur eine Buchung per Checkbox ausgewählt haben. Prüfen Sie nach einer gemischten Auswahl den Bericht je Buchung; andere Buchungen können bereits annulliert sein.
+{{% /alert %}}
+
 1. Wählen Sie eine oder mehrere Buchungen aus.
 2. Klicken Sie auf den Button **Annullieren**.
 3. Es erscheint ein Popup, das über die Annullationskosten informiert und eine Bestätigung der Massenannullation verlangt.

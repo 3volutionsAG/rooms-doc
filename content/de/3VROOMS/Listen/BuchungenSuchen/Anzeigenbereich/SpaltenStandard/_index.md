@@ -43,7 +43,7 @@ Weitere Informationen zur Detailansicht und Bearbeitungsmöglichkeiten finden Si
 ||{{< imgproc List_BG_Anzeige_SymStatusDef Resize "40x" >}}{{< /imgproc >}}|Die Ressource ist verbindlich gebucht und bestätigt|
 ||{{< imgproc List_BG_Anzeige_SymStatusProv Resize "40x" >}}{{< /imgproc >}}|Die Ressource wurde gebucht, muss jedoch noch entsprechend des hinterlegten Workflows bestätigt werden.|
 ||{{< imgproc List_BG_Anzeige_SymStatusSys Resize "40x" >}}{{< /imgproc >}}| Der Zeitraum für die gewünschte Ressource ist vorübergehend vom System geblockt, da gerade ein Buchungsvorgang zu dieser im Gange ist, damit es zu keinen Doppelbuchungen kommt. Wird der Buchungsvorgang nicht abgeschlossen, wird der Zeitraum wieder freigegeben. Bei Buchungsabschluss wechselt der Status zu _Besetzt_. |
-||_Symbol temporär besetzt_| Es wurde eine Buchung erstellt und eingetragen, allerdings fehlt hierzu noch die Bestätigung der verantwortlichen Person. Wird die Buchung nicht in einem bestimmten Zeitraum bestätigt, wird die Ressource und der Zeitraum wieder freigegeben. |
+||_Symbol temporär besetzt_|Die Buchung muss entsprechend dem hinterlegten Workflow bestätigt werden. Ohne Bestätigung innerhalb der eingerichteten Frist wird sie automatisch annulliert und bleibt mit ihrem Verlauf erhalten. Beachten Sie die [Grenzen der automatischen Verarbeitung]({{< relref "3VROOMS/Einstellungen/BasisdatenfuerRessourcen/Status/_index.md#temporäre-buchungen" >}}).|
 |Bemerkungen|{{< imgproc List_BG_Anzeige_SymBem Resize "40x" >}}{{< /imgproc >}} {{< imgproc List_BG_Anzeige_TTBem Resize "200x" >}}{{< /imgproc >}}| Bemerkungen, welche in der Buchung hinterlegt wurden, können Sie über den Tooltipp einsehen. |
 |Standortbezeichnung||Standort der Ressource ; _z.B. Stadt, Filiale, Land_|
 |Ersteller:in||Person, welche die Buchung erstellt hat|
@@ -53,6 +53,8 @@ Weitere Informationen zur Detailansicht und Bearbeitungsmöglichkeiten finden Si
 ---
 
 __Einschub Anmerkungen zum Annullieren__
+
+Bei einer Vorauszahlung über eine Zahlungsverbindung verwenden Sie die [einzelne Annullierung mit Erstattung]({{< relref "3VROOMS/Listen/BuchungenSuchen/Anzeigenbereich/WeitereFunktionen/_index.md#vorauszahlung-über-eine-zahlungsverbindung-erstatten" >}}). Die Checkbox-Auswahl mit der unteren Schaltfläche **Annullieren** ist dafür ungeeignet, auch bei nur einer Buchung. Prüfen Sie Erstattungsrückmeldung und gespeicherten Buchungsstatus.
 
 -  Standardmässig wird eine Informationsmail an die erstellenden, organisierenden und verantwortlichen Personen sowie involvierte Dienstleister gesendet. Dies können Sie unterdrücken, in dem Sie die Checkbox deaktivieren.
 -  Bei der Annullierung können Stornierungskosten anfallen.

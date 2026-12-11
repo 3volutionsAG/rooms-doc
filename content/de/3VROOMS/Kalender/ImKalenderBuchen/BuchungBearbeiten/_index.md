@@ -38,7 +38,7 @@ Prüfen Sie vor dem Bestätigen einer Annullation oder Löschung, ob die Aktion 
 
 ### Status ändern
 
-Der aktuelle Buchungsstatus wird mit einem farbigen Punkt in der konfigurierten Statusfarbe angezeigt. Wenn ein Statuswechsel möglich ist, wählen Sie unter **Status Wechsel** den Zielstatus aus. Prüfen Sie die angebotenen E-Mail-Optionen und bei Serien die Option **Änderungen auf Serie übernehmen**, bevor Sie auf **Übernehmen** klicken und die Rückfrage bestätigen.
+Der aktuelle Buchungsstatus wird mit einem farbigen Punkt angezeigt. Dessen Farbe wird aus den [Buchungsfarbregeln]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}) ermittelt, wobei nur der Buchungsstatus berücksichtigt wird. Sie kann deshalb von der Füllfarbe des Kalenderblocks abweichen. Wenn ein Statuswechsel möglich ist, wählen Sie unter **Status Wechsel** den Zielstatus aus. Prüfen Sie die angebotenen E-Mail-Optionen und bei Serien die Option **Änderungen auf Serie übernehmen**, bevor Sie auf **Übernehmen** klicken und die Rückfrage bestätigen.
 
 ### Kalender-Synchronisation
 
@@ -100,6 +100,8 @@ Eine bestehende Buchung im Kalender verschieben
 {{< /imgproc >}}
 
 ### Buchung annullieren
+Bei einer Vorauszahlung über eine Zahlungsverbindung verwenden Sie im Buchungsfenster **Annullieren** für die einzelne Buchung. ROOMS erstattet zuerst und speichert erst danach die Annullierung. **Serie annullieren**, die Annullierung nach Checkbox-Auswahl, **No Show** und ein Wechsel auf einen annullierten Status sind dafür ausgeschlossen. Prüfen Sie Rückmeldung und gespeicherten Buchungsstand; siehe [Vorauszahlung erstatten und offene Fälle klären]({{< relref "3VROOMS/Listen/BuchungenSuchen/Anzeigenbereich/WeitereFunktionen/_index.md#vorauszahlung-über-eine-zahlungsverbindung-erstatten" >}}).
+
 Falls der Benutzer die Berechtigung "Darf Reservationen mit Kosten editieren" hat und die Buchung Kosten enthält, kann bei der Annullation angegeben werden, was mit den anfälligen Kosten auf der geschehen soll. Es gibt drei optionen:
 * Annullierungskosten verrechnen (Standardverhalten)
 * Alle kosten verrechnen

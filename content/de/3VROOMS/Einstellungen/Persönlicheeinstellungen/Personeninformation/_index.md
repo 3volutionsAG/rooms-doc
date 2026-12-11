@@ -34,3 +34,9 @@ Folgende Daten können durch Sie eingegeben und geändert werden:
 {{< imgproc Personeninformationen_bearbeiten_speichern Resize "960x" >}}
 Personeninformationen bearbeiten und speichern
 {{< /imgproc >}}
+
+## Profilbild und Unterschrift
+
+In der klassischen Personenbearbeitung können Sie ein Profilbild und eine Unterschrift hochladen und zuschneiden. Erlaubt sind **JPEG, PNG, GIF und WebP** bis zur eingestellten maximalen Dateigrösse der Installation. ROOMS prüft den Bildinhalt; eine passende Dateiendung allein genügt nicht. SVG, BMP und TIFF sind für diese Personenbilder nicht zugelassen.
+
+Beachten Sie eine Ablehnung beim Hochladen, auch wenn sich danach das Zuschneidefenster mit dem bisherigen Bild öffnet. Brechen Sie in diesem Fall das Zuschneiden ab und wählen Sie eine zulässige Datei. Prüfen Sie den Ausschnitt und speichern Sie anschliessend die Personenänderungen.

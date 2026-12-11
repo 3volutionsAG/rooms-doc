@@ -5,6 +5,8 @@ weight: 1
 description: ''
 ---
 
+Diese Anleitung gilt für die klassische ROOMS-Oberfläche. Das Anlegen und Bearbeiten in cordivo beschreibt [Standorte in cordivo verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md" >}}).
+
 In der Übersicht der Standort Pfade erstellen Sie einen neuen Hauptstandort, indem Sie auf den untenstehenden Button _Haupt-Standort erstellen_ klicken.
 In dem Feld, welches sich öffnet, tragen Sie folgende Informationen ein:
 
@@ -42,6 +44,14 @@ Die folgenden Daten können Sie für die Standort-Bestimmung einfügen und ände
 | Datei-/Verzeichnis-Browser (für Plan)    |      |
 | Zugewiesener Plan    | Z.B. einen Anfahrtsplan als Bilddatei einfügen     |
 {{< /bootstrap-table >}}
+
+##### Übergeordneten Standort ändern
+
+Ein Wechsel des **Übergeordneten Standorts** verschiebt auch die Unterstandorte und beeinflusst deren Ressourcen. Die vom neuen Standortzweig weitergegebenen Zeiten und Berechtigungen können sich von den bisherigen unterscheiden. Eigene Vorgaben sowie bewusst geänderte oder entfernte geerbte Zuordnungen bleiben berücksichtigt; gestoppte oder entfernte Berechtigungen werden durch eine gleichartige Berechtigung am neuen Ort nicht automatisch wiederhergestellt. Prüfen Sie vor dem Wechsel die betroffenen Zeiten, Gruppen und Rollen. Eine Vorschau der Folgen bietet der [Verschiebedialog in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md#einen-standort-verschieben" >}}).
+
+{{% alert title="Ergebnis nach dem Speichern prüfen" color="warning" %}}
+Im klassischen Editor kann die neue Standortzuordnung bereits gespeichert sein, obwohl das anschliessende Übertragen der geerbten Vorgaben fehlschlägt. Kontrollieren Sie bei einer Fehlermeldung deshalb die tatsächliche Lage und die Vorgaben im betroffenen Zweig und lassen Sie Abweichungen durch die Administration klären. Speichern Sie nicht wiederholt in der Annahme, der gesamte Wechsel sei zurückgenommen worden. Vermeiden Sie parallele Bearbeitung desselben Standorts, besonders mit länger geöffneten klassischen Formularen: Diese können neuere Angaben überschreiben.
+{{% /alert %}}
 
 #### Plan
 
@@ -86,6 +96,8 @@ Wollen Sie neue Sperrzeiten zu einem Standort hinzufügen, klicken Sie auf den B
 * Sperrzeit (von/bis)
 * Vererben (aktivieren ja/nein)
 * Nur Portal Integration relevant (aktivieren ja/nein)
+
+Schalten Sie **Vererben** bei einer geerbten Sperrzeit aus, bleibt die Sperrzeit an diesem Standort bestehen. Das Ausschalten ist kein Löschen der lokalen Sperre. Prüfen Sie nach dem Speichern die Sperrzeiten am Standort, an seinen Ressourcen und darunter.
 
 {{< imgproc Standort_Sperrzeit_hinzufügen Resize "960x" >}}
 Standort Sperrzeiten hinzufügen

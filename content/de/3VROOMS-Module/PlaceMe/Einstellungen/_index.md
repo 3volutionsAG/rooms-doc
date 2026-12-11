@@ -1,0 +1,74 @@
+---
+title: "Einstellungen in cordivo finden"
+linkTitle: "Einstellungen"
+weight: 5
+description: 'Einstellungsbereiche über die gruppierte Leiste oder die Suche öffnen und auf schmalen Bildschirmen navigieren'
+---
+
+In cordivo (PlaceMe) wählen Sie Einstellungsbereiche in einer gruppierten Leiste. Die Leiste lässt sich am Computer auf Symbole einklappen. Diese Navigation gehört zu cordivo; die Menüpfade der klassischen ROOMS-Oberfläche sind davon getrennt.
+
+## Voraussetzung
+
+- Sie sind in cordivo angemeldet und besitzen das globale Recht **Darf Sektion 'Einstellungen' nutzen** (105).
+- Für **Personen** benötigen Sie zusätzlich ein Personenlese-, Personenänderungs- oder Personenerstellungsrecht; die [Anleitung zu Personen und Profil]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}) nennt die einzelnen Rechte. Ohne diese Rechte fehlt der Eintrag. Das eigene **Profil** bleibt davon getrennt erreichbar.
+- Für **Gruppen** benötigen Sie zusätzlich **Darf Benutzergruppen verwalten** (2). Dieses Recht erlaubt auch das Ändern der Mitgliedschaften; für den weiterführenden Link zur Personenliste gelten deren eigene Leserechte.
+- Unter **Berechtigungen** lesen und vergleichen Sie Rollen mit **Darf Rollen verwalten** (4) oder **Darf Report 'Berechtigungen' sehen** (59). Für die Zuweisungsliste und **Prüfen** ist Recht **59** erforderlich. Die [Berechtigungsanleitung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md#voraussetzung" >}}) trennt diese Leserechte von den Rechten zum Ändern der Rollen und Zuweisungen.
+- Für **Ressourcen** benötigen Sie zusätzlich ein globales Verwaltungsrecht der Ressourcenart und zum Bearbeiten das standortbezogene Recht **Darf Ressource bearbeiten** (1006). Die [Ressourcenanleitung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#voraussetzung" >}}) nennt die einzelnen Rechte. **Darf Konfiguration System verwalten** allein genügt dafür nicht.
+- Für **Standorte** benötigen Sie **Darf Standorte anzeigen/editieren** (5) oder **Darf Standorte erstellen/löschen** (6). Die [Standortanleitung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md#voraussetzung" >}}) erklärt die zusätzlichen lokalen Bearbeitungsrechte und die Rechte zum Verschieben, Anlegen und Löschen.
+- Für **Buchungen**, **Farben**, **Allgemein**, **Felder**, **Integrationen**, **Exportdateien**, **Automationen** und **Anwendungen**, einschliesslich der Suche nach Kategorien und Systemeinstellungen, benötigen Sie zusätzlich **Darf Konfiguration System verwalten** (26). Ohne dieses Recht fehlen diese Bereiche in der Leiste und ihre Treffer in der Suche.
+
+Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
+
+## Wo finde ich die Einstellungen?
+
+Öffnen Sie am Computer das Zahnrad **Einstellungen**, auf dem Telefon **Mehr → Einstellungen**. Wählen Sie in der Leiste den gewünschten Eintrag:
+
+{{< bootstrap-table "table table-striped" >}}
+| Gruppe | Einträge |
+| --- | --- |
+| **Menschen** | **Personen**, **Gruppen**, **Berechtigungen** |
+| **Ressourcen** | **Ressourcen**, **Standorte**, **Catering und Services**, **Anlässe** |
+| **Regeln** | **Buchungen**, **Farben** |
+| **Austausch** | **Integrationen**, **Automationen**, **Exportdateien**, **Anwendungen** |
+| **System** | **Allgemein**, **Felder** |
+{{< /bootstrap-table >}}
+
+Ein sichtbarer Eintrag allein bedeutet nicht, dass dort bereits Daten verwaltet werden können. Zeigt die Seite **Noch nicht umgesetzt**, verwenden Sie für die betreffende Verwaltung die klassische ROOMS-Oberfläche.
+
+- Unter **Personen** suchen und verwalten Sie [Personen und deren persönliche Vorgaben]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}). Änderungen speichern Sie ausdrücklich mit **Speichern** am Seitenende. Ihr eigenes **Profil** öffnen Sie im Kontomenü, auf dem Telefon unter **Mehr → Profil**.
+- Unter **Gruppen** verwalten Sie [Mitglieder, Verwendungszwecke und Buchungsgrenzen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md" >}}). Änderungen speichern Sie ausdrücklich mit **Speichern**. Importierte Mitgliedschaften sind gesperrt; vor einer Gruppenlöschung prüfen Sie auch Verweise in Regeln, welche die automatische Löschprüfung nicht erfasst.
+- Unter **Berechtigungen** wählen Sie **Berechtigungen**, **Rollen** oder **Prüfen**. Hier [pflegen Sie Rollen, vergeben sie an Gruppen und prüfen die Rechte einer Person]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}). Rechteänderungen einer Rolle speichern Sie ausdrücklich mit **Speichern**; Hinzufügen, Entfernen und Zusammenfassen von Berechtigungen sind eigene bestätigte Aktionen.
+- Unter **System → Felder** wählen Sie **Buchungen** oder **Personen** und verwalten [eigene Felder, deren Anzeigeorte und Zugriffsrechte]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}). Feldeigenschaften speichern Sie ausdrücklich mit **Speichern**. Im Register **Regeln** eines gespeicherten Buchungsfelds speichern Regeländerungen dagegen automatisch.
+- Unter **Regeln → Buchungen** wählen Sie **Genehmigung**, **Prüfungen**, **Werte**, **Gesperrte Aktionen**, **Mails** oder **Türen**. Jeder Bereich zeigt eine kurze Erklärung und seine Regelanzahl. **Genehmigung** enthält **Bestätigung verlangen** und **Wählbare Status**, jeweils mit eigenen Regeln. Die [Buchungsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md" >}}) und [Prüfungen]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) speichern automatisch.
+- Unter **Farben** wählen Sie [**Buchungsfarben** oder **Ressourcenfarben**]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}).
+- Unter **System → Allgemein** wählen Sie eine Kategorie der Systemeinstellungen. Hier liegen auch die Vorgaben zum Beenden von Buchungen und zum Informieren der Lieferanten. Änderungen speichern Sie ausdrücklich mit **Speichern**. **Aktualisieren** ist das Symbol mit dem kreisförmigen Pfeil im Inhaltskopf. Auf dem Telefon erreichen Sie es nach dem Öffnen einer Kategorie.
+- Unter **Integrationen**, **Exportdateien** und **Automationen** richten Sie [Verbindungen, Buchungsdateien und ihren Versand per SFTP]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md" >}}) getrennt ein. Auswahl, Spalten und Format gehören zur Exportdatei; Zielordner, Dateiname, Zeitplan und Pausieren zur Automation. Anbindungen des alten ROOMS erscheinen unter **Integrationen** schreibgeschützt.
+- Unter **Ressourcen** suchen und pflegen Sie [Ressourcen, deren Buchbarkeit und Outlook-Abgleich]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md" >}}). Änderungen speichern Sie ausdrücklich am Seitenende. Bei Räumen ordnen Sie im Abschnitt **Türen** mit zusätzlichem Konfigurationsrecht [Türen über eine Verbindung zu]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}); die Regeln dafür liegen unter **Buchungen → Türen**. Preise, Ablaufänderungen und weitere nicht bearbeitbare Angaben verwalten Sie in der klassischen ROOMS-Oberfläche.
+- Unter **Anwendungen** verwalten Sie [Anmeldungen anderer Anwendungen, deren Rückleitungsadressen, Berechtigungen und Geheimnisse]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Anwendungen/_index.md" >}}). Änderungen an Adressen und Berechtigungen speichern Sie ausdrücklich; Erneuern und Sperren sind eigene Aktionen.
+- Unter **Standorte** finden Sie den [Standortbaum und die Standortseiten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md" >}}). Allgemeine Angaben speichern Sie ausdrücklich. **Was hier gilt** zeigt Standortvorgaben mit ihrer Herkunft zum Lesen; Sie ändern diese Vorgaben in der klassischen Oberfläche. Verschieben und Löschen haben eigene Bestätigungsdialoge mit den Folgen.
+
+Das persönliche **Erscheinungsbild** wählen Sie am Computer im Kontomenü über Ihr Profilbild, auf dem Telefon unter **Mehr**. Es gehört nicht zur Einstellungsleiste.
+
+## Mehr Platz durch Einklappen
+
+Mit **Leiste einklappen** neben der Überschrift **Einstellungen** reduzieren Sie die Leiste auf Symbole. Zeigen Sie auf ein Symbol oder erreichen Sie es mit der Tabulatortaste, um seinen Namen zu sehen. Mit **Leiste aufklappen** zeigen Sie die Namen und Gruppen wieder an.
+
+cordivo merkt sich diese Wahl pro Person in diesem Browser, sofern der Browser das Speichern zulässt. Die Wahl bleibt beim Wechsel zwischen Einstellungsbereichen und nach dem Neuladen erhalten; sie wird nicht auf andere Browser übertragen. Die Lupe **Einstellungen durchsuchen** klappt die Leiste auf und setzt den Cursor ins Suchfeld.
+
+## Eine Einstellung suchen
+
+{{% alert title="Offene Änderungen vor der Navigation speichern" color="warning" %}}
+Speichern Sie Änderungen unter **System → Allgemein** und prüfen Sie **Keine ungespeicherten Änderungen**, bevor Sie einen anderen Bereich öffnen. Speichern Sie auch offene Feldeigenschaften unter **System → Felder**, Rückleitungsadressen oder Berechtigungen unter **Anwendungen**, **Exportdateien** und **Automationen**, Ressourcendaten und Türzuordnungen unter **Ressourcen** sowie Angaben unter **Standorte**, **Personen**, **Gruppen** und Rechteänderungen unter **Berechtigungen → Rollen**. Auf einem schmalen Bildschirm führt auch das Öffnen der Suche mit **Strg + K** beziehungsweise **Cmd + K** zur Einstellungsübersicht. Ungespeicherte Eingaben können dabei verloren gehen. Für automatisch speichernde Farb- und Buchungsregeln, auch im Feldpanel, warten Sie auf **Gespeichert**. Das Verwerfen von Feldeigenschaften macht bereits gespeicherte Regeländerungen nicht rückgängig.
+{{% /alert %}}
+
+1. Klicken Sie in der aufgeklappten Leiste auf **Einstellungen durchsuchen**. Bei eingeklappter Leiste verwenden Sie die Lupe. Alternativ drücken Sie innerhalb der Einstellungen **Strg + K**, auf dem Mac **Cmd + K**.
+2. Geben Sie einen Suchbegriff ein, beispielsweise `smtp`. Die Treffer ersetzen die Gruppen und sind nach **Bereiche**, **Kategorien** und **Systemeinstellungen** gegliedert. Die Suche berücksichtigt Namen und Beschreibungen; bei Systemeinstellungen auch den Kategorienamen. Gross- und Kleinschreibung wird nicht unterschieden.
+3. Öffnen Sie einen Treffer mit einem Klick oder wählen Sie ihn im Suchfeld mit den Pfeiltasten und Enter. Eine gefundene Systemeinstellung öffnet sich in ihrer Kategorie und wird hervorgehoben. Nach dem Öffnen ist das Suchfeld leer.
+
+**Nichts gefunden für «…»** bedeutet, dass der Suchbegriff keinen passenden Treffer in der verfügbaren Auswahl ergibt. Verkürzen oder ändern Sie den Begriff. Mit **Escape** im Suchfeld oder bei einem fokussierten Treffer leeren Sie die Suche und zeigen die Gruppen wieder an.
+
+## Auf dem Telefon oder in einem schmalen Fenster navigieren
+
+Bei wenig Bildschirmbreite zeigt cordivo die Einstellungsleiste als eigene Seite; sie lässt sich dort nicht einklappen. Nach dem Öffnen eines Eintrags sehen Sie dessen Seite statt der Leiste. Bei **Allgemein** öffnen Sie zuerst eine Kategorie; **Buchungen**, **Farben** und **Berechtigungen** haben eine zusätzliche Bereichsauswahl. Unter **Felder** wählen Sie zuerst **Buchungen** oder **Personen**.
+
+Verwenden Sie den Zurück-Pfeil mit dem Namen des übergeordneten Bereichs, um zur Kategorie- oder Bereichsauswahl zurückzukehren. Von dort führt **Einstellungen** zurück zur gruppierten Leiste. **Strg + K** beziehungsweise **Cmd + K** öffnet auf einem schmalen Einstellungsbildschirm die Leiste und fokussiert die Suche. Eine am Computer eingeklappte Leiste verhindert die Navigation auf dem Telefon nicht.

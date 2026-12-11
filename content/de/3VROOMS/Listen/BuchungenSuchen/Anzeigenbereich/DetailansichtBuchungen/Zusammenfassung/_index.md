@@ -33,6 +33,8 @@ Eine genaue Beschreibung der Eingabemaske finden sie im Kapitel [Buchung erstell
 
 Wenn Sie auf die Schaltfläche _Annullieren_ klicken, öffnet sich ein Dialogfenster. In diesem können Sie den Grund für die Stornierung vermerken und eine Stornierungsbestätigung an die Organisatoren, Verantwortlichen und Teilnehmenden versenden.
 
+Bei einer Vorauszahlung über eine Zahlungsverbindung erfolgt zuerst die Erstattung. Bleibt diese offen oder schlägt sie fehl, bleibt die Buchung bestehen. Verwenden Sie die einzelne Aktion **Annullieren** und prüfen Sie Rückmeldung und gespeicherten Status; siehe [Vorauszahlung erstatten und offene Fälle klären]({{< relref "3VROOMS/Listen/BuchungenSuchen/Anzeigenbereich/WeitereFunktionen/_index.md#vorauszahlung-über-eine-zahlungsverbindung-erstatten" >}}).
+
 {{< imgproc List_BG_Anzeige_DS_ZusAnn_beschriftet Resize "960x" >}}
 Dialogfenster zur Schaltfläche "Annullieren" mit der Möglichkeit einen Kommentar einzufügen und Stornierungsbestätigungen zu versenden.
 {{< /imgproc >}}
@@ -49,6 +51,8 @@ Automatisch werden Benachrichtigungen an die Organisatoren und Verantwortlichen 
 
 Wird eine Buchung nicht in Anspruch genommen ohne im Vorfeld diese abzusagen, können Sie die laufende Buchung als _No Show_ markieren.
 Die Buchung wird dann unwiderruflich annulliert und es können Stornierungskosten anfallen.
+
+Bei einer Vorauszahlung über eine Zahlungsverbindung ist **No Show** ausgeschlossen. Verwenden Sie die oben verlinkte einzelne Annullierung mit Erstattung; eine offene Erstattung dürfen Sie nicht durch andere Buchungsaktionen umgehen.
 
 
 ### Notifikation versenden
