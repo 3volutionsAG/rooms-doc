@@ -34,7 +34,7 @@ Für die Zuordnung einer Organisation und den Standardkostenträger gelten zusä
 
 1. Öffnen Sie **Einstellungen → Personen**.
 2. Wählen Sie eine Ansicht: **Mitarbeitende**, **Externe**, **Inaktive** oder **Ohne Organisation**. Ohne eigene Standardansicht beginnt die Liste mit **Mitarbeitende**. Diese Ansicht filtert nach internen Personen, nicht zusätzlich nach aktivem Status. Ergänzen Sie bei Bedarf den Filter **Status**.
-3. Nutzen Sie die Suche für Vorname, Nachname, E-Mail, Telefon, Mobile oder externe ID. Mit **+ Filter** schränken Sie die Treffer beispielsweise nach Status, Sprache oder Organisation ein. **Organisation ist innerhalb** schliesst untergeordnete Organisationen ein.
+3. Nutzen Sie die Suche für Vorname, Nachname, E-Mail, Telefon, Mobile oder externe ID. Mit **+ Filter** schränken Sie die Treffer beispielsweise nach Status, Sprache, Organisation oder **Gruppen** ein. **Organisation ist innerhalb** schliesst untergeordnete Organisationen ein.
 4. Öffnen Sie die Person über ihren Namen oder ihre Zeile. Über **Personen** oberhalb der geöffneten Seite kehren Sie zur Liste mit derselben Ansicht, denselben Filtern, derselben Suche und Seite zurück.
 
 Am Computer zeigt die Tabelle zunächst **Name**, **Organisation**, **E-Mail**, **Telefon** und **Status**. Über die Spaltenauswahl ergänzen und ordnen Sie weitere Angaben. **Name** zeigt **Vorname Nachname** und sortiert nach diesem angezeigten Namen. Die Personenauswahl in anderen Formularen behält dagegen ihre Sortierung nach Nachname. Auf dem Telefon zeigt die Liste kompakte Zeilen mit Name und Organisation; inaktive Personen sind gekennzeichnet.
@@ -175,4 +175,4 @@ Zum Wiederaktivieren öffnen Sie die Person über die Ansicht **Inaktive** und w
 - **Diese Änderung darfst du nicht speichern:** Prüfen Sie, ob die erforderlichen Rechte weiterhin bestehen und ob die Person inzwischen deaktiviert wurde.
 - **Keine Verbindung:** Prüfen Sie die Verbindung und den gespeicherten Personenstand, bevor Sie den Vorgang wiederholen. Ein fehlgeschlagener Hinweis ist kein Beleg, dass noch nichts gespeichert wurde.
 
-Für Logins, Passwort, PIN, Türzugang, Stellvertretungen, Gruppen- und Rollenzuordnungen sowie weitere hier nicht angebotene Personenfunktionen verwenden Sie die klassische ROOMS-Oberfläche. Ein sichtbarer Gruppenname im Profil ist keine Bearbeitungsfunktion.
+Gruppenmitgliedschaften verwalten Sie mit dem Gruppenverwaltungsrecht unter [**Einstellungen → Gruppen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#mitglieder-hinzufügen-und-entfernen" >}}). Ein sichtbarer Gruppenname im Profil ist keine Bearbeitungsfunktion. Für Logins, Passwort, PIN, Türzugang, Stellvertretungen, Rollenzuordnungen und weitere hier nicht angebotene Personenfunktionen verwenden Sie die klassische ROOMS-Oberfläche.

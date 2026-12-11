@@ -11,6 +11,7 @@ In cordivo (PlaceMe) wählen Sie Einstellungsbereiche in einer gruppierten Leist
 
 - Sie sind in cordivo angemeldet und besitzen das globale Recht **Darf Sektion 'Einstellungen' nutzen** (105).
 - Für **Personen** benötigen Sie zusätzlich ein Personenlese-, Personenänderungs- oder Personenerstellungsrecht; die [Anleitung zu Personen und Profil]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}) nennt die einzelnen Rechte. Ohne diese Rechte fehlt der Eintrag. Das eigene **Profil** bleibt davon getrennt erreichbar.
+- Für **Gruppen** benötigen Sie zusätzlich **Darf Benutzergruppen verwalten** (2). Dieses Recht erlaubt auch das Ändern der Mitgliedschaften; für den weiterführenden Link zur Personenliste gelten deren eigene Leserechte.
 - Für **Ressourcen** benötigen Sie zusätzlich ein globales Verwaltungsrecht der Ressourcenart und zum Bearbeiten das standortbezogene Recht **Darf Ressource bearbeiten** (1006). Die [Ressourcenanleitung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#voraussetzung" >}}) nennt die einzelnen Rechte. **Darf Konfiguration System verwalten** allein genügt dafür nicht.
 - Für **Standorte** benötigen Sie **Darf Standorte anzeigen/editieren** (5) oder **Darf Standorte erstellen/löschen** (6). Die [Standortanleitung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md#voraussetzung" >}}) erklärt die zusätzlichen lokalen Bearbeitungsrechte und die Rechte zum Verschieben, Anlegen und Löschen.
 - Für **Buchungen**, **Farben**, **Allgemein**, **Felder**, **Integrationen**, **Exportdateien**, **Automationen** und **Anwendungen**, einschliesslich der Suche nach Kategorien und Systemeinstellungen, benötigen Sie zusätzlich **Darf Konfiguration System verwalten** (26). Ohne dieses Recht fehlen diese Bereiche in der Leiste und ihre Treffer in der Suche.
@@ -24,7 +25,7 @@ Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VRO
 {{< bootstrap-table "table table-striped" >}}
 | Gruppe | Einträge |
 | --- | --- |
-| **Menschen** | **Personen**, **Berechtigungen** |
+| **Menschen** | **Personen**, **Gruppen**, **Berechtigungen** |
 | **Ressourcen** | **Ressourcen**, **Standorte**, **Catering und Services**, **Anlässe** |
 | **Regeln** | **Buchungen**, **Farben** |
 | **Austausch** | **Integrationen**, **Automationen**, **Exportdateien**, **Anwendungen** |
@@ -34,6 +35,7 @@ Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VRO
 Ein sichtbarer Eintrag allein bedeutet nicht, dass dort bereits Daten verwaltet werden können. Zeigt die Seite **Noch nicht umgesetzt**, verwenden Sie für die betreffende Verwaltung die klassische ROOMS-Oberfläche.
 
 - Unter **Personen** suchen und verwalten Sie [Personen und deren persönliche Vorgaben]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}). Änderungen speichern Sie ausdrücklich mit **Speichern** am Seitenende. Ihr eigenes **Profil** öffnen Sie im Kontomenü, auf dem Telefon unter **Mehr → Profil**.
+- Unter **Gruppen** verwalten Sie [Mitglieder, Verwendungszwecke und Buchungsgrenzen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md" >}}). Änderungen speichern Sie ausdrücklich mit **Speichern**. Importierte Mitgliedschaften sind gesperrt; vor einer Gruppenlöschung prüfen Sie auch Verweise in Regeln, welche die automatische Löschprüfung nicht erfasst.
 - Unter **System → Felder** wählen Sie **Buchungen** oder **Personen** und verwalten [eigene Felder, deren Anzeigeorte und Zugriffsrechte]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}). Feldeigenschaften speichern Sie ausdrücklich mit **Speichern**. Im Register **Regeln** eines gespeicherten Buchungsfelds speichern Regeländerungen dagegen automatisch.
 - Unter **Regeln → Buchungen** wählen Sie **Genehmigung**, **Prüfungen**, **Werte**, **Gesperrte Aktionen**, **Mails** oder **Türen**. Jeder Bereich zeigt eine kurze Erklärung und seine Regelanzahl. **Genehmigung** enthält **Bestätigung verlangen** und **Wählbare Status**, jeweils mit eigenen Regeln. Die [Buchungsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md" >}}) und [Prüfungen]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) speichern automatisch.
 - Unter **Farben** wählen Sie [**Buchungsfarben** oder **Ressourcenfarben**]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}).
@@ -54,7 +56,7 @@ cordivo merkt sich diese Wahl pro Person in diesem Browser, sofern der Browser d
 ## Eine Einstellung suchen
 
 {{% alert title="Offene Änderungen vor der Navigation speichern" color="warning" %}}
-Speichern Sie Änderungen unter **System → Allgemein** und prüfen Sie **Keine ungespeicherten Änderungen**, bevor Sie einen anderen Bereich öffnen. Speichern Sie auch offene Feldeigenschaften unter **System → Felder**, Rückleitungsadressen oder Berechtigungen unter **Anwendungen**, **Exportdateien** und **Automationen**, Ressourcendaten und Türzuordnungen unter **Ressourcen** sowie Angaben unter **Standorte**. Auf einem schmalen Bildschirm führt auch das Öffnen der Suche mit **Strg + K** beziehungsweise **Cmd + K** zur Einstellungsübersicht. Ungespeicherte Eingaben können dabei verloren gehen. Für automatisch speichernde Farb- und Buchungsregeln, auch im Feldpanel, warten Sie auf **Gespeichert**. Das Verwerfen von Feldeigenschaften macht bereits gespeicherte Regeländerungen nicht rückgängig.
+Speichern Sie Änderungen unter **System → Allgemein** und prüfen Sie **Keine ungespeicherten Änderungen**, bevor Sie einen anderen Bereich öffnen. Speichern Sie auch offene Feldeigenschaften unter **System → Felder**, Rückleitungsadressen oder Berechtigungen unter **Anwendungen**, **Exportdateien** und **Automationen**, Ressourcendaten und Türzuordnungen unter **Ressourcen** sowie Angaben unter **Standorte**, **Personen** und **Gruppen**. Auf einem schmalen Bildschirm führt auch das Öffnen der Suche mit **Strg + K** beziehungsweise **Cmd + K** zur Einstellungsübersicht. Ungespeicherte Eingaben können dabei verloren gehen. Für automatisch speichernde Farb- und Buchungsregeln, auch im Feldpanel, warten Sie auf **Gespeichert**. Das Verwerfen von Feldeigenschaften macht bereits gespeicherte Regeländerungen nicht rückgängig.
 {{% /alert %}}
 
 1. Klicken Sie in der aufgeklappten Leiste auf **Einstellungen durchsuchen**. Bei eingeklappter Leiste verwenden Sie die Lupe. Alternativ drücken Sie innerhalb der Einstellungen **Strg + K**, auf dem Mac **Cmd + K**.
