@@ -50,7 +50,7 @@ Dieser Abgleich gilt für die cordivo-Seite. Ein veraltetes Formular der klassis
 
 Der Abschnitt fasst **Öffnungszeiten**, **Sperrzeiten**, **Feiertage**, **Anlassarten**, **Mails** und **Berechtigungen** zusammen. Angaben wie **Von Bern** oder **Von Bern und hier** nennen die Herkunft. Berechtigungen werden als Benutzergruppe mit Rolle angezeigt. Die Zusammenfassung kann weitere Einträge nur als Anzahl nennen; sie ist keine vollständige Bearbeitungsliste.
 
-Die Marke **Altes Rooms** kennzeichnet diese Standortvorgaben. Ändern Sie sie in der [klassischen Standortverwaltung]({{< relref "3VROOMS/Einstellungen/BasisdatenfuerRessourcen/Standorte/NeuerStandort/_index.md" >}}), am Standort, von dem sie stammen. **Was hier gilt** dient zum Lesen. Regeln für alle Ressourcen stehen auf ihrer eigenen Regelseite und sind hier nicht vollständig aufgeführt. **Keine kommenden** bei Sperrzeiten bedeutet nicht, dass es keine vergangenen Einträge gibt.
+Die Marke **Altes Rooms** kennzeichnet diese Standortvorgaben. Ändern Sie sie in der [klassischen Standortverwaltung]({{< relref "3VROOMS/Einstellungen/BasisdatenfuerRessourcen/Standorte/NeuerStandort/_index.md" >}}), am Standort, von dem sie stammen. Berechtigungen verwalten Sie auch zentral unter [**Einstellungen → Berechtigungen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}), mit den dort erforderlichen Rechten. **Was hier gilt** dient zum Lesen. Regeln für alle Ressourcen stehen auf ihrer eigenen Regelseite und sind hier nicht vollständig aufgeführt. **Keine kommenden** bei Sperrzeiten bedeutet nicht, dass es keine vergangenen Einträge gibt.
 
 ## Einen Standort anlegen
 
@@ -59,7 +59,7 @@ Die Marke **Altes Rooms** kennzeichnet diese Standortvorgaben. Ändern Sie sie i
 3. Prüfen Sie die erforderliche **Zeitzone**. Bei einem gewählten übergeordneten Standort wird dessen Zeitzone übernommen; Sie können eine andere wählen.
 4. Klicken Sie auf **Anlegen**. Nach **Angelegt** öffnet sich die Standortseite. Ergänzen Sie dort bei Bedarf Beschreibung, Übersetzungen und verantwortliche Person und speichern Sie diese Angaben.
 
-Der neue Unterstandort übernimmt die weitergegebenen Standortvorgaben. Prüfen Sie **Was hier gilt**, bevor Sie Ressourcen dort einrichten.
+Der neue Unterstandort übernimmt die weitergegebenen Standortvorgaben. Ein neuer Hauptstandort erhält die für **Ganze Organisation** vergebenen Berechtigungen. Prüfen Sie **Was hier gilt**, bevor Sie Ressourcen dort einrichten.
 
 ## Einen Standort verschieben
 
@@ -72,7 +72,7 @@ Ein Verschieben betrifft den ganzen Standortzweig mit seinen Ressourcen. Öffnun
 3. Warten Sie auf die Vorschau und prüfen Sie die geänderten Vorgaben, besonders die Warnung zu wegfallenden Berechtigungen. Ohne erfolgreich geladene Vorschau lässt sich der Wechsel nicht ausführen.
 4. Bestätigen Sie erst dann mit **Verschieben**. Prüfen Sie nach **Verschoben** die neue Lage und **Was hier gilt** sowie die betroffenen Ressourcen und Zugriffe.
 
-Eigene Vorgaben und bewusst geänderte oder entfernte geerbte Zuordnungen im verschobenen Zweig werden beim Wechsel berücksichtigt. Insbesondere werden gestoppte oder entfernte Berechtigungen nicht allein deshalb wiederhergestellt, weil der neue Zweig dieselbe Rolle an dieselbe Gruppe weitergibt. Die gespeicherte Zeitzone des Standorts wird durch das Verschieben nicht automatisch durch die Zeitzone des Ziels ersetzt.
+Eigene Vorgaben und bewusst geänderte oder entfernte geerbte Zuordnungen im verschobenen Zweig werden beim Wechsel berücksichtigt. Gestoppte oder entfernte örtliche Berechtigungen werden nicht allein deshalb wiederhergestellt, weil der neue Zweig dieselbe Rolle an dieselbe Gruppe weitergibt. Davon getrennt gelten für **Ganze Organisation** vergebene Berechtigungen auch an einem zu einem Hauptstandort verschobenen Standort und darunter. Behandeln Sie einen älteren Eintrag **Nur hier** nicht als Ausnahme von einer solchen organisationsweiten Zuweisung. Die gespeicherte Zeitzone des Standorts wird durch das Verschieben nicht automatisch durch die Zeitzone des Ziels ersetzt.
 
 Bei **Jemand hat … inzwischen geändert** wird der Wechsel abgelehnt und die Vorschau neu geladen. Lesen Sie die neuen Folgen, bevor Sie nochmals bestätigen. Die Vorschau ersetzt die Kontrolle nach dem Wechsel nicht: Vorgaben am Ziel können sich unabhängig davon ändern. In der klassischen ROOMS-Oberfläche können zwischengespeicherte Berechtigungen noch bis zum Ablauf ihres Caches gelten. Behandeln Sie den Wechsel deshalb nicht als sofortigen vollständigen Zugriffsentzug in allen Oberflächen; lassen Sie dringende Zugriffssperren durch die Administration prüfen.
 

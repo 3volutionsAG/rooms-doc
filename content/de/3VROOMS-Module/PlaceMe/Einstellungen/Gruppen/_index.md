@@ -28,7 +28,7 @@ Eigene Auswahl und Spalten können Sie mit dem [Ansichtskonzept von cordivo]({{<
 
 Mit **Neue Gruppe** geben Sie einen **Namen** ein und wählen **Anlegen**. Die Gruppe ist damit angelegt und ihre Seite öffnet sich; Mitglieder und weitere Einstellungen ergänzen Sie dort. Beim Anlegen und Umbenennen ist ein noch nicht verwendeter Name mit höchstens 200 Zeichen erforderlich.
 
-Die Seite gliedert sich in **Allgemein**, **Mitglieder**, **Wofür** und **Grenzen beim Buchen**. Auf breiten Bildschirmen fasst **Auf einen Blick** den gespeicherten Stand zusammen, nicht Ihre noch offenen Eingaben. Berechtigungen werden hier zusammengefasst, aber nicht zugewiesen. Rollen und deren Zuweisung verwalten Sie in der klassischen ROOMS-Oberfläche.
+Die Seite gliedert sich in **Allgemein**, **Mitglieder**, **Wofür** und **Grenzen beim Buchen**. Auf breiten Bildschirmen fasst **Auf einen Blick** den gespeicherten Stand zusammen, nicht Ihre noch offenen Eingaben. Berechtigungen werden hier zusammengefasst, aber nicht zugewiesen. Rollen und deren Zuweisung verwalten Sie mit den zusätzlichen Rechten unter [**Einstellungen → Berechtigungen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}). Dort können Sie die Liste nach der Gruppe filtern. **Gibt nur die Rechte ohne Ort** bezeichnet eine eingeschränkte organisationsweite Zuweisung; daneben können weitere örtliche Zuweisungen derselben Rolle stehen.
 
 ### Mitglieder hinzufügen und entfernen
 
