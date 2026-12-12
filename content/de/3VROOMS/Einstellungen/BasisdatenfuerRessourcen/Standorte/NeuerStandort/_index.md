@@ -13,8 +13,6 @@ In dem Feld, welches sich öffnet, tragen Sie folgende Informationen ein:
 * Stammdaten
 * Plan
 * Berechtigungen
-* Sperrzeiten
-* Feiertage
 * Notifikationen
 * Buchungsanfragen.
 
@@ -85,51 +83,11 @@ Haben Sie Berechtigungen hinzugefügt, aktualisiert sich die Liste automatisch.
 
 #### Sperrzeiten
 
-
-Fügen Sie Sperrzeiten zu einem Standort hinzu, bearbeiten Sie diese oder löschen Sie Sperrzeiten aus der Liste.
-Sehen Sie die bereits bestehenden Sperrzeiten in der Liste, können Sie diese über Aktivieren der Checkbox bearbeiten.
-
-
-Wollen Sie neue Sperrzeiten zu einem Standort hinzufügen, klicken Sie auf den Button "hinzufügen". Es öffnet sich ein neues Fenster. In diesem tragen Sie folgende Informationen ein:
-
-* Bezeichnung
-* Sperrzeit (von/bis)
-* Vererben (aktivieren ja/nein)
-* Nur Portal Integration relevant (aktivieren ja/nein)
-
-Schalten Sie **Vererben** bei einer geerbten Sperrzeit aus, bleibt die Sperrzeit an diesem Standort bestehen. Das Ausschalten ist kein Löschen der lokalen Sperre. Prüfen Sie nach dem Speichern die Sperrzeiten am Standort, an seinen Ressourcen und darunter.
-
-{{< imgproc Standort_Sperrzeit_hinzufügen Resize "960x" >}}
-Standort Sperrzeiten hinzufügen
-{{< /imgproc >}}
+Sperrzeiten und ihre Wiederholungen verwalten Sie unter [**Einstellungen → Zeiten → Sperrzeiten** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Sperrzeiten/_index.md" >}}). Die klassische Standortseite verweist dorthin. Wählen Sie den Standort **und darunter**, um auch seine Ressourcen und Unterstandorte einzubeziehen, und legen Sie bei Bedarf Ortsausnahmen fest. **Nur [Standort]** erfasst seine Räume nicht. Für die Bearbeitung benötigen Sie **Zeiten verwalten** (1018) im gesamten Bereich der Regel.
 
 #### Feiertage
 
-
-Zu einer Ressource können Sie Feiertage hinzufügen.
-Ein Feiertag wirkt sich so aus, dass die Ressourcen zwar buchbar sind, diese aber durch zu definierende Symbole, Farben und Meldungen z.B. im Kalender, Plan, Suchresultat, etc. erkennbar sind.
-Im Reservationsprozess wird ein Warnhinweis ausgegeben.
-
-
-Sie sehen die bereits hinzugefügten Feiertage in Listenform. Diesen können Sie über die Checkbox wieder entfernen.
-
-
-Sie fügen einen neuen Feiertag hinzu, indem Sie auf den untenstehenden Button "hinzufügen" klicken. Es öffnet sich ein Feld. In diesem wählen Sie einen oder mehrere Feiertage über das Aktivieren der Checkbox aus.
-
-Die Option **Rekursiv** ist beim Hinzufügen standardmässig aktiviert. Sie legt fest, ob die ausgewählten Feiertage auch an untergeordnete Standorte und deren Ressourcen weitergegeben werden. Ohne **Rekursiv** gilt diese Zuordnung für den gewählten Standort und seine direkt zugeordneten Ressourcen; sie wird nicht an untergeordnete Standorte weitergegeben. Festes Equipment ist von der Übernahme der Standortfeiertage ausgenommen.
-
-Sie legen die Vererbung je Standortzuordnung fest. Derselbe Feiertag kann deshalb in einem Standortzweig rekursiv und in einem anderen nicht rekursiv zugeordnet sein. Bestätigen Sie die Auswahl mit **Hinzufügen** und speichern Sie anschliessend den Standort mit **Speichern**.
-
-{{< imgproc Standort_Feiertage_hinzufügen Resize "960x" >}}
-Einen oder mehrere Feiertage hinzufügen
-{{< /imgproc >}}
-
-
-Die Liste aktualisiert sich automatisch. Die hinzugefügten Feiertage sehen Sie in der Startübersicht.
-
-{{< imgproc Standort_Feiertage_Ansicht_Liste Resize "960x" >}}
-Ansicht der eingetragenen Feiertage in der Liste
-{{< /imgproc >}}
+Feiertage mit ihren Tagen und Orten verwalten Sie unter [**Einstellungen → Zeiten → Feiertage** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Feiertage/_index.md" >}}). Ein Feiertag sperrt die betroffene belegte Zeit; nur eine zutreffende Gruppen-Ausnahme unter **Trotzdem buchen durch** erlaubt die Überschreitung dieser Regel. Er ist nicht bloss ein Warnhinweis bei ansonsten beliebiger Buchbarkeit. Öffnungszeiten richten Sie ebenfalls unter [Zeiten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Oeffnungszeiten/_index.md" >}}) ein.
 
 #### Notifikationen
 

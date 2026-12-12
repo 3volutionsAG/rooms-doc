@@ -5,19 +5,20 @@ weight: 16
 description: 'Genehmigung, Feldwerte, Statuswahl, gesperrte Aktionen und Mails regeln sowie allgemeine Buchungsvorgaben finden'
 ---
 
-Unter **Einstellungen → Regeln → Buchungen** legen Sie fest, wie cordivo Buchungen verarbeitet. Wählen Sie **Genehmigung**, **Prüfungen**, **Werte**, **Gesperrte Aktionen**, **Mails** oder **Türen** nach dem gewünschten Ergebnis. Die [eigenen Felder]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) verwalten Sie unter **System → Felder**, allgemeine Vorgaben unter **System → Allgemein**.
+Unter **Einstellungen → Regeln → Buchungen** legen Sie fest, wie cordivo Buchungen verarbeitet. Wählen Sie **Buchungsfenster**, **Genehmigung**, **Prüfungen**, **Werte**, **Gesperrte Aktionen**, **Mails** oder **Türen** nach dem gewünschten Ergebnis. Die [eigenen Felder]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) verwalten Sie unter **System → Felder**, allgemeine Vorgaben unter **System → Allgemein**.
 
 ## Voraussetzung
 
 Sie benötigen beide globalen Rechte **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26).
 
-Diese Anleitung beschreibt die Regeln für Buchungen in cordivo. Sie ersetzt keine kundenspezifische Erweiterungsdokumentation. Die klassische Oberfläche, Outlook und Importe setzen diese konfigurierten Regeln nicht automatisch auf dieselbe Weise durch.
+Diese Anleitung beschreibt die Regeln für Buchungen in cordivo. Sie ersetzt keine kundenspezifische Erweiterungsdokumentation. Das **Buchungsfenster** gilt auch beim Speichern über die klassische Oberfläche und Outlook. Daraus folgt keine gleiche Durchsetzung der übrigen Regelarten in allen Oberflächen und Importen. Sperrzeiten, Feiertage und Öffnungszeiten verwalten Sie separat unter [Zeiten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/_index.md" >}}).
 
 ## Die passende Regelart wählen
 
 {{< bootstrap-table "table table-striped" >}}
 | Bereich | Wirkung | Wenn mehrere Regeln passen |
 | --- | --- | --- |
+| **Buchungsfenster** | Frühesten und spätesten Starttag einer Buchung festlegen. | Die kleinste Grenze bei **höchstens**, die grösste bei **mindestens** gilt. |
 | **Werte** | Ein eigenes Feld beim Anlegen vorbelegen oder beim Anlegen und Ändern aus anderen Angaben ableiten. | Die erste passende Regel **je Feld** gilt. |
 | **Prüfungen** | Die Buchung mit einer Meldung ablehnen. | Alle passenden Prüfungen lehnen ab; cordivo zeigt ihre Meldungen. |
 | **Genehmigung → Bestätigung verlangen** | Eine neue oder geänderte Buchung zur Bestätigung auf provisorisch setzen, nie automatisch definitiv bestätigen. | Die erste passende Regel gilt. |
@@ -30,6 +31,23 @@ Diese Anleitung beschreibt die Regeln für Buchungen in cordivo. Sie ersetzt kei
 Wo die erste passende Regel entscheidet, ordnen Sie spezielle Fälle oberhalb allgemeiner Regeln an. Eine neue Regel prüft oder verändert bestehende Buchungen nicht rückwirkend; ihre Wirkung zeigt sich beim nächsten passenden Vorgang.
 
 **Genehmigung** zeigt beide Teile auf einer Seite, jeweils mit eigener Reihenfolge und **Regel hinzufügen**. Wer eine Buchung bestätigt, legen Sie weiterhin im Ablauf der Ressource fest. Gespeicherte Produktlinks zu den früheren Einzelbereichen öffnen den zugehörigen Teil; Links zu **Felder** oder **Allgemein** führen zu deren Verwaltung unter **System**.
+
+## Buchungsfenster
+
+Unter **Buchungsfenster** legen Sie pro Regel **höchstens** eine Anzahl Tage im Voraus oder **mindestens** eine Anzahl Tage Vorlauf fest. Es zählen **Kalendertage ab heute in der Zeitzone der Ressource**, nicht volle 24-Stunden-Abstände. Geprüft wird der **Beginn** der Buchung, nicht deren Ende.
+
+- **mindestens 2 Tage** bei einer Buchung am Montag erlaubt den Beginn ab Mittwoch 00:00.
+- **höchstens 30 Tage** erlaubt den Beginn bis zum Ende des 30. Tags nach heute.
+- Ohne passende Regel setzt diese Regelart keine Grenze. Andere Rechte, Vorbereitungsfristen, Gruppen-Seriengrenzen und Exchange-Buchungsregeln gelten zusätzlich.
+
+1. Wählen Sie **Regel hinzufügen** und stellen Sie den Entwurf auf **Inaktiv**, wenn er noch nicht wirken soll.
+2. Wählen Sie Ressourcen oder Standorte, die betroffenen Benutzergruppen sowie **höchstens** oder **mindestens** und eine ganze Zahl von **0 bis 3650** Tagen.
+3. Prüfen Sie das angezeigte Datumsbeispiel und warten Sie auf die automatische Speicherung. Eine Regel benötigt keine zusätzlichen **Wenn**-Bedingungen.
+4. Aktivieren Sie die geprüfte Regel und testen Sie Grenztage mit den betroffenen Gruppen und Ressourcen.
+
+Mehrere passende Regeln werden **gemeinsam strenger**, nicht durch ihre Reihenfolge oder die grosszügigste Gruppe ersetzt. Soll eine Gruppe weiter voraus buchen dürfen, nehmen Sie sie mit **Alle ausser** aus den strengeren Regeln aus und geben ihr bei Bedarf eine eigene Grenze. Massgebend sind die Gruppen der handelnden Person. **Was ausserdem begrenzt** unterscheidet davon die angezeigten Rollen- und Exchange-Vorgaben.
+
+Cordivos Raumsuche und Datumsauswahl berücksichtigen das Buchungsfenster auch für mitgebuchte Ressourcen. Beim Speichern wird erneut geprüft. Eine bestehende Buchung wird für diese Grenze nicht nochmals geprüft, wenn **Beginn, Ressource und Status unverändert** bleiben; eine Änderung nur des Endes löst diese Prüfung nicht aus. Annullieren ist davon nicht blockiert, Wiederaktivieren wird geprüft. Fixes Equipment hat kein eigenes Buchungsfenster.
 
 ## Regeln sicher einrichten
 
@@ -83,7 +101,7 @@ Als Empfänger stehen **Ersteller**, **Organisator**, **Verantwortlich**, Gruppe
 
 ## Deaktivieren und löschen
 
-**Inaktiv** erhält eine Regel, setzt aber ihre normale Wirkung aus. **Regel löschen** entfernt sie ohne zusätzliche Rückfrage; die anschliessende Meldung kann den zuletzt gespeicherten Stand mit **Rückgängig** wiederherstellen, solange der Editor geöffnet bleibt. Prüfen Sie danach Aktivierung, Position und Speicherstatus. Ungespeicherte Eingaben werden dadurch nicht wiederhergestellt.
+**Inaktiv** erhält eine Regel, setzt aber ihre normale Wirkung aus. Am Computer entfernt **Regel löschen** die Regel direkt; im Telefoneditor wird vorher nachgefragt. Bei den allgemeinen Buchungsregeln kann die anschliessende Meldung den zuletzt gespeicherten Stand mit **Rückgängig** wiederherstellen, solange der Editor geöffnet bleibt. Prüfen Sie danach Aktivierung, Position und Speicherstatus. Ungespeicherte Eingaben werden dadurch nicht wiederhergestellt.
 
 {{% alert title="Hinweis «Ersetzt altes Plugin» beachten" color="warning" %}}
 Das Ausschalten einer so gekennzeichneten Regel kann die im Hinweis genannten Buchungsaktionen sperren, statt nur eine Einschränkung zu entfernen. cordivo fragt vor dem Ausschalten nach. Für solche Regeln ist **Regel löschen** nicht verfügbar. Stimmen Sie das Ausschalten mit Ihrer ROOMS-Betreuung ab. Ändern Sie diese Vorgaben nicht als Umgehung einer Sperre.

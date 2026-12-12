@@ -2,25 +2,9 @@
 title: "Feiertage bearbeiten"
 linkTitle: "Feiertage bearbeiten"
 weight: 10
-description: ''
+description: 'Tage, Orte und Gruppen-Ausnahmen eines Feiertags in cordivo ändern'
 ---
 
+Öffnen Sie den Feiertag unter **Einstellungen → Zeiten → Feiertage** in cordivo. Unter **Tage ändern** bearbeiten Sie die benannten Tage. Änderungen speichern automatisch; warten Sie vor **Fertig** auf den Speicherabschluss.
 
-Zum Bearbeiten eines schon bestehenden Feiertags klicken Sie auf das Stift Icon neben dem jeweiligen Feiertag in der Liste.
-
-
-Es öffnet sich ein neues Fenster. In diesem bearbeiten Sie die Bezeichnung des Feiertags.
-
-
-Im nächsten Reiter _Feiertag_ legen Sie den Beginn und das Ende des Feiertags fest. Sie sehen eine Liste mit schon eingetragenen Daten für die nächsten Jahre. Möchten Sie diese Daten löschen, aktivieren Sie die Checkbox neben dem Datum und klicken Sie auf den untenstehenden Button _Entfernen_.
-
-
-Wollen Sie ein weiteres Datum hinzufügen, klicken Sie auf den Button "Hinzufügen". Es öffnet sich ein neues Feld, in welchem Sie die Daten auswählen.
-
-{{< imgproc Feiertage_Beginn_Ende Resize "960x" >}}
-Den Beginn und das Ende des Feiertags festlegen
-{{< /imgproc >}}
-
-
-Speichern Sie die jeweiligen Änderungen über den untenstehenden Button _Speichern_. Die Liste aktualisiert sich automatisch und Sie gelangen wieder zur Startübersicht.
-
+Beachten Sie die [Anleitung zu Tagen, Kopien und Gruppen-Ausnahmen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Feiertage/_index.md" >}}). Eine Änderung der gemeinsamen Regel betrifft alle ihre Orte. Das Entfernen eines mit **Jedes Jahr** wiederholten Tags entfernt die Wiederholung, nicht nur dieses Jahr. Verwenden Sie für abweichende Einstellungen an anderen Orten eine geprüfte Kopie.

@@ -29,6 +29,8 @@ Die Administration vergibt diese Rechte unter [Rollen und Rechte]({{< relref "3V
 
 Beide Bereiche haben eine eigene Regelliste. Eine Ressourcenfarbregel legt nicht die Farbe der Buchungsblöcke fest.
 
+Auf dem Telefon zeigt die Liste eine Zusammenfassung jeder Regel. **Bearbeiten** öffnet die einzelne Regel als Satz; tippen Sie auf die Wörter, um die zugehörige Auswahl zu ändern. Neue Regeln ergänzen Sie unter der Liste. Den Aktivstatus können Sie auch direkt in der Liste ändern. Dasselbe Bedienprinzip verwenden die Buchungs- und Zeitregeln; deren Wirkungen und Speicherverfahren bleiben getrennt.
+
 cordivo stimmt die angezeigten Regelfarben auf das helle oder dunkle Erscheinungsbild ab. Erwarten Sie deshalb nicht überall denselben Farbton wie im Farbwähler oder in der klassischen ROOMS-Oberfläche. Statussymbole und Formmerkmale ergänzen die Farbe. Die persönliche Auswahl **System**, **Hell** oder **Dunkel** ändert die zentralen Farbregeln nicht.
 
 ## Welche Regel bestimmt die Farbe?
@@ -69,7 +71,7 @@ Farbregeln gelten für die gesamte Installation, nicht nur für Ihre persönlich
 
 **Inaktiv** erhält die Regel, berücksichtigt sie aber nicht bei der Farbauswertung. So können Sie ihre Wirkung vorübergehend aussetzen.
 
-Mit dem **×** einer Bedingung entfernen Sie nur diese Bedingung. Die letzte Bedingung lässt sich nicht entfernen. Zum Löschen der ganzen Regel verwenden Sie **Regel löschen** an der Regel. Die Löschung erfolgt ohne zusätzliche Rückfrage; anschliessend kann eine nachfolgende Regel oder die Standarddarstellung die Farbe bestimmen.
+Mit dem **×** einer Bedingung entfernen Sie nur diese Bedingung. Die letzte Bedingung lässt sich nicht entfernen. Zum Löschen der ganzen Regel verwenden Sie **Regel löschen** an der Regel. Am Computer erfolgt die Löschung direkt; im Telefoneditor wird vorher nachgefragt. Anschliessend kann eine nachfolgende Regel oder die Standarddarstellung die Farbe bestimmen.
 
 Die Erfolgsmeldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit stellen Sie den zuletzt gespeicherten Stand einschliesslich **Aktiv/Inaktiv** wieder her, nicht die ungespeicherten Änderungen. Prüfen Sie danach Speicherstatus und Reihenfolge. Für einen nie gespeicherten Entwurf steht diese Wiederherstellung nicht zur Verfügung.
 

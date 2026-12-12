@@ -50,6 +50,10 @@ Ein hinzugefügtes oder entferntes Recht verändert die Rolle für alle Gruppen,
 
 Ist eine Rolle an einzelnen Orten vergeben, lässt sich ihr kein zusätzliches Recht ohne Ort geben. Verwenden Sie dafür eine getrennte Rolle für die ganze Organisation. Entfernen Sie bestehende Zuweisungen nicht ungeprüft, nur um die Auswahl freizugeben.
 
+**Zeiten verwalten** (1018) ist ein Recht an Orten und umfasst **Öffnungszeiten, Sperrzeiten und Feiertage gemeinsam**. Es erfordert weder das Recht zum Bearbeiten der Standortstammdaten noch das zum Bearbeiten der Ressourcenstammdaten. Prüfen Sie bei organisationsweiten Zuweisungen alle betroffenen Gruppen und Personen; das Recht lässt sich nicht auf nur eine dieser drei Zeitarten beschränken. Für eine Regel mit mehreren Orten brauchen Bearbeitende Rechte im gesamten Geltungsbereich einschliesslich Ausnahmen. Die [Zeitenanleitung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/_index.md#voraussetzung" >}}) erklärt auch den Unterschied zwischen einer einzelnen Ortsberechtigung und rekursiver Verwaltung.
+
+Ausnahmen beim Buchen pflegen Sie nicht als eigenes Feiertags- oder Öffnungszeitenrecht in der Rolle, sondern über **Trotzdem buchen durch** an der jeweiligen Zeitregel. Die dazu ausgewählten Gruppen erteilen keine allgemeinen zusätzlichen Buchungsrechte.
+
 ### Rollen anlegen, kopieren und umbenennen
 
 Mit **Neue Rolle** geben Sie einen noch nicht verwendeten **Namen** mit höchstens 200 Zeichen ein. Gross-/Kleinschreibung und Leerzeichen am Anfang oder Ende machen keinen eigenen Namen aus. Prüfen Sie die vorbelegte Auswahl:

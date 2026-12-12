@@ -73,6 +73,8 @@ Bei Mitgliedschaft in mehreren Gruppen gelten unterschiedliche Kombinationsregel
 
 **Auf einen Blick** zeigt für den gespeicherten Stand, für wie viele Mitglieder die Grenzen dieser Gruppe gelten und welche anderen Gruppen grosszügigere oder keine Grenzen setzen. Prüfen Sie deshalb auch die weiteren Mitgliedschaften, wenn eine Grenze unerwartet nicht greift.
 
+Davon getrennt begrenzt das [**Buchungsfenster**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#buchungsfenster" >}}) unter **Regeln → Buchungen** die frühesten und spätesten Starttage. Dort gelten alle passenden Regeln gemeinsam strenger; die obige Kombination nach dem grössten Gruppenwert gilt dafür nicht.
+
 ## Speichern und gleichzeitige Änderungen
 
 Änderungen an Name, Mitgliedern, Schaltern und Grenzen werden nicht automatisch gespeichert. Prüfen Sie **Geändert: …**, wählen Sie **Speichern** und warten Sie auf **Gespeichert**. **Verwerfen** nimmt nur die offenen Eingaben zurück, nicht bereits gespeicherte Änderungen. Speichern Sie vor dem Neuladen oder Schliessen des Browsers.
@@ -86,11 +88,11 @@ Eine geänderte Mitgliedschaft kann Berechtigungen erteilen oder entziehen. Die 
 ## Eine Gruppe löschen
 
 {{% alert title="Verwendungen vor dem Löschen prüfen" color="warning" %}}
-Das Löschen entfernt die Gruppe und ihre Mitgliedschaften, nicht die Personen. Damit entfallen auch die durch diese Gruppe vermittelten Einstellungen. Die automatische Prüfung umfasst keine Verweise in Regeln. Prüfen Sie daher insbesondere Buchungs-, Mail- und andere zentrale Regeln selbst, bevor Sie eine Gruppe löschen; ein verfügbares **Löschen** ist kein Nachweis, dass die Gruppe nirgends verwendet wird. Bei Gruppen aus einer Schnittstelle klären Sie auch die Quelle: Liefert sie die Gruppe weiterhin, kann diese beim nächsten Abgleich wieder erscheinen.
+Das Löschen entfernt die Gruppe und ihre Mitgliedschaften, nicht die Personen. Damit entfallen auch die durch diese Gruppe vermittelten Einstellungen. Verweise in Regeln verhindern die Löschung, beispielsweise eine Auswahl unter **Trotzdem buchen durch**, im Buchungsfenster oder als Mail-Empfänger. Klären Sie die Wirkung der Verweise, statt sie nur zur Freigabe der Löschung zu entfernen. Bei Gruppen aus einer Schnittstelle klären Sie auch die Quelle: Liefert sie die Gruppe weiterhin, kann diese beim nächsten Abgleich wieder erscheinen.
 {{% /alert %}}
 
 1. Speichern oder verwerfen Sie offene Eingaben und prüfen Sie die Mitglieder, Einstellungen und Verwendungen der Gruppe.
-2. Öffnen Sie **Mehr → Löschen**. Hat die Gruppe Berechtigungen oder wird sie in Abläufen, Mails, Erinnerungen, Angebotszonen, Anlassarten, Gliederungen oder Klassifikationen verwendet, ist das Löschen gesperrt. Der Menühinweis nennt erkannte Gründe. Klären Sie die betroffenen Zuordnungen, statt sie nur zur Freigabe der Löschung zu entfernen.
+2. Öffnen Sie **Mehr → Löschen**. Hat die Gruppe Berechtigungen oder wird sie in Regeln, Abläufen, Mails, Erinnerungen, Angebotszonen, Anlassarten, Gliederungen oder Klassifikationen verwendet, ist das Löschen gesperrt. Der Menühinweis nennt erkannte Gründe. Klären Sie die betroffenen Zuordnungen, statt sie nur zur Freigabe der Löschung zu entfernen.
 3. Lesen Sie im Bestätigungsdialog die Folgen und wählen Sie nur bei beabsichtigter Löschung **Löschen**. Nach erfolgreichem Löschen gelangen Sie zur Gruppenliste zurück.
 
 Wird die Löschung inzwischen verweigert oder bleibt ein Grund unklar, prüfen Sie den aktuellen Stand mit der Administration. Verwenden Sie die klassische Gruppenlöschung nicht, um eine Sperre in cordivo zu umgehen: Dort können verknüpfte Daten mitgelöscht werden.

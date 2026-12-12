@@ -102,9 +102,7 @@ In dem Feld, welches sich öffnet, legen Sie folgende Daten fest
 * Fixes Equipment
 * Bestuhlung
 * Virtuelle Räume
-* Sperrzeiten
 * Berechtigungen
-* Feiertage
 
 Die neu eingetragenen Daten speichern Sie über den untenstehenden Button _Speichern_.
 
@@ -207,28 +205,11 @@ Medien und Beilagen einer Ressource hinzufügen
 
 ### Sperrzeiten der Ressource bearbeiten
 
-Fügen Sie entweder eine Sperrzeitserie oder eine einzelne Sperrzeit zur Ressource hinzu.
-Dazu klicken Sie auf den untenstehenden Button _Hinzufügen_. Es öffnet sich ein neues Feld, in welchem Sie die geforderten Daten eingeben.
-
-
-Wählen Sie dazu die Sperrzeit (Von/Bis) aus und beschreiben Sie diese im Feld _Bezeichnung_. Mittels Datumspicker können Sie das gewünschte Datum auswählen.
-
-{{< imgproc Ressourcen_Sperrzeiten_hinzufügen Resize "960x" >}}
-Sperrzeiten einer Ressource hinzufügen
-{{< /imgproc >}}
-
+Eigene Sperrzeiten bearbeiten Sie auf der [Ressourcenseite in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}). Für gemeinsame Regeln und Wiederholungen verwenden Sie [**Einstellungen → Zeiten → Sperrzeiten**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Sperrzeiten/_index.md" >}}). Die klassische Ressourcenseite verweist dorthin; hier werden keine Sperrzeiten erfasst. Dafür benötigen Sie **Zeiten verwalten** (1018) zusätzlich zum jeweiligen Zugang.
 
 #### Sperrzeitserie
 
-Eine Sperrzeitserie fügen Sie über den untenstehenden Button _Sperrzeitserie hinzufügen_. Sie können hierbei zwischen verschiedenen Wiederholungen wählen:
-
-* täglich
-* wöchentlich
-* monatlich
-
-{{< imgproc Ressourcen_Sperrzeitserie_hinzufügen Resize "960x" >}}
-Sperrzeitserie hinzufügen
-{{< /imgproc >}}
+Wiederholungen richten Sie am Zeitfenster der zentralen Sperrzeitregel mit **Wiederholen** ein. Auf der Ressourcenseite betrifft die Bearbeitung eines Vorkommens nur dessen einzelnen Tag, nicht das ganze Muster.
 
 ### Berechtigungen der Ressource bearbeiten
 
@@ -245,17 +226,7 @@ Mehr Information zum Thema Berechtigungen finden Sie hier: [Benutzergruppen](/3v
 
 ### Feiertage der Ressource bearbeiten
 
-Sie können einen der bereits gespeicherten Feiertage (z.B. Weihnachten) der Ressource zuordnen. Dazu klicken Sie auf den untenstehenden Button _Hinzufügen_. In dem Feld, welches sich öffnet, wählen Sie einen oder mehrere Feiertage über das linke Kästchen aus.
-
-
-{{< imgproc Ressourcen_Feiertage_hinzufügen Resize "960x" >}}
-Einer Ressource einen Feiertag zuweisen
-{{< /imgproc >}}
-
-Speichern Sie Ihre Auswahl über den untenstehenden Button _Speichern_. Die Liste aktualisiert sich automatisch und die ausgewählten Feiertage erscheinen in der Liste.
-
-
-Mehr über Feiertage erfahren Sie hier: [Feiertage](/3vrooms/einstellungen/erweitertebasisdatenfuerressourcen/feiertage/)
+Feiertage verwalten Sie unter [**Einstellungen → Zeiten → Feiertage** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Feiertage/_index.md" >}}). Wählen Sie dort den Standortzweig oder die Ressource im Geltungsbereich. Öffnungszeiten pflegen Sie ebenfalls unter **Zeiten**. Die klassische Ressource hat dafür keinen eigenen Zuordnungsdialog.
 
 ### Türschild der Ressource bearbeiten
 

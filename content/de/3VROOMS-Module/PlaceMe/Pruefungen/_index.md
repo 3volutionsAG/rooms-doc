@@ -30,6 +30,8 @@ Die Prüfungen beziehen sich auf die **Hauptbuchung**. Mitgebuchte Teilräume, Z
 
 Eine neue oder geänderte Regel prüft bestehende Buchungen nicht nachträglich und annulliert sie nicht. Eine für **Ändern** geltende Regel kann aber deren nächstes Speichern verhindern.
 
+Die Raumsuche kann einen Raum bereits ausschliessen, wenn eine Prüfung aus Zeitpunkt, Dauer, Ihren Rechten oder Ressourcenangaben sicher ablehnt. Bei flexiblen Zeiten kann sie einen späteren zulässigen Beginn anbieten. Bedingungen zu noch einzugebenden Buchungsdetails wie Titel, Status, Personenzahl oder eigenen Feldern schliessen einen Raum nicht auf dieser Grundlage aus; diese Angaben werden beim Speichern geprüft.
+
 ## Eine Prüfregel erstellen
 
 {{% alert title="Zentrale Regeln mit automatischer Speicherung" color="warning" %}}
@@ -83,6 +85,6 @@ Beim Speichern werden die geltenden Regeln erneut geprüft. Auch eine zunächst 
 
 Beachten Sie die Kennzeichnung **Ersetzt altes Plugin**: Das Ausschalten kann die im Hinweis genannten Buchungsaktionen sperren. Stimmen Sie Änderungen an solchen Regeln mit Ihrer ROOMS-Betreuung ab. Die [Anleitung zu Buchungsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#deaktivieren-und-löschen" >}}) erläutert diese Warnung.
 
-**Regel löschen** an der Regel entfernt sie ohne zusätzliche Rückfrage. Die anschliessende Meldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit wird der zuletzt gespeicherte Stand einschliesslich **Aktiv/Inaktiv** wiederhergestellt, nicht der ungespeicherte Entwurf. Prüfen Sie danach Speicherstatus, Aktivierung und Position. Ein nie gespeicherter Entwurf lässt sich so nicht wiederherstellen.
+Am Computer entfernt **Regel löschen** die Regel direkt; im Telefoneditor wird vorher nachgefragt. Die anschliessende Meldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit wird der zuletzt gespeicherte Stand einschliesslich **Aktiv/Inaktiv** wiederhergestellt, nicht der ungespeicherte Entwurf. Prüfen Sie danach Speicherstatus, Aktivierung und Position. Ein nie gespeicherter Entwurf lässt sich so nicht wiederherstellen.
 
 Das **×** einer Bedingung entfernt nur diese Bedingung. Die letzte Bedingung lässt sich nicht entfernen; löschen Sie bei Bedarf die ganze Regel. Warten Sie vor dem Neuladen oder Schliessen des Browser-Tabs auf **Gespeichert**. Das Verwerfen offener Änderungen macht bereits gespeicherte Änderungen nicht rückgängig.

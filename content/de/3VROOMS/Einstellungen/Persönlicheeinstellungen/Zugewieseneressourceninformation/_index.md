@@ -20,13 +20,8 @@ Zusätzlich müssen folgende Bedingungen erfüllt sein:
 
 {{% /alert %}}
 
-{{% alert title="Hinweis: Spezielle Buchungsrechte" color="note" %}}
-**Auswirkung auf Öffnungszeiten und Feiertage:**
-
-Das Erstellungs-Verhalten der Buchungen hängt von den Rechten der zugewiesenen Person ab:
-
-- Hat die Person das Recht **„Kann ausserhalb von Öffnungszeiten buchen"**, werden Öffnungszeiten nicht berücksichtigt.
-- Hat die Person das Recht **„Darf Reservationen an Feiertagen buchen"**, werden Feiertage nicht berücksichtigt.
+{{% alert title="Zeitregeln der zugewiesenen Person prüfen" color="note" %}}
+Für die fortlaufend erstellten Buchungen werden die Öffnungszeiten, Feiertage und Sperrzeiten der Ressource mit den Gruppen der zugewiesenen Person geprüft. Die jeweiligen Ausnahmen stehen unter **Trotzdem buchen durch** an der [Zeitregel in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/_index.md" >}}). Eine Ausnahme von einer Regel hebt andere Sperren nicht auf. Prüfen Sie nach einer Änderung die tatsächlich angelegten Buchungen; die feste Zuweisung allein bestätigt nicht, dass jeder gewünschte Zeitraum gebucht wurde.
 {{% /alert %}}
 
 Im Bereich **Zugewiesene Ressourcen** weisen Sie einer Person im Profil Ressourcen fix zu (Langzeitbuchungen). Bereits zugewiesene Ressourcen können einzeln oder via Mehrfachselektion auch wieder entfernt werden.
