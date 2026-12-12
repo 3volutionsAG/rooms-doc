@@ -67,6 +67,16 @@ Falls eine Buchung in Exchange nicht für ROOMS verfügbar ist (z. B. wegen best
 | **Deaktiviert** | der Termin bleibt in Exchange bestehen, es wird lediglich eine Fehler-E-Mail ausgelöst |
 {{< /bootstrap-table >}}
 
+### ROOMS-Zeitregeln und Outlook
+
+ROOMS prüft auch bei der Übernahme aus Outlook Sperrzeiten, Feiertage, Öffnungszeiten und das ROOMS-Buchungsfenster. Eine Raumeinladung ist deshalb noch keine Bestätigung einer zulässigen ROOMS-Raumbuchung. Die Administration verwaltet die Zeitregeln unter **Einstellungen → Zeiten** in cordivo und das Buchungsfenster unter **Regeln → Buchungen**.
+
+- **Neue Raumeinladung, Raumwechsel oder erneut hinzugefügter Raum:** Die Gruppen-Ausnahme **Trotzdem buchen durch** erlaubt hier kein Hineinbuchen in eine Sperrzeit, einen Feiertag oder geschlossene Zeit.
+- **Vorhandene Buchung behält ihren Raum:** Für diese Ausnahmen gelten die Gruppen der eindeutig zugeordneten synchronisierten organisierenden Person, auch wenn eine Stellvertretung den Termin in Outlook ändert. Das gilt unter den gleichen Voraussetzungen auch für vorhandene mitgebuchte Ressourcen.
+- **Buchungsfenster:** Die Gruppen der eindeutig zugeordneten organisierenden Person werden auch bei neuen Einladungen berücksichtigt. Ohne eindeutige Personenzuordnung stehen keine Organisatorgruppen zur Verfügung.
+
+Das ROOMS-Buchungsfenster zählt Kalendertage am Ressourcenstandort und prüft den **Beginn**. Es ist von Exchange-Horizont, Konfliktgrenzen und Serienübernahme zu unterscheiden. Diese weiteren Vorgaben gelten zusätzlich. Ein Termin ohne Raumbuchung belegt keine Ressource; prüfen Sie nach der Synchronisation den gespeicherten Raum je Termin. Die Übernahme einer Serie oder die Kategorie **ROOMS** bestätigt nicht sämtliche Raumbuchungen.
+
 ### Free/Busy-Status
 
 Bei Ressourcen mit Exchange-Synchronisation kann ROOMS den Free/Busy-Status der Ressource im Kalender anzeigen. Dafür benötigt der Benutzer das globale Recht **Darf Free/Busy Informationen von Ressourcen welche mit Exchange verbunden sind einsehen**.

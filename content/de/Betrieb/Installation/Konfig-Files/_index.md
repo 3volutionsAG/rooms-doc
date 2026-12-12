@@ -67,7 +67,23 @@ Die öffentliche ROOMS-URL enthält kein Mandantenpräfix. Beispiel: `https://ro
 - Stimmen Sie gegebenenfalls eigene Einträge für den Client `rooms` unter `IdentityServer:Clients` auf diese URLs ab. RoomsPro ergänzt dessen Anmelde-, Abmelde- und CORS-Adressen beim Start aus den konfigurierten Root-URLs. CORS-Origins enthalten nur Schema, Host und gegebenenfalls Port, keinen Pfad.
 - Verwenden Sie die passende Basis auch in quickROOMS `rootUrl`, Add-In-Manifesten sowie Türschild- und Welcome-Screen-URLs. Prüfen Sie Reverse-Proxy-Regeln, die ein Mandantenpräfix voraussetzen. Die eigenen Callback-URLs des Wizards bleiben davon getrennt.
 
-#### Bestehende Links mit Mandantenpräfix
+### Links von der klassischen Oberfläche zu cordivo
+
+Die klassische ROOMS-Oberfläche benötigt `PlaceMe:BaseUrl`, um ihre Links zur Zeitverwaltung und zu den Standort- und Ressourcenseiten in cordivo anzuzeigen. Setzen Sie eine absolute öffentliche HTTP- oder HTTPS-Adresse der cordivo-Anwendung, einschliesslich eines vorhandenen Installationspfads, beispielsweise `https://rooms.example.ch/cordivo`. Verwenden Sie nicht die Adresse der klassischen Website oder eines internen API-Diensts.
+
+Ergänzen Sie den Abschnitt in der gemeinsamen `appsettings.operator.json`, ohne die übrigen Einstellungen zu ersetzen:
+
+```json
+{
+  "PlaceMe": {
+    "BaseUrl": "https://rooms.example.ch/cordivo"
+  }
+}
+```
+
+Verteilen Sie die Konfiguration und starten Sie die betroffenen Hosts wie oben beschrieben neu. Bei fehlender oder ungültiger Adresse lässt die klassische Website die Links weg und protokolliert eine Warnung. Prüfen Sie nach dem Neustart einen Link mit einem dafür berechtigten Konto. Die Adresse erteilt keine Zugriffsrechte und bestätigt nicht die Erreichbarkeit oder eine erfolgreiche Anmeldung. Die Zeitverwaltung erfolgt in cordivo, nicht in einem alternativen klassischen Editor.
+
+### Bestehende Links mit Mandantenpräfix
 
 Wenn Geräte oder gespeicherte Links ein Mandantenpräfix verwenden, setzen Sie `Rooms:LegacyTenant` auf genau dieses frühere Präfix, beispielsweise `Default`. Als Umgebungsvariable heisst der Schlüssel `Rooms__LegacyTenant`. Ohne diesen Wert ist keine Kompatibilitätsbehandlung aktiv. Normale Browser-Seitenaufrufe mit diesem Präfix werden dauerhaft auf die URL ohne Präfix weitergeleitet. Aufrufe für Add-In-Seiten, Inhalte und Schnittstellen sowie Nicht-GET/HEAD-Anfragen und Anmelde-Callbacks werden unter dem alten Pfad verarbeitet. Das ersetzt keine Prüfung der konfigurierten URLs und ist keine Zusage, dass jede alte Adresse erfolgreich ist. Verwenden Sie für neue Links die URL ohne Mandantenpräfix.
 

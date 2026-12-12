@@ -55,6 +55,10 @@ Prüfen Sie im Feld **Wert** für jeden dieser drei Parameter einen ganzzahligen
 
 Die [Job-Ausführungshistorie]({{< relref "Betrieb/Hintergrundjobs/_index.md#ausführungshistorie-und-aufbewahrung" >}}) hat eine eigene Begrenzung von 30 Tagen und höchstens 2'000 Ausführungen. Der Parameter **Aufbewahrungsdauer Betriebsdaten** gilt nicht für diese Historie.
 
+Bei **Sperrzeiten, Feiertagen und einzelnen Öffnungsdaten** gilt die Betriebsdaten-Aufbewahrung für abgelaufene Zeitfenster. Eine befristete Wiederholung wird erst entfernt, wenn auch ihr letztes Vorkommen abgelaufen ist; unbefristete Wiederholungen bleiben erhalten. Wochen- und Saisonpläne der Öffnungszeiten bleiben bestehen, auch nach dem Ende eines Saisonplans. Feiertagsdefinitionen bleiben ohne Tage erhalten; eine Sperrzeit oder Datumsregel ohne verbleibendes Zeitfenster wird gelöscht.
+
+Abgelaufene Vorkommen können bereits vor dem physischen Bereinigungslauf aus Ansichten verschwinden. Das Verkürzen der Frist kann deshalb historische Zeitinformationen ausblenden, bevor die nächste Bereinigung sie entfernt. Die Bereinigung schreibt keine eigene Ablaufhistorie; mit einer gelöschten Regel wird auch deren Historie entfernt. Behandeln Sie die Historie nicht als Wiederherstellungsmöglichkeit für gelöschte Zeitregeln.
+
 {{% alert title="Achtung" color="warning" %}}
 Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROOMS Worker nicht. Die Webanwendung bleibt verfügbar, damit Sie die Konfiguration korrigieren können. Prüfen Sie vertragliche und gesetzliche Aufbewahrungspflichten, bevor Sie einen Wert verringern: Beim nächsten Bereinigungslauf kann ROOMS dadurch weitere ältere Daten löschen.
 {{% /alert %}}
