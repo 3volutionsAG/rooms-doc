@@ -2,9 +2,11 @@
 title: "Ressourcen"
 linkTitle: "Ressourcen"
 weight: 6
-description: 'In diesem Bereich speichern und bearbeiten Sie die Ressourcen. Sie erstellen Ressourcenlisten, fügen neue Ressourcen hinzu oder bearbeiten bestehende Ressourcen.'
+description: 'Ressourcenlisten und ergänzende Angaben in der klassischen Oberfläche; gemeinsame Ressourcenangaben in cordivo verwalten'
 ---
-Diese Anleitung beschreibt die klassische ROOMS-Oberfläche. In cordivo verwenden Sie die separate Anleitung [Ressourcen verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md" >}}), insbesondere für Anlegen, Buchbarkeit, Outlook-Abgleich und die dort eingeschränkte Löschaktion.
+Diese Anleitung beschreibt die klassische ROOMS-Oberfläche. Gemeinsame Ressourcenangaben werden hier schreibgeschützt angezeigt. Wählen Sie **In Cordivo öffnen**, um sie in [cordivo zu verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md" >}}). Dort legen Sie Ressourcen an, ändern Buchbarkeit und Outlook-Abgleich und prüfen die Voraussetzungen zum Löschen. Die hier beschriebenen ergänzenden klassischen Funktionen bleiben bearbeitbar.
+
+Steht beim Cordivo-Hinweis kein Link, lassen Sie die Administration die hinterlegte Cordivo-Adresse und den Zugang prüfen. Der Hinweis allein schaltet keine klassische Bearbeitung der gemeinsamen Angaben frei.
 
 ## Ansicht Ressourcen
 
@@ -12,9 +14,7 @@ Im linken Sidepanel können Sie nach bestimmten Ressourcen suchen und die Filter
 
 Im rechten Bereich sehen Sie die Ressourcenliste. Je nachdem, welche Ressourcenart Sie im linken Filterkriterium angegeben haben, wird Ihnen diese Liste angezeigt.
 
-{{< imgproc Ressourcen_bearbeiten_erstellen Resize "960x" >}}
-Ansicht und Überblick über Ressourcen
-{{< /imgproc >}}
+
 
 Beispiel: Wählen Sie im linken Sidepanel unter Ressourcenart _Equipment_ aus und drücken Sie auf finden, werden Ihnen alle Equipmenttypen in der Liste angezeigt.
 
@@ -70,15 +70,9 @@ Weitere Informationen zum Ein- und Ausblenden sowie zum Speichern von Spalten fi
 
 ### Löschen von Ressourcen
 
-Mit **Entfernen** löschen Sie Ressourcen endgültig. Verwenden Sie diese Funktion nur, wenn die Ressource und ihre Buchungsdaten nicht mehr benötigt werden. Zum Löschen benötigen Sie die entsprechenden standortabhängigen Rechte, insbesondere das Datenrecht **Darf Ressource bearbeiten**.
+Die klassische Ressourcenliste verweist mit **In Cordivo öffnen** auf cordivo. Dort ist [endgültiges Löschen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#endgültig-löschen" >}}) nur ohne gespeicherte Buchungsreferenzen und sperrende Verknüpfungen möglich. Das betrifft auch vergangene Buchungen.
 
-{{% alert title="Ressourcen nach Möglichkeit deaktivieren" color="warning" %}}
-Beim endgültigen Löschen werden die Buchungen der ausgewählten Ressourcen, davon abhängige Buchungen und Ressourcenzuordnungen unwiderruflich gelöscht. Bei kalendersynchronisierten Ressourcen entfernt ROOMS auch die zugehörigen Outlook-Termine.
-
-Soll eine Ressource nur nicht mehr buchbar sein, deaktivieren Sie stattdessen unter **Bearbeiten** in den [Stammdaten der Ressource]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md#stammdaten-der-ressource-bearbeiten" >}}) den **Status** und speichern Sie die Änderung. Bestehende Buchungen und die Historie bleiben in ROOMS erhalten. Alle zugehörigen Reservationen mit Exchange-Synchronisation werden jedoch von der Synchronisation abgekoppelt. Inaktive Ressourcen zählen nicht zum Ressourcen-Lizenzlimit.
-{{% /alert %}}
-
-Hinweise zur Auswahl und Bestätigung finden Sie unter [Ressourcenliste → Entfernen]({{< relref "3VROOMS/Listen/RessourcenSuchen/Anzeigenbereich/Schaltflaechen/_index.md#entfernen" >}}). Bestätigen Sie nur, wenn die genannten Daten endgültig gelöscht werden sollen.
+Soll eine Ressource für neue Buchungen gesperrt werden, verwenden Sie [**Deaktivieren** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#deaktivieren-und-wieder-aktivieren" >}}). Vorhandene Buchungen bleiben bestehen; prüfen und bearbeiten Sie diese separat. Inaktive Ressourcen zählen nicht zum Ressourcen-Lizenzlimit.
 
 ### Daten einsehen
 
@@ -92,65 +86,37 @@ Aus diesem Modus können Sie ebenfalls die ausgewählte Ressource bearbeiten. Da
 
 ## Ressource neu erstellen
 
-Eine neue Ressource erstellen Sie über den untenstehenden Button _Erstellen_. Über den Drop Down Pfeil können Sie untenstehend auswählen, welchen Ressourcentyp Sie neu erstellen wollen. Sie können wählen zwischen Raum, Arbeitsplatz, Parkplatz, Equipment, Fahrzeug oder Benutzerdefinierten Ressourcen. Je nachdem, welchen Ressourcentyp Sie neu erstellen, stehen Ihnen verschiedene Daten zur Verfügung.
-
-In dem Feld, welches sich öffnet, legen Sie folgende Daten fest
-
-* die Stammdaten
-* Spezifische Daten
-* Medien und Beilagen
-* Fixes Equipment
-* Bestuhlung
-* Virtuelle Räume
-* Berechtigungen
-
-Die neu eingetragenen Daten speichern Sie über den untenstehenden Button _Speichern_.
-
-{{< imgproc Ressource_neu_erstellen Resize "960x" >}}
-Benötigte Daten für die Erstellung einer neuen Ressource
-{{< /imgproc >}}
-
-Haben Sie eine Ressource neu erstellt und gespeichert, aktualisiert sich die Liste automatisch. Ihre eingetragene Ressource sehen Sie nun im View Modus.
-
-
-Nach dem Speichern erscheint die neue Ressource in der aktualisierten Liste.
+Wählen Sie **In Cordivo öffnen** und dort **Neue Ressource**. Folgen Sie der Anleitung [Eine neue Ressource anlegen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#eine-neue-ressource-anlegen" >}}). Die klassische Ressourcenliste bietet keine eigene Erfassung oder Schnellerfassung. Die unten beschriebene **Equipment Schnellerfassung** an einem bestehenden Raum ist davon zu unterscheiden.
 
 
 ## Ressource bearbeiten
 
-Eine bestehende Ressource bearbeiten Sie, indem Sie auf das Stift Icon "Bearbeiten" neben der jeweiligen Ressource in der Ressourcenliste klicken. In dem Feld, welches sich öffnet, ändern Sie die gleichen Daten fest, wie bei einer neu erstellten Ressource.
+Öffnen Sie eine bestehende Ressource über das Stiftsymbol **Bearbeiten**. Die gemeinsamen Angaben erscheinen als Text. Über **In Cordivo öffnen** ändern Sie unter anderem Bezeichnung, Standort, Aktivstatus, Buchbarkeit und Ausstattung. Speichern Sie offene klassische Eingaben vor dem Wechsel.
 
-Die geänderten Daten speichern Sie über den untenstehenden Button `Speichern``.
+Die verbleibenden Eingabefelder speichern Sie mit **Speichern**. Dabei werden die schreibgeschützten gemeinsamen Angaben nicht aus dem klassischen Formular übernommen.
 
 ### Stammdaten der Ressource bearbeiten
 
-Die folgenden Stammdaten können Sie ändern und bearbeiten:
+Die Tabelle unterscheidet klassische Eingabefelder von Angaben, die Sie in cordivo ändern:
 
 {{< bootstrap-table "table table-striped" >}}
 | Feld                                             | Funktion                                                          |
 | ------------------------------------------------ | ----------------------------------------------------------------- |
-| Ressourcen ID                                    | Ressourcen ID eintragen                                           |
-| Bezeichnung                                      | Bezeichnung der Ressource eintragen. Erfassung muss in allen aktivierten Sprachen erfolgen. |
-| Beschreibung                                     | Die Ressource beschreiben                                         |
+| Ressourcen ID, Bezeichnung, Beschreibung | Schreibgeschützt; in cordivo unter **Allgemein** ändern. Die Ressourcen-ID heisst dort **Kurzname**. |
 | Fehlermeldung                                    | Fehlermeldung eintragen, die angezeigt werden soll. Diese übersteuert die globale Fehlermeldung bei Buchungsproblemen. Erfassung in mehreren Sprachen möglich. |
 | External Identifier                              | Eindeutige Kennung der Ressource für externe Systeme oder Integrationen, z.B. eine E-Mail-Adresse für Terminanfragen. Siehe [Glossar](/glossary/#e). |
-| Standort                                         | Standort über das "Plus-Zeichen" hinzufügen Bsp: Bern. Es werden nur die Standorte zur Verfügung gestellt, an welchen der Benutzer auch Schreibrechte hat. Datenrecht Ressource bearbeiten. |
+| Standort | Schreibgeschützt; in cordivo unter **Ort** ändern. Am Zielstandort benötigen Sie **Darf Ressource bearbeiten**. |
 | Ressourcenart                                    | Nur Bezeichnungsfeld (nicht editierbar)                           |
-| Status                                           | Ankreuzen, wenn zutreffend. Standard = inaktiv. Nur aktive Ressourcen erscheinen grundsätzlich in den Buchungssuchen (zusätzlich relevant ist das entsprechende Standortbezogene Recht. Wird eine Ressource auf inaktiv gesetzt, werden alle zugehörigen Reservationen mit Exchange Synchronisation von der Synchronisation abgekoppelt. |
-| Checkin aktiviert                                | Diese Option schaltet die Check-in-Funktion auf dem Türschild ein. Durch die Benutzergruppe wird entschieden, ob ein Check-in für die Benutzende notwendig ist oder nicht. [Benutzergruppen](/3vrooms/einstellungen/sicherheitsdaten/benutzergruppen/#checkin-einzelbuchungen). |
-| NoShow Delay                                     | Minuten auswählen. Definiert nach wie vielen Minuten ohne Checkin der Raum wieder freigegeben wird. Standardwert = 15 Minuten |
+| Status | Schreibgeschützt; in cordivo über **Mehr → Deaktivieren** beziehungsweise **Aktivieren** ändern. |
+| Checkin aktiviert, NoShow Delay | Schreibgeschützt; in cordivo unter **Buchbarkeit** ändern. Die [Check-in-Einstellungen der Gruppen]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Benutzergruppen/_index.md#checkin-einzelbuchungen" >}}) bleiben zusätzlich relevant. |
 | Tarifkategorie                                   | Es muss keine [Tarifkategorie](/3vrooms/einstellungen/erweitertebasisdatenfuerressourcen/tarife/) gewählt werden. Falls keine Tarifkategorie gewählt wurde, erfolgt keine Preisberechnung auf der Ressource. Standard = leer (keine Selektion). Ressourcen innerhalb derselben Gliederung müssen jedoch dasselbe Tarifmodell verwenden. Beim Speichern der Ressource prüft das System diese Regel und zeigt bei Abweichungen eine Validierungsmeldung an. |
-| Info Url                                         | Übersetzungseintrag _Alias für InfoURL_ muss erstellt werden. Ist der Übersetzungseintrag nicht übersetzt (leer), werden die effektiven URL’s der Ressourcen angezeigt. Ist die Übersetzung nicht leer, wird der Text der Übersetzung in der entsprechenden Benutzersprache übernommen. Die Implementation erfolgt im Sidepanel (Reservationsdetail) und im View Mode der Ressource. |
-| Sync. Modus                                      | Über das Drop-Down auswählen |
-| Verantwortliche Person                           | Intelibox mit allen aktiven verfügbaren Personen. Verantwortliche Person aus dem System eintragen oder suchen. |
-| Minimale Buchungsdauer                           | Eingabe in Minuten. Falls die Minimalreservationsdauer unterschritten wird, erfolgt im Reservationsprozess die Ausgabe einer Fehlermeldung. |
-| Maximale Buchungsdauer                           | Eingabe in Minuten. Falls die Mindestdauer der Reservation unterschritten wird, erfolgt im Reservationsprozess die Ausgabe einer Fehlermeldung. |
-| Vorlaufdauer                                     | Eingabe in Minuten. Bei der Berechnung im Reservationsprozess wird der grösste Wert aller Vorlaufzeiten (Ressourcen, Services, Bestuhlungen) verwendet (kein kummulatives verhalten). Nicht zu verwechseln mit der [Vorbereitungszeit](/3vrooms/einstellungen/erweitertebasisdatenfuerressourcen/gliederung/#vorbereitungszeit) |
-| Nachlaufdauer                                    | Eingabe in Minuten. Bei der Berechnung im Reservationsprozess wird der grösste Wert aller Vorlaufzeiten (Ressourcen, Services, Bestuhlungen) verwendet (kein kummulatives verhalten). |
+| Info Url, Verantwortliche Person | Schreibgeschützt; auf der Ressourcenseite in cordivo ändern. |
+| Sync. Modus | Schreibgeschützt; in cordivo unter **Outlook** einrichten. |
+| Minimale/Maximale Buchungsdauer, Vorlaufdauer, Nachlaufdauer | Schreibgeschützt; in cordivo unter **Buchbarkeit** ändern. Bei Outlook-Abgleich werden Vor- und Nachlauf nicht als zusätzliche Belegungszeit angewendet. |
 | Priorisierung                                    | Rangfolge der Ressource innerhalb der Ressourcenart. [^1]|
-| Automatische Verlängerung                        | Aktivierung der automatischen Verlängerung erfolgt durch die Eingabe eines Wert grösser 0  ( >0 ). Ist der Wert 0, dann ist die automatische Verlängerung ausgeschaltet. Die Prüfung erfolgt auf Ganzzahlen: Feldvalidierung (siehe 000.001 Globale Funktionen). Weitere Regeln: Das Ausführungsdatum ist Reservationsende - 5 Minuten. Eine automatische Verlängerung löst keine E-Mail Notifikationen aus. Synchronisierte Buchungen werden im Outlook nachgetragen OHNE MeetingUpdate für die Teilnehmer. Eine Buchung mit automatischer Verlängerung endet bei Checkout, Konflikt mit der nächsten Reservation oder am Ende des Kalendertages. |
+| Automatische Verlängerung | Schreibgeschützt; in cordivo unter **Buchbarkeit → Verlängern** ändern. |
 | No Slot Buchungen zulässig                       | Bei Selektion kann Ressource nur als Slot gebucht werden (vordefinierter Zeitraum). Ankreuzen wenn zutreffend. |
-| Online Ressource                                 | Bei Selektion kann Ressource immer verwendet werden, unabhängig davon, ob es zu einem bestimmten Zeitpunkt bereits verwendet wird. |
+| Online Ressource | Schreibgeschützt; in cordivo unter **Buchbarkeit → Mehrfach buchbar** ändern. |
 | Schnellbuchungen deaktivieren                    | Somit kann diese Ressource auch über eine Schnellbuchung mit entsprechendem Recht gebucht werden. ankreuzen wenn zutreffend. |
 | TMS System ID                                    | Feld nur verfügbar bei der Ressourcenart _Equipment_. Nur Ressourcen mit einer Angabe in diesem Feld werden mit dem VC System synchronisiert und im VC Prozess gelistet. |
 | Beim Speichern Notifikation an Betroffene senden | Beim Abschluss der Buchung wird eine Email Notifikation an die ausgewählten Personen versendet. Ankreuzen, wenn zutreffend. |
@@ -162,9 +128,7 @@ Die geänderten Daten speichern Sie über den untenstehenden Button _Speichern_.
 Wenn eine Ressource bereits einer Gliederung zugeordnet ist, prüft das System beim Speichern der Ressource, ob das Tarifmodell zur Gliederung passt. Ressourcen derselben Gliederung können nicht mit unterschiedlichen Tarifmodellen gespeichert werden.
 {{% /alert %}}
 
-{{< imgproc Ressourcen_Stammdaten_bearbeiten Resize "960x" >}}
-Stammdaten der Ressourcen bearbeiten
-{{< /imgproc >}}
+
 
 ### Spezifische Daten der Ressource bearbeiten
 
@@ -176,8 +140,8 @@ Legen Sie für die ausgewählte Ressource spezifische Daten fest, indem Sie im R
 | Workflow                             | Über Drop-Down wählen Sie den definierten [Workflow](/3vrooms/einstellungen/basisdatenfuerressourcen/workflows/) aus. |
 | Plan Label                           | Gewünschtes Plan Label eintragen |
 | Reminder für provisorische Buchungen | Verschickt einen zusätzlichen Reminder auf allen provisorischen Buchungen auf dieser Ressource in Minuten vorher (sofern Wert > 0 ist) Standardwert = leer. Die Notifikation wird an dieselbe Benutzergruppe verschickt, welche bereits beim Statuswechsel (in Status _prov. Buchung_) informiert wurde. Diese muss also vorgängig als [Workflow](/3vrooms/einstellungen/basisdatenfuerressourcen/workflows/) konfiguriert werden. Über die Pfeiltasten (oben/unten) die gewünschte Minutenanzahl auswählen. |
-| Equipment Equipmenttyp               | Über das _Plus-Zeichen_ den gespeicherten Equipmenttyp auswählen |
-| Telefonnummer                        |Telefonnummer des Raumes. Wird auch im View Modus angezeigt. Anzeige im Reservationsdetail (Sidepanel und Summary Page) nur wenn Inhalt vorhanden ist, ansonsten ist Nummer UND Label nicht sichtbar. |
+| Equipment Equipmenttyp | Schreibgeschützte Ausstattungszuordnung; in cordivo unter **Ausstattung** ändern. Nicht mit dem Register **Fixes Equipment** verwechseln. |
+| Telefonnummer | Schreibgeschützt; auf der Ressourcenseite in cordivo ändern. |
 | Alarmierung in Status                | Erscheint nur bei Ressourcenart _Raum_. Dropdown zeigt alle erfassten Status (unabhängig vom Status der Ressource). Es muss der Status erfasst werden, bei welchem das Alarmierungspopup angezeigt werden soll (siehe UC xxx ) in Kombination mit dem _Dauer nach Statuswechsel_. |
 | Dauer nach Statuswechsel             | Erscheint nur bei Ressourcenart _Raum_. Angabe in Minuten. 0 oder leer = deaktiviert. Löst Event _Alarmierungspopup_ nach Ablauf der erfassten Minutenzahl aus, wenn der unter _Alarmierung in Status_ definierte Status eintrifft. |
 | Alarmierung bei Folgebuchung         | Erscheint nur bei Ressourcenart _Raum_. Angabe in Minuten. Die Minuten beziehen sich auf den Reservationsstart ohne Vorlauf. 0 oder leer = deaktiviert. Löst Event _Alarmierungspopup_ nach Ablauf der erfassten Minutenzahl aus, falls zum aktuellen Zeitpunkt eine Reservation besteht und sich auf der Ressource eine Reservation in Zukunft befindet. Beispiel Reservation startet um 11:00, Alarmierung beträgt 60. Eine vorgängige Reservation dauert von 08:00 bis 10:30 - so erscheint das Popup zwischen 10:00 und 10:30. |
@@ -189,19 +153,7 @@ Die Farbe zur Kennzeichnung einer Ressource verwalten Sie in PlaceMe unter **Ein
 
 ### Medien und Beilagen der Ressource bearbeiten
 
-Fügen Sie Medien und Beilagen zur bestehenden Ressource hinzu, indem Sie den untenstehenden Button _Hinzufügen_ auswählen. Folgende Daten können Sie der Ressource hinzufügen:
-
-{{< bootstrap-table "table table-striped" >}}
-| Feld                 | Funktion                                      |
-| -------------------- | --------------------------------------------- |
-| Bezeichnung          | Bezeichnung der ausgewählten Datei hinzufügen |
-| Bild/Datei auswählen | Maximale Dateigrö0e 5MB                       |
-{{< /bootstrap-table >}}
-
-
-{{< imgproc Ressourcen_Medien_hinzufügen Resize "960x" >}}
-Medien und Beilagen einer Ressource hinzufügen
-{{< /imgproc >}}
+Fotos und Dokumente fügen Sie in [cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#fotos-und-dokumente-pflegen" >}}) hinzu oder entfernen sie dort. Auch Reihenfolge und externe Sichtbarkeit verwalten Sie dort. In der klassischen Oberfläche bearbeiten Sie weiterhin die Bezeichnung und die zugeordneten Notifikationstypen bestehender Beilagen. Die Datei wird hier nur angezeigt.
 
 ### Sperrzeiten der Ressource bearbeiten
 
@@ -213,16 +165,7 @@ Wiederholungen richten Sie am Zeitfenster der zentralen Sperrzeitregel mit **Wie
 
 ### Berechtigungen der Ressource bearbeiten
 
-Fügen Sie Berechtigungen hinzu oder entfernen Sie diese. Beim Betätigen des untenstehenden Button _Hinzufügen_ wählen Sie eine der bereits gespeicherten Berechtigungen aus z.B. Admin.
-
-
-Sie können eine oder mehrere Berechtigungen auswählen. Aktivieren Sie dafür die Checkbox. Speichern Sie Ihre Auswahl über den Button _Speichern_.
-
-{{< imgproc Ressourcen_Berechtigungen_hinzufügen Resize "960x" >}}
-Berechtigungen einer Ressource hinzufügen
-{{< /imgproc >}}
-
-Mehr Information zum Thema Berechtigungen finden Sie hier: [Benutzergruppen](/3vrooms/einstellungen/sicherheitsdaten/benutzergruppen/)
+Das Register zeigt vorhandene Berechtigungen schreibgeschützt. Direkte Zuweisungen verwalten Sie unter [Berechtigungen an der Ressource in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#berechtigungen-an-der-ressource-verwalten" >}}). Dort sind die zusätzlichen Rechte und die getrennt gespeicherten Zuweisungsaktionen beschrieben.
 
 ### Feiertage der Ressource bearbeiten
 
@@ -238,7 +181,7 @@ Für das Türschild wählen Sie den Konfigurationsbenutzer aus und aktivieren da
 Wenn Sie die Ressourcenart _Raum_ bearbeiten, können Sie diesem fixes Equipment zuordnen.
 
 
-Sollten Sie eine neue Ressource erstellen oder weiteres Equipment hinzufügen, klicken Sie auf den untenstehenden Button _Equipment hinzufügen_. Es öffnet sich ein Feld, in welchem Sie ein oder mehrere Equipments auswählen können über die Aktivierung der Checkbox.
+Um einem bestehenden Raum weiteres fixes Equipment zuzuordnen, klicken Sie auf **Equipment hinzufügen**. Wählen Sie ein oder mehrere Equipments über die Checkboxen aus.
 
 {{< imgproc Ressourcen_fixes_Equipment_hinzufügen Resize "960x" >}}
 Fixes Equipment zuordnen und hinzufügen
@@ -258,13 +201,7 @@ Schnellerfassung von Equipment
 
 ### Bestuhlung der Ressource bearbeiten
 
-Wenn Sie die Ressourcenart _Raum_ bearbeiten, können Sie diesem eine oder mehrere Bestuhlungsmöglichkeiten zuordnen. Bereits bestehende und gespeicherte Bestuhlungen sehen Sie in der Liste.
-
-{{< imgproc Ressourcen_Bestuhlung Resize "960x" >}}
-Bestuhlung zu einer Ressource hinzufügen
-{{< /imgproc >}}
-
-Wollen Sie der Ressource neue Bestuhlungen hinzufügen, klicken Sie auf den untenstehenden Button _hinzufügen_. Es öffnet sich ein Feld, in welchem Sie durch Aktivieren der Checkbox den Bestuhlungstyp auswählen können.
+Bestuhlungen, Standardbestuhlung und Gültigkeit verwalten Sie [an der Ressource in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}). Die klassische Liste zeigt diese Zuordnungen schreibgeschützt. Kosten, Annullierungskosten und Mehrwertsteuer bleiben hier bearbeitbar; speichern Sie diese Änderungen mit **Speichern**.
 
 
 #### Informationen zur Bestuhlung

@@ -7,6 +7,8 @@ description: 'Personen suchen, Angaben und persönliche Vorgaben speichern sowie
 
 In cordivo öffnen Sie Ihr eigenes Profil und die Personenverwaltung auf derselben Art von Seite. Ihre Rechte bestimmen, welche Angaben Sie sehen und ändern können. Die Personenverwaltung ist von der [Personenverwaltung in der klassischen ROOMS-Oberfläche]({{< relref "3VROOMS/Einstellungen/Personen/_index.md" >}}) zu unterscheiden.
 
+Die klassische Oberfläche zeigt die gemeinsamen Personen- und Profilangaben schreibgeschützt. **In Cordivo öffnen** führt zur betreffenden Person beziehungsweise zum eigenen **Profil**, auch ohne Personenverwaltungsrecht für das eigene Profil. Speichern Sie noch offene klassische Eingaben vor dem Wechsel. Klassische Zusatzfunktionen bleiben dort verfügbar; das Speichern einer solchen Angabe übernimmt keine Änderungen an den schreibgeschützten gemeinsamen Feldern.
+
 ## Wo finde ich mein Profil?
 
 Öffnen Sie am Computer das Kontomenü über Ihr Profilbild und wählen Sie **Profil**. Auf dem Telefon wählen Sie **Mehr → Profil**. Es öffnet sich **Dein Profil**. Für die eigenen Angaben einer aktiven Person sind weder ein Personenverwaltungsrecht noch das Einstellungsrecht erforderlich.

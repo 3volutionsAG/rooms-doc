@@ -2,7 +2,7 @@
 title: "Persönliche Einstellungen"
 linkTitle: "Persönliche Einstellungen"
 weight: 1
-description: 'In diesem Bereich speichern Sie die Mitarbeiterdaten. Diese Mitarbeiterdaten können Sie über den Button "Bearbeiten" ändern. Zu den persönlichen Einstellungen gehören Personen-Informationen, die Stammdaten, die Navigation, Firmen- und Gruppen-Informationen und Logons.'
+description: 'Gemeinsame Profilangaben in cordivo und ergänzende persönliche Einstellungen in der klassischen Oberfläche'
 ---
 ## Persönliche Einstellungen Ansicht
 Sie haben die Möglichkeit Ihre und die Daten Ihrer Mitarbeiter in der Übersicht einzusehen. Hier gibt es die verschiedenen Reiter:
@@ -19,28 +19,18 @@ Ansicht der Persönlichen Einstellungen
 Übersicht der erfolgten Änderungen und Bearbeitungen in Rooms
 {{< /imgproc >}}
 
-Alle Funktionen können Sie über den untenstehenden Button "Bearbeiten" bearbeiten und anpassen.
+Über **Bearbeiten** öffnen Sie die ergänzenden klassischen Einstellungen. Gemeinsame Profilangaben werden dort schreibgeschützt angezeigt.
 
 ## Persönliche Einstellungen bearbeiten
-Beim Klicken auf den Button "Bearbeiten" im Tab-Menü "Person" können Sie die Mitarbeiterdaten bearbeiten.
-Alle Daten im Tap-Menü:
-* Personen-Informationen
-* Stammdaten
-* Adressen
-* Navigation
-* Notifikationen
-* Eigene Listen
-* Zugewiesene Ressourcen
-* Logins
-* Gruppen
-* Raumzutritt
-können Sie hier bearbeiten. Diese Änderungen speichern Sie über den untenstehenden Button "Speichern".
+Für Name, Kontaktangaben, Sprache, Zeitzone, Buchungsvorgaben und Mitteilungen wählen Sie **In Cordivo öffnen**. Der Link führt zum [eigenen Profil]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#wo-finde-ich-mein-profil" >}}), auch ohne Personenverwaltungsrecht. Speichern Sie offene klassische Eingaben vor dem Wechsel.
+
+Klassische Zusatzfunktionen wie Navigation, eigene Listen, Profilbild und Unterschrift bleiben hier verfügbar. Mit den jeweiligen Rechten bearbeiten Sie auch Logins, Stellvertretungen, Kostenträgeraufteilungen und weitere angebotene Funktionen. Änderungen an den verbleibenden Eingabefeldern übernehmen Sie mit **Speichern**. Dies ändert die schreibgeschützten gemeinsamen Angaben nicht.
 
 ### Anmerkung zum Ändern der Mitarbeiterdaten
 Um diese Einstellungen verändern zu können sind Spezialrechte notwendig. Oft werden die Daten über eine Importschnittstelle periodisch in ROOMS geladen und somit nicht manuell gepflegt.
 
 
 ## Synchronisation mit Outlook
-Wenn Sie eine Synchronisation mit Outlook (unterstützt werden Exchange 2003, 2007 und 2010) wünschen, wird diese Konfiguration ebenfalls auf dem Profil vorgenommen.
+Die zugänglichen Outlook-Einstellungen ändern Sie in cordivo unter [**Profil → Kalender und Outlook**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#kalender-und-outlook" >}}). Für den Abgleichmodus ist auch beim eigenen Profil das passende Personenänderungsrecht erforderlich.
 
 

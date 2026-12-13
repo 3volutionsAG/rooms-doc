@@ -6,28 +6,10 @@ description: 'Am unteren Rand des Anzeigenbereichs befinden sich Schaltflächen 
 ---
 ## Löschen {#entfernen}
 
-Mit **Löschen** entfernen Sie Ressourcen endgültig. Verwenden Sie diese Funktion nur, wenn die Ressource und ihre Buchungsdaten nicht mehr benötigt werden.
+Die klassische Ressourcenliste verweist mit **In Cordivo öffnen** auf die Ressourcenverwaltung in cordivo. Dort prüfen Sie die [Voraussetzungen und Löschsperren]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#endgültig-löschen" >}}). Ressourcen mit gespeicherten Buchungsreferenzen können Sie dort nicht löschen.
 
-{{% alert title="Ressourcen nach Möglichkeit deaktivieren" color="warning" %}}
-Beim endgültigen Löschen werden die Buchungen der ausgewählten Ressourcen, davon abhängige Buchungen und Ressourcenzuordnungen unwiderruflich gelöscht. Bei kalendersynchronisierten Ressourcen entfernt ROOMS auch die zugehörigen Outlook-Termine.
-
-Soll eine Ressource nur nicht mehr buchbar sein, deaktivieren Sie stattdessen unter **Einstellungen → Ressourcen → Bearbeiten** in den [Stammdaten der Ressource]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md#stammdaten-der-ressource-bearbeiten" >}}) den **Status** und speichern Sie die Änderung. Bestehende Buchungen und die Historie bleiben in ROOMS erhalten. Alle zugehörigen Reservationen mit Exchange-Synchronisation werden jedoch von der Synchronisation abgekoppelt. Inaktive Ressourcen zählen nicht zum Ressourcen-Lizenzlimit.
-{{% /alert %}}
-
-1. Markieren Sie eine oder mehrere Checkboxen am Zeilenanfang.
-2. Klicken Sie auf **Löschen**.
-3. Prüfen Sie die Angaben im Bestätigungsdialog. Bestätigen Sie nur, wenn die genannten Daten endgültig gelöscht werden sollen.
-
-{{< imgproc List_RES_Anz_del_b Resize "960x" >}}
-Ressource auswählen und löschen
-{{< /imgproc >}}
+Soll eine Ressource für neue Buchungen gesperrt werden, verwenden Sie stattdessen [**Deaktivieren** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#deaktivieren-und-wieder-aktivieren" >}}). Bestehende Buchungen bleiben erhalten und müssen bei Bedarf separat bearbeitet werden.
 
 ## Erstellen
 
-Wählen Sie zunächst aus dem vorangestellten Drop-Down-Menü die Ressourcenart aus, die Sie hinzufügen wollen. Klicken Sie dann auf die Schaltfläche _Erstellen_, um eine zu definieren.
-
-{{< imgproc List_RES_Anz_neu_b Resize "960x" >}}
-Neue Ressource hinzufügen
-{{< /imgproc >}}
-
-Sie werden nun zur Eingabemaske zur Erstellung einer neuen Ressource weitergeleitet. Weitere Informationen hierzu finden Sie im Kapitel [Neue Ressource erstellen](/3vrooms/einstellungen/ressourcen/#ressource-neu-erstellen).
+Wählen Sie **In Cordivo öffnen** und dort **Neue Ressource**. Die Anleitung [Eine neue Ressource anlegen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#eine-neue-ressource-anlegen" >}}) beschreibt Rechte, Standortwahl und Aktivierung. Die klassische Ressourcenliste hat keine eigene Erfassung oder Schnellerfassung.

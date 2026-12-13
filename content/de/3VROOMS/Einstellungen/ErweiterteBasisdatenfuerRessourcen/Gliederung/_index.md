@@ -71,7 +71,7 @@ Haben Sie die eingetragenen Daten gespeichert, aktualisiert sich die Liste autom
 
 Klicken Sie auf das Plus Symbol bei einem der Hauptgliederungstypen, können Sie einen neuen untergeordneten Subgliederungstypen erstellen.
 
-Es öffnet sich ein neues Feld, in welchem Sie die Stammdaten, Ressourcen, Gruppen und Verfügbarkeit eingeben oder hinzufügen.
+Es öffnet sich ein neues Feld für Stammdaten, Gruppen und Verfügbarkeit. Das Register **Ressourcen** zeigt die bestehenden Zuordnungen schreibgeschützt.
 
 Speichern Sie Ihre Angaben über den untenstehenden Button `Speichern`. Die Liste aktualisiert sich automatisch und Sie sehen die neu Gliederung im Startmodus.
 
@@ -119,19 +119,9 @@ Wenn Sie Fragen haben oder Unterstützung benötigen, stehen wir Ihnen gerne zur
 
 ### Ressource
 
-Sie sehen hinzugefügte Ressourcen in der Liste. Sind dort keine vorhanden, können Sie Ressourcen über den untenstehenden Button "hinzufügen" auswählen.
+Das Register **Ressourcen** zeigt vorhandene Zuordnungen schreibgeschützt. Ändern Sie die Zuordnung unter **Ausstattung** auf der [Ressourcenseite in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#angaben-ändern-und-speichern" >}}). Die Gliederungseinträge selbst pflegen Sie weiterhin hier.
 
-{{% alert color="info" title="Validierung auf Gliederung" %}}
-Ressourcen derselben Gliederung müssen dasselbe Tarifmodell verwenden. Beim Hinzufügen einer Ressource prüft das System deshalb, ob das Tarifmodell der ausgewählten Ressource mit den bereits zugeordneten Ressourcen dieser Gliederung übereinstimmt. Bei Abweichungen erscheint eine Validierungsmeldung und die Zuordnung wird nicht gespeichert.
-{{% /alert %}}
-
-Es öffnet sich ein Feld und Sie wählen eine oder mehrere Ressourcen über die Checkbox aus und fügen diese über den untenstehenden Button "hinzufügen" hinzu.
-
-{{< imgproc Gliederung_hinzufügen_Ressourcen2 Resize "960x" >}}
-Ressourcen auswählen und speichern
-{{< /imgproc >}}
-
-Die Liste aktualisiert sich automatisch. Sie sehen die neu hinzugefügten Ressourcen in der Liste.
+Ressourcen derselben Gliederung müssen dasselbe Tarifmodell verwenden. Prüfen Sie bei einer abgelehnten Zuordnung die Tarifkategorie der Ressource.
 
 ### Gruppe
 

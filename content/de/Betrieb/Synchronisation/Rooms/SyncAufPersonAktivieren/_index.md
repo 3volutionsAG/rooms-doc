@@ -16,7 +16,7 @@ Die häufigsten Fehler auf Personenprofilen sind:
 
 Die Synchronisation wird pro Person aktiviert - idealerweise über einen Benutzerdatenimport.
 
-**Pfad:** `Personen` → `Bearbeiten`
+**Pfad:** cordivo → **Einstellungen → Personen** → Person öffnen → **Kalender und Outlook**. Die klassische Personenbearbeitung zeigt die gemeinsamen Synchronisationseinstellungen schreibgeschützt. Für den Abgleichmodus benötigen Sie das passende Personenänderungsrecht, auch im eigenen Profil; siehe [Kalender und Outlook]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#kalender-und-outlook" >}}).
 
 ## SyncModi
 
@@ -46,13 +46,11 @@ Beim Speichern einer aktiven Person mit Exchange-Synchronisation kann ROOMS eine
 
 ## Zusätzliche Felder / Einstellungen
 
-Unter `Personen` → `Bearbeiten` → `Notifikationen` aktivieren Sie bei Bedarf **Outlook Sync** für die gewünschten Ressourcentypen.
+Unter **Mitteilungen** wählen Sie **In Outlook** für die gewünschten Ressourcenarten und speichern die Auswahl ausdrücklich.
 
-### Buchungen beim Anpassen der Synchronisationseinstellungen neu abgleichen
+### Kommende Buchungen beim Wechsel eintragen {#buchungen-beim-anpassen-der-synchronisationseinstellungen-neu-abgleichen}
 
-Kann aktiviert werden, wenn Exchange-Termine auf einen neuen Exchange-Server migriert wurden und sich dabei die Termin-IDs geändert haben.
-
-Bitte in solchen Fällen vorgängig den Support kontaktieren.
+Beim noch ungespeicherten Wechsel auf **Exchange Online (EWS)** bietet cordivo **Kommende Buchungen in Exchange Online eintragen** an. Beim Wechsel von **Microsoft 365** ist diese Auswahl eingeschaltet und gesperrt. Kontaktieren Sie vor einem Kalenderwechsel den Support und prüfen Sie die [Folgen und Voraussetzungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#kommende-buchungen-beim-wechsel-eintragen" >}}).
 
 ### Eigene Buchungen mit Kalender synchronisieren
 

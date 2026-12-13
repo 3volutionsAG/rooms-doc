@@ -73,7 +73,7 @@ Sie finden die Administration unter:
 1. Öffnen Sie `Ressourcen`.
 2. Wählen Sie die Ressource aus, für die Sie Bestuhlungsoptionen mit Steuersätzen definieren möchten.
 3. Wechseln Sie in den Reiter **Bestuhlung**.
-4. In der Liste der **Bestuhlung** können Sie Bestuhlungsoptionen hinzufügen und für jede Option eine Mehrwertsteuer-Kategorie aus dem Feld **„Mehrwertsteuer"** auswählen.
+4. Wählen Sie bei einer bereits zugeordneten Bestuhlung die Kategorie im Feld **Mehrwertsteuer**. Fehlende Bestuhlungen ordnen Sie zuerst [in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}) zu.
 5. Speichern Sie.
 ## Wichtige Regeln
 

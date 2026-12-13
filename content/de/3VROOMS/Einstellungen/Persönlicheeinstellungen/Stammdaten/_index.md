@@ -2,12 +2,12 @@
 title: "Stammdaten"
 linkTitle: "Stammdaten"
 weight: 2
-description: 'In diesem Bereich ändern und speichern Sie die Stammdaten der Mitarbeiter, wie z.B. die Sprache, die Zeitzone oder die jeweiligen Kapazitäten. Ebenfalls hinterlegen Sie hier Ihre präferierten Einstellungen z.B. die standardmässige Dauer bei einer Schnellreservation, den Standard Standort etc.'
+description: 'Gemeinsame persönliche Vorgaben in cordivo ändern und ergänzende klassische Stammdaten speichern'
 ---
 ## Stammdaten bearbeiten
 
 
-Die Stammdaten bearbeiten Sie über das Betätigen des Buttons _Bearbeiten_ in den Personen Informationen, oder indem Sie im Tabmenü nach Rechts auf _Stammdaten_ gehen. Die Änderungen speichern Sie ebenfalls über den untenstehenden Button _speichern_
+Öffnen Sie **Bearbeiten → Stammdaten**. Gemeinsame Vorgaben werden hier schreibgeschützt angezeigt. Über **In Cordivo öffnen** ändern Sie sie im eigenen Profil beziehungsweise an der Person. Die verbleibenden klassischen Eingabefelder übernehmen Sie mit **Speichern**.
 
 In cordivo finden Sie die angebotenen persönlichen Vorgaben unter **Profil**. Die [Anleitung zu Personen und Profil]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}) beschreibt dort auch den Outlook-Abgleich und dessen Test.
 
@@ -17,19 +17,17 @@ In cordivo finden Sie die angebotenen persönlichen Vorgaben unter **Profil**. D
 {{< bootstrap-table "table table-striped" >}}
 | Feld                            | Funktion      |
 | -------------                   |-------------  |
-| Sprache                         | In diesem Auswahlfeld kann der Benutzer die gewünschte    Applikationssprache angeben, welche sich direkt nach dem Speichern ändert. Die Applikation wird in Deutsch und Englisch ausgeliefert, jeder Kunde hat aber die Möglichkeit beliebige weitere Sprachen zu integrieren.  |
-| Formatierung                   | Mittels Dropdown wählen Sie bei Formatierung aus, wie Sie Ihr Datum und die Sprache angezeigt bekommen.    |
+| Sprache, Formatierung | Schreibgeschützt; in cordivo unter **Sprache und Region** ändern. |
 | Listentrennzeichen              | Wählen Sie ein Listentrennzeichen aus (,;)     |
-| Zeitzone                        | Die Zeitzone kann je nach Aufenthaltsort des Benutzers geändert werden, sodass die Kalenderansicht jederzeit das aktuelle Datum sowie die genaue Uhrzeit angibt.      |
-| Mobile Nummer                   | Hinterlegen Sie die Mobiltelefonnummer als Kontaktangabe. ROOMS versendet keine SMS-Benachrichtigungen oder SMS-Erinnerungen. |
+| Zeitzone | Schreibgeschützt; in cordivo unter **Sprache und Region** ändern. |
+| Mobile Nummer | In cordivo unter **Kontakt** ändern. ROOMS versendet keine SMS-Benachrichtigungen oder SMS-Erinnerungen. |
 | Ressourcentyp Suche             | In diesem Auswahlfeld kann der Benutzer entscheiden, welcher Ressourcentyp wie bspw. Raum, Equipment, Arbeitsplatz, etc. ihm als Standard bei der Ressourcen-Suche angezeigt werden soll.       |
 | Ressourcentyp Plan/Kalender     | In dieser Auswahlbox kann der Benutzer entscheiden, welcher Ressourcentyp wie bspw. Raum, Equipment, Arbeitsplatz, etc. ihm als Standard bei Plan- / Kalender-Suchen angezeigt werden soll.      |
-| Standard Standort               | Falls in ROOMS mehrere Standorte verwaltet werden, kann der Benutzer seinen favorisierten Standort definieren, welcher für künftige Reservationen als Standard angeboten wird. Selbstverständlich kann dieser bei Bedarf gewechselt werden.      |
-| Standard Kapazität              | Die Standard Kapazität definiert die Anzahl Personen, welche für Reservationen in der Suche berücksichtigt werden soll. Auch hier ist eine Anpassung während des Suchens oder des Reservationsprozesses möglich.      |
+| Standard Standort, Standard Kapazität | Schreibgeschützt; in cordivo unter **Buchen** die **Standardstandorte** und **Personen** ändern. Eine konkrete Suchauswahl kann davon abweichen. |
 | Stunden vorher berücksichtigen (Liste Buchungen) | keine Information     |
-| Schnellbuchungsdauer             | Diese Angabe entscheidet, wie lange ein Raum / Arbeitsplatz reserviert wird, sobald der Benutzer eine Schnellreservation abschliesst (die Dauer wird jedoch übersteuert, sobald im Datumpicker eine abweichende Zeit als Suchkriterium eingetragen wird). Eine solche kann sowohl via Plan oder Kalender als auch über das Menü _Reservieren_ abgeschlossen werden. Falls eine **0** eingetragen ist, wird die Schnellreservation automatisch jeweils bis 23:59 desselben Tages oder bis zum Beginn der nächsten Reservation getätigt.      |
+| Schnellbuchungsdauer | Schreibgeschützt; in cordivo unter **Buchen → Dauer beim Schnellbuchen** ändern. Die Dauerwahl unter **Jetzt frei** ist davon unabhängig. |
 | Anzeigedauer (in Sek.) der ActionMessages| Wert, wie lange die nicht persisten ActionMessages angezeigt werden sollen, bevor diese verschwinden. Zum Beispiel Bestätigungen einer Buchung oder Fehlermeldungen.   |
-| Standard Kostenträger             | Standard-Wert für den Bereich Kostenträger in Reservationsdetail.      |
+| Standard Kostenträger | Einen einzelnen Standardkostenträger ändern Sie in cordivo unter **Organisation**. Aufteilungen mit Anteilen bearbeiten Sie weiterhin klassisch mit **Darf Kostenträger anpassen** (82), auch wenn Sie die Aufteilung erst neu einrichten. Ersetzen Sie einen einzelnen Kostenträger mit 100 % nicht im klassischen Picker: Diese Auswahl kann dort erscheinen, wird aber nicht als Ersatz gespeichert. Prüfen Sie den gespeicherten Stand. |
 | Farbe für eigene Buchungen (Plan/Kalender) | Legt die persönliche Organisatorfarbe fest. Im klassischen Kalender erscheint sie bei Ihren Buchungen als schmaler Balken am oberen Rand, zusätzlich zur regelbasierten Buchungsfarbe. Die Planfläche und der Buchungsrahmen verwenden die zentralen [Ressourcen- und Buchungsfarbregeln]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}). |
 | Farbe Dritter auf Plan/Kalender einblenden | Zeigt im klassischen Kalender auch die persönliche Farbe anderer Organisatoren als oberen Balken an. Standardmässig ist diese Option deaktiviert. |
 | Standardwert für Versand von Benachrichtigungen |    |

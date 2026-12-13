@@ -2,38 +2,14 @@
 title: "Personen Information"
 linkTitle: "Personen Information"
 weight: 1
-description: 'In diesem Bereich speichern Sie die Mitarbeiterdaten. Diese Mitarbeiterdaten können Sie über den Button *Bearbeiten* ändern. Zu den persönlichen Einstellungen gehören Personen-Informationen, die Stammdaten, die Navigation, Firmen- und Gruppen-Informationen und Logons.'
+description: 'Personenangaben anzeigen, gemeinsame Angaben in cordivo ändern und klassische Zusatzangaben pflegen'
 ---
 ## Personen Informationen Bearbeiten
 
 
-Durch das Klicken auf den Button _Bearbeiten_ öffnet sich ein Feld, in welchem Sie die Daten Ihrer Mitarbeiter bearbeiten können.
-Folgende Daten können durch Sie eingegeben und geändert werden:
+Bei einer bestehenden Person zeigt **Bearbeiten** gemeinsame Angaben wie Name, Initialen, Geschlecht, Funktion, E-Mail, externe Telefonnummer, Personalnummer und Abgleichmodus schreibgeschützt. Wählen Sie **In Cordivo öffnen**, um die zugänglichen Angaben dort zu ändern. Für die eigene Person führt der Link zum [Profil in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#wo-finde-ich-mein-profil" >}}), auch ohne Personenverwaltungsrecht.
 
-
-* Nachname
-* Vorname
-* Initialen
-* Geschlecht
-* Anrede
-* Funktion
-* E-Mail
-* Telefon intern/extern
-* Fax
-* Personalnummer
-* Eindeutige ID
-* Link auf Drittsysteme
-* Begrüssungsassistenten anzeigen
-* Sync.Modus
-* Datei-/Verzeichnis Browser
-* Zugewiesene Unterschrift
-
-
-Über den untenstehenden Button _Speichern_ speichern Sie die Eingaben oder Änderungen. Wollen Sie die Änderungen nicht speichern, brechen Sie Ihre Eingabe über den Button _Abbrechen_ ab.
-
-{{< imgproc Personeninformationen_bearbeiten_speichern Resize "960x" >}}
-Personeninformationen bearbeiten und speichern
-{{< /imgproc >}}
+Angebotene klassische Zusatzangaben wie Anrede, interne Telefonnummer, Fax, eindeutige ID, Link auf Drittsysteme und Unterschrift bleiben mit den jeweiligen Rechten bearbeitbar. Speichern Sie die Eingaben mit **Speichern** oder verlassen Sie sie mit **Abbrechen**. Gemeinsame schreibgeschützte Angaben werden dabei nicht aus dem klassischen Formular übernommen.
 
 ## Profilbild und Unterschrift
 
