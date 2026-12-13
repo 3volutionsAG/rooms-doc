@@ -26,10 +26,6 @@ Mit **Outlook Importe** können Sie Termine aus einem Outlook-Kalender als Raumb
 
 Der Import verarbeitet CSV-Dateien, die Sie direkt aus Outlook exportieren können.
 
-{{< imgproc Outlook_Importe Resize "960x" >}}
-Übersicht „Outlook Importe" (CSV-Datei auswählen und Importoptionen konfigurieren)
-{{< /imgproc >}}
-
 ## Schnellübersicht: So funktioniert der Import
 
 {{< bootstrap-table "table table-striped" >}}
@@ -137,8 +133,9 @@ In den meisten Fällen erkennt das System die Struktur der CSV-Datei automatisch
 |---|---|---|---|
 | **Trennzeichen** | Trennt die Spalten voneinander | `,` (Komma) | `;` (Semikolon), Tabulator |
 | **Feldbegrenzzeichen** | Umschliesst Textfelder | `"` (Anführungszeichen) | `'` (Hochkomma) |
-| **Maskierungszeichen** | Für Sonderzeichen in Texten | `"` | – |
 {{< /bootstrap-table >}}
+
+Innerhalb eines umschlossenen Textfelds verdoppeln Sie das Feldbegrenzzeichen, wenn es zum Text gehört. Beispielsweise wird `"Besprechung ""Projekt Alpha"""` als `Besprechung "Projekt Alpha"` gelesen. Verwenden Sie dafür dasselbe Zeichen wie unter **Feldbegrenzzeichen**; eine separate Maskierung lässt sich nicht einstellen. Prüfen Sie nach dem Hochladen die Vorschau, bevor Sie die Buchungen speichern.
 
 ### Manuelle Spaltenreihenfolge (Index-basiert)
 
