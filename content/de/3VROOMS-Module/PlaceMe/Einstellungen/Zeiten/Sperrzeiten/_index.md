@@ -12,7 +12,7 @@ Sperrzeiten verhindern Buchungen in den gewählten Zeiträumen, beispielsweise w
 1. Öffnen Sie **Einstellungen → Zeiten → Sperrzeiten** und wählen Sie **Regel hinzufügen**. Stellen Sie den Entwurf auf **Inaktiv**, falls er noch nicht wirken soll.
 2. Erfassen Sie **Name der Sperrzeit** mindestens in der Systemsprache. Buchende sehen den Namen; verwenden Sie keine vertraulichen internen Angaben. Übersetzungen ergänzen Sie über die Sprachauswahl.
 3. Wählen Sie die Orte und bei Bedarf Ausnahmen. Wählen Sie einen Standort **und darunter**, wenn auch seine Räume betroffen sein sollen.
-4. Öffnen Sie **Zeit wählen**. Erfassen Sie Beginn und Ende oder **Ganztägig** und bestätigen Sie die Auswahl. Über **Zeit** ergänzen Sie weitere Zeitfenster derselben Regel.
+4. Öffnen Sie **Zeit wählen**. Erfassen Sie Beginn und Ende oder **Ganztägig** und bestätigen Sie mit **Übernehmen**. Über **+ Zeit** ergänzen Sie weitere Zeitfenster derselben Regel. Vorhandene Datums-, Wiederholungs- und Uhrzeitangaben öffnen Sie direkt im Satz der Karte.
 5. Prüfen Sie **Trotzdem buchen durch**, den Speicherabschluss und die dargestellten Zeiträume. Aktivieren Sie die geprüfte Regel und kontrollieren Sie die Buchbarkeit an den betroffenen Ressourcen.
 
 Ein Zeitfenster kann einen eigenen Namen tragen; dieser geht bei der Anzeige dem Namen der ganzen Sperrzeit vor. Die eingegebenen Uhrzeiten gelten lokal am Ressourcenstandort. Eine ganztägige Sperre reicht von 00:00 bis 00:00 des Folgetags; die Anzeige benennt die betroffenen ganzen Tage.

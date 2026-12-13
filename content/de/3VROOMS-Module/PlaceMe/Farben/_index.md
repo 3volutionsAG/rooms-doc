@@ -29,7 +29,13 @@ Die Administration vergibt diese Rechte unter [Rollen und Rechte]({{< relref "3V
 
 Beide Bereiche haben eine eigene Regelliste. Eine Ressourcenfarbregel legt nicht die Farbe der Buchungsblöcke fest.
 
-Auf dem Telefon zeigt die Liste eine Zusammenfassung jeder Regel. **Bearbeiten** öffnet die einzelne Regel als Satz; tippen Sie auf die Wörter, um die zugehörige Auswahl zu ändern. Neue Regeln ergänzen Sie unter der Liste. Den Aktivstatus können Sie auch direkt in der Liste ändern. Dasselbe Bedienprinzip verwenden die Buchungs- und Zeitregeln; deren Wirkungen und Speicherverfahren bleiben getrennt.
+### Regeln direkt im Satz bearbeiten
+
+Am Computer und auf dem Telefon bearbeiten Sie die Regel direkt in ihrer Karte. Wählen Sie ein hervorgehobenes Wort, um beispielsweise Ressourcen, Gruppen, Vergleichswerte oder die Farbe zu ändern. Mit der Tastatur erreichen Sie die Wörter über **Tab** und öffnen sie mit **Enter** oder der Leertaste.
+
+Eine einfache Auswahl ohne **Übernehmen** wird direkt übernommen. Mehrfachauswahlen und Eingaben mit **Übernehmen** bleiben bis zu dieser Bestätigung im geöffneten Wort. **Abbrechen** oder **Escape** verwirft die dort noch nicht übernommenen Eingaben; **Escape** bringt den Fokus zum Wort zurück. Das nimmt bereits übernommene oder gespeicherte Änderungen nicht zurück. Warten Sie nach dem Übernehmen auf den Speicherabschluss.
+
+**Regel hinzufügen** steht unter der jeweiligen Liste. **Aktiv/Inaktiv** und **Weitere Aktionen** (drei Punkte) finden Sie an der Karte. Dieses Bedienprinzip gilt auch für Buchungsregeln, Regeln am Buchungsfeld und Zeitregeln. Die jeweiligen Rechte und Speicherhinweise gelten weiterhin; das Bearbeiten von Feldeigenschaften ist ein eigener Vorgang.
 
 cordivo stimmt die angezeigten Regelfarben auf das helle oder dunkle Erscheinungsbild ab. Erwarten Sie deshalb nicht überall denselben Farbton wie im Farbwähler oder in der klassischen ROOMS-Oberfläche. Statussymbole und Formmerkmale ergänzen die Farbe. Die persönliche Auswahl **System**, **Hell** oder **Dunkel** ändert die zentralen Farbregeln nicht.
 
@@ -71,7 +77,7 @@ Farbregeln gelten für die gesamte Installation, nicht nur für Ihre persönlich
 
 **Inaktiv** erhält die Regel, berücksichtigt sie aber nicht bei der Farbauswertung. So können Sie ihre Wirkung vorübergehend aussetzen.
 
-Mit dem **×** einer Bedingung entfernen Sie nur diese Bedingung. Die letzte Bedingung lässt sich nicht entfernen. Zum Löschen der ganzen Regel verwenden Sie **Regel löschen** an der Regel. Am Computer erfolgt die Löschung direkt; im Telefoneditor wird vorher nachgefragt. Anschliessend kann eine nachfolgende Regel oder die Standarddarstellung die Farbe bestimmen.
+Öffnen Sie ein Wort der Bedingung und wählen Sie **Bedingung entfernen**, um nur diese Bedingung zu entfernen. Die letzte Bedingung lässt sich nicht entfernen. Zum Löschen der ganzen Regel öffnen Sie **Weitere Aktionen → Regel löschen** und bestätigen **Regel löschen?** mit **Regel löschen**. Diese Rückfrage gilt am Computer und auf dem Telefon. Anschliessend kann eine nachfolgende Regel oder die Standarddarstellung die Farbe bestimmen. Einen nie gespeicherten Entwurf entfernen Sie mit **Regel verwerfen**.
 
 Die Erfolgsmeldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit stellen Sie den zuletzt gespeicherten Stand einschliesslich **Aktiv/Inaktiv** wieder her, nicht die ungespeicherten Änderungen. Prüfen Sie danach Speicherstatus und Reihenfolge. Für einen nie gespeicherten Entwurf steht diese Wiederherstellung nicht zur Verfügung.
 
@@ -82,6 +88,7 @@ Die Erfolgsmeldung bietet **Rückgängig**, solange der Editor geöffnet bleibt.
 | --- | --- |
 | **Speichert …** | Die Änderung wird übertragen. Warten Sie auf das Ergebnis. |
 | **Nicht gespeichert** | Es bestehen noch offene Änderungen. Vervollständigen Sie die Bedingungen und beachten Sie allfällige Fehlermeldungen. |
+| **Noch nicht gespeichert. …** | Die Karte nennt fehlende oder abgewiesene Angaben. Korrigieren Sie diese; blosses Wiederholen derselben ungültigen Eingabe genügt nicht. |
 | **Gespeichert** | Es bestehen keine offenen Änderungen im Editor. |
 | **Erneut versuchen** | Eine Änderung ist fehlgeschlagen. Prüfen Sie die Fehlermeldung und versuchen Sie das Speichern erneut. |
 | **Reihenfolge erneut speichern** | Die geänderte Reihenfolge konnte nicht gespeichert werden. Wiederholen Sie diese Aktion und prüfen Sie das Ergebnis. |

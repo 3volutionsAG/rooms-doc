@@ -34,6 +34,8 @@ Die Raumsuche kann einen Raum bereits ausschliessen, wenn eine Prüfung aus Zeit
 
 ## Eine Prüfregel erstellen
 
+Bearbeiten Sie die hervorgehobenen Wörter direkt in der Karte, am Computer ebenso wie auf dem Telefon. Für Mehrfachauswahlen und Eingaben mit **Übernehmen** gelten die [Hinweise zur Satzbearbeitung]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#regeln-direkt-im-satz-bearbeiten" >}}).
+
 {{% alert title="Zentrale Regeln mit automatischer Speicherung" color="warning" %}}
 Vollständige Änderungen werden automatisch gespeichert. Neue Regeln sind zunächst **Aktiv**. Schalten Sie eine neue Regel vor dem Vervollständigen auf **Inaktiv**, wenn sie noch nicht wirken soll. Auch Änderungen an einer vorhandenen aktiven Regel können das nächste Speichern von Buchungen verhindern. Stimmen Sie die Änderung mit den betroffenen Benutzenden ab.
 {{% /alert %}}
@@ -85,6 +87,6 @@ Beim Speichern werden die geltenden Regeln erneut geprüft. Auch eine zunächst 
 
 Beachten Sie die Kennzeichnung **Ersetzt altes Plugin**: Das Ausschalten kann die im Hinweis genannten Buchungsaktionen sperren. Stimmen Sie Änderungen an solchen Regeln mit Ihrer ROOMS-Betreuung ab. Die [Anleitung zu Buchungsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#deaktivieren-und-löschen" >}}) erläutert diese Warnung.
 
-Am Computer entfernt **Regel löschen** die Regel direkt; im Telefoneditor wird vorher nachgefragt. Die anschliessende Meldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit wird der zuletzt gespeicherte Stand einschliesslich **Aktiv/Inaktiv** wiederhergestellt, nicht der ungespeicherte Entwurf. Prüfen Sie danach Speicherstatus, Aktivierung und Position. Ein nie gespeicherter Entwurf lässt sich so nicht wiederherstellen.
+Öffnen Sie an der Karte **Weitere Aktionen → Regel löschen** und bestätigen Sie die Rückfrage mit **Regel löschen**. Die anschliessende Meldung bietet **Rückgängig**, solange der Editor geöffnet bleibt. Damit wird der zuletzt gespeicherte Stand einschliesslich **Aktiv/Inaktiv** wiederhergestellt, nicht der ungespeicherte Entwurf. Prüfen Sie danach Speicherstatus, Aktivierung und Position. Einen nie gespeicherten Entwurf entfernen Sie mit **Regel verwerfen**; er lässt sich so nicht wiederherstellen.
 
-Das **×** einer Bedingung entfernt nur diese Bedingung. Die letzte Bedingung lässt sich nicht entfernen; löschen Sie bei Bedarf die ganze Regel. Warten Sie vor dem Neuladen oder Schliessen des Browser-Tabs auf **Gespeichert**. Das Verwerfen offener Änderungen macht bereits gespeicherte Änderungen nicht rückgängig.
+Öffnen Sie ein Wort der Bedingung und wählen Sie **Bedingung entfernen**, um nur diese Bedingung zu entfernen. Mit **Mit ‹und› ergänzen** erweitern Sie dieselbe Gruppe; **+ oder** an der Karte beginnt eine Alternative. Die letzte Bedingung lässt sich nicht entfernen; löschen Sie bei Bedarf die ganze Regel. Warten Sie vor dem Neuladen oder Schliessen des Browser-Tabs auf **Gespeichert**. Das Verwerfen offener Änderungen macht bereits gespeicherte Änderungen nicht rückgängig.

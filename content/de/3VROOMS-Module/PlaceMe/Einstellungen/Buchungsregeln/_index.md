@@ -51,6 +51,8 @@ Cordivos Raumsuche und Datumsauswahl berücksichtigen das Buchungsfenster auch f
 
 ## Regeln sicher einrichten
 
+Die Karten lassen sich am Computer und auf dem Telefon [direkt über ihre hervorgehobenen Wörter bearbeiten]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#regeln-direkt-im-satz-bearbeiten" >}}). Mehrfachauswahlen und Eingaben mit **Übernehmen** müssen Sie zuerst bestätigen; erst danach kann die vollständige Regel automatisch speichern. Das gilt auch für die Tageszahl im Buchungsfenster.
+
 {{% alert title="Automatische Speicherung und unmittelbare Wirkung" color="warning" %}}
 Vollständige Änderungen an Regeln speichern automatisch. Neue Regeln sind zunächst **Aktiv**. Schalten Sie einen neuen Entwurf vor dem Vervollständigen auf **Inaktiv**, wenn er noch nicht wirken soll. Auch eine Änderung an einer vorhandenen aktiven Regel wirkt nach erfolgreicher Speicherung. Testen Sie mit abgestimmten Buchungen und Empfängern; gespeicherte Testbuchungen und versandte Mails sind keine Simulation.
 {{% /alert %}}
@@ -101,7 +103,7 @@ Als Empfänger stehen **Ersteller**, **Organisator**, **Verantwortlich**, Gruppe
 
 ## Deaktivieren und löschen
 
-**Inaktiv** erhält eine Regel, setzt aber ihre normale Wirkung aus. Am Computer entfernt **Regel löschen** die Regel direkt; im Telefoneditor wird vorher nachgefragt. Bei den allgemeinen Buchungsregeln kann die anschliessende Meldung den zuletzt gespeicherten Stand mit **Rückgängig** wiederherstellen, solange der Editor geöffnet bleibt. Prüfen Sie danach Aktivierung, Position und Speicherstatus. Ungespeicherte Eingaben werden dadurch nicht wiederhergestellt.
+**Inaktiv** erhält eine Regel, setzt aber ihre normale Wirkung aus. Zum Löschen öffnen Sie an der Karte **Weitere Aktionen → Regel löschen** und bestätigen die Rückfrage mit **Regel löschen**. Bei den allgemeinen Buchungsregeln kann die anschliessende Meldung den zuletzt gespeicherten Stand mit **Rückgängig** wiederherstellen, solange der Editor geöffnet bleibt. Prüfen Sie danach Aktivierung, Position und Speicherstatus. Ungespeicherte Eingaben werden dadurch nicht wiederhergestellt. Einen nie gespeicherten Entwurf entfernen Sie mit **Regel verwerfen**.
 
 {{% alert title="Hinweis «Ersetzt altes Plugin» beachten" color="warning" %}}
 Das Ausschalten einer so gekennzeichneten Regel kann die im Hinweis genannten Buchungsaktionen sperren, statt nur eine Einschränkung zu entfernen. cordivo fragt vor dem Ausschalten nach. Für solche Regeln ist **Regel löschen** nicht verfügbar. Stimmen Sie das Ausschalten mit Ihrer ROOMS-Betreuung ab. Ändern Sie diese Vorgaben nicht als Umgehung einer Sperre.

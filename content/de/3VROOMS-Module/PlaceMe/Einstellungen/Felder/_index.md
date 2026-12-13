@@ -101,8 +101,8 @@ Eine Kopie oder ein ergänzter Serientermin übernimmt die eigenen Angaben seine
 Die Regelanzahl unter einem Feld in der Liste zählt diese Wert- und Prüfregeln zusammen, auch inaktive. Sie ist kein Nachweis, dass das Feld von keiner anderen Konfiguration verwendet wird.
 
 1. Öffnen Sie das Register **Regeln** und prüfen Sie die vorhandenen Karten und ihre Geltungsbereiche.
-2. Bearbeiten Sie eine Karte oder wählen Sie **Wert** beziehungsweise **Prüfung**, um eine Regel für dieses Feld hinzuzufügen. Diese Aktionen stehen erst zur Verfügung, wenn das aktive Feld in der Regelauswahl angeboten wird. Eine neue Regel kommt ans Ende ihrer jeweiligen Regelseite. Stellen Sie den Entwurf vor dem Vervollständigen auf **Inaktiv**, wenn er noch nicht wirken soll.
-3. Vervollständigen Sie das Ergebnis und die Bedingungen. Eine neue Wertregel beginnt ohne Bedingung; Ressourcen, Vorgänge und Benutzergruppen begrenzen sie weiterhin. Prüfen Sie eine neue Prüfregel samt Meldung und Bedingung für dieses Feld.
+2. Bearbeiten Sie die hervorgehobenen Wörter einer Karte oder wählen Sie **Regel hinzufügen** unter **Werte** beziehungsweise **Prüfungen**, um eine Regel für dieses Feld hinzuzufügen. Diese Aktionen stehen erst zur Verfügung, wenn das aktive Feld in der Regelauswahl angeboten wird. Eine neue Regel kommt ans Ende ihrer jeweiligen Regelseite. Stellen Sie den Entwurf vor dem Vervollständigen auf **Inaktiv**, wenn er noch nicht wirken soll.
+3. Vervollständigen Sie das Ergebnis und die Bedingungen. Bestätigen Sie Eingaben und Mehrfachauswahlen mit **Übernehmen**, wo angeboten. Eine neue Wertregel beginnt ohne Bedingung; Ressourcen, Vorgänge und Benutzergruppen begrenzen sie weiterhin. Prüfen Sie eine neue Prüfregel samt Meldung und Bedingung für dieses Feld.
 4. Warten Sie auf **Gespeichert**. Für die Reihenfolge und den Vergleich mit anderen Regeln öffnen Sie den Link **Werte** oder **Prüfungen** über der jeweiligen Gruppe. Prüfen Sie insbesondere allgemeine Wertregeln oberhalb spezieller Fälle.
 
 {{% alert title="Regeln speichern unabhängig vom Feld" color="warning" %}}
