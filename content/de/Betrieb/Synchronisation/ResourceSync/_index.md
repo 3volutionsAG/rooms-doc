@@ -41,15 +41,15 @@ Für **Graph-Subscription-Management** und **EWS-Subscription-Management** ist k
 
 ## Ressource konfigurieren
 
-Unter **Einstellungen → Ressourcen → Bearbeiten** werden die einzelnen Ressourcen für die Synchronisation eingerichtet:
+Den Outlook-Abgleich richten Sie in cordivo unter **Einstellungen → Ressourcen** auf der Ressourcenseite im Abschnitt **Outlook** ein. Speichern Sie die Änderungen ausdrücklich. Die klassische Ressourcenbearbeitung zeigt die gemeinsamen Synchronisationseinstellungen schreibgeschützt.
 
 {{< bootstrap-table "table table-striped" >}}
 | Feld | Beschreibung |
 |------|--------------|
-| **E-Mail** | muss auf die primäre SMTP-Adresse der Exchange-Ressource gesetzt werden |
-| **Sync-Modus** | `EWS1`, `EWS2`, `O365` oder `Microsoft365` |
-| **Sync-URL** | nur bei `EWS1`, `EWS2`, `O365` relevant |
-| **Ist Sync-Master** | steuert das Verhalten bei Konflikten |
+| **Postfach** | Primäre SMTP-Adresse der Exchange-Ressource; klassisch **E-Mail**. |
+| **Abgleich** | Eingerichteten Modus wählen: technisch `EWS1`, `EWS2`, `O365` oder `Microsoft365`. |
+| **Exchange-Adresse** | EWS-URL, nur bei `EWS1`, `EWS2`, `O365` relevant; klassisch **Sync-URL**. |
+| **Ist Sync-Master** | Gespeicherte Vorgabe für Konflikte, in der klassischen Oberfläche nur angezeigt; kein entsprechender Schalter im cordivo-Formular. |
 {{< /bootstrap-table >}}
 
 ### E-Mail-Alias beim Speichern
@@ -167,13 +167,13 @@ Der Abruf liest die Regeln. Er ändert weder die Exchange-Konfiguration noch bes
 
 #### Welche Werte gelten?
 
-In der Tabelle bedeuten **Regel** die geprüfte Einschränkung, **Gilt** den angewendeten Wert und **Festgelegt in** dessen Herkunft. Die Ressourcenansicht führt ROOMS- und Exchange-Werte zusammen. Im Editor zeigt die Exchange-Tabelle die gelesenen Exchange-Regeln neben den separat bearbeitbaren ROOMS-Feldern.
+In der Tabelle bedeuten **Regel** die geprüfte Einschränkung, **Gilt** den angewendeten Wert und **Festgelegt in** dessen Herkunft. Die Ressourcenansicht führt ROOMS- und Exchange-Werte zusammen. In der klassischen Bearbeitung zeigt die Exchange-Tabelle die gelesenen Exchange-Regeln neben den schreibgeschützten ROOMS-Feldern. Die ROOMS-Vorgaben ändern Sie in cordivo unter **Buchbarkeit**.
 
 - **Maximale Buchungsdauer:** Ein gültiges, angewendetes Exchange-Maximum ersetzt den gespeicherten ROOMS-Wert. Die Spalte **Festgelegt in** nennt den ersetzten Wert. **Unbegrenzt** ist ebenfalls ein möglicher Exchange-Wert. Ohne ein angewendetes Exchange-Maximum gilt das ROOMS-Maximum. Die minimale Buchungsdauer aus ROOMS bleibt wirksam.
 - **Nicht angewendete Exchange-Werte:** Bei nicht angewendeten Einschränkungen zu Serien, Buchungshorizont oder Konflikten steht in **Gilt** ein Strich. **Festgelegt in** zeigt dann beispielsweise **Exchange meldet …, nicht angewendet**. Ein angezeigter Exchange-Wert allein beweist deshalb nicht, dass ROOMS ihn prüft.
 - **Vor- und Nachlaufdauer:** Die Ressourcenansicht zeigt bei synchronisierten Ressourcen **Entfällt** und nennt einen allenfalls gespeicherten Wert als **eingestellt, wird nicht angewendet**. Im Editor sind diese Felder schreibgeschützt. Die Werte bleiben gespeichert und gelten wieder, wenn die Synchronisation ausgeschaltet wird. Das Speichern der Ressource ist keine Neuberechnung bereits bestehender Buchungen.
 
-Beim Auswählen eines Sync-Modus erläutert der Editor die Folgen der Synchronisation. Unter **Maximale Buchungsdauer** weist er darauf hin, wenn ein aktuelles Exchange-Maximum den ROOMS-Wert ersetzt. Nach einem manuellen Regelabruf wird auch dieser Hinweis aktualisiert.
+Beim Einschalten des Abgleichs erläutert cordivo die Folgen der Synchronisation. Die klassische Ressourcenbearbeitung weist unter **Maximale Buchungsdauer** darauf hin, wenn ein aktuelles Exchange-Maximum den ROOMS-Wert ersetzt. Nach einem manuellen Regelabruf wird auch dieser Hinweis aktualisiert.
 
 Der Worker prüft alle sechs Stunden, welche Ressourcen erneut abgerufen werden müssen. Mit den Standardeinstellungen werden erfolgreich gelesene Regeln nach etwa 24 bis 30 Stunden erneuert und sind drei Tage gültig. Buchungsprüfung und Verfügbarkeitssuche verwenden den gespeicherten Stand, nicht eine neue Exchange-Abfrage pro Buchung. ROOMS berücksichtigt bekannte, gültige Regeln zu Dauer, Serien, Buchungshorizont und Konflikten, wenn Exchange automatisch annimmt **oder keinen Verarbeitungsmodus liefert**. Im zweiten Fall zeigt die Tabelle **Automatische Annahme** mit der Herkunft **Exchange-Standard, von Exchange nicht geliefert**. Fehlende Einzelregeln werden dadurch nicht ergänzt. Meldet Exchange ausdrücklich **Keine automatische Verarbeitung** oder **Kalenderaktualisierung; Annahme kann eine Genehmigung erfordern**, wendet ROOMS keine Exchange-Regeln an. Arbeitszeiten sind nicht Bestandteil dieser Prüfung. Die tatsächliche Zusage oder Absage von Exchange bleibt massgebend.
 
