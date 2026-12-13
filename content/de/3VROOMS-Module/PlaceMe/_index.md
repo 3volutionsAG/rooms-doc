@@ -589,7 +589,11 @@ Allgemeine Rückmeldungen erscheinen am Computer unten links, auf dem Telefon ob
 | Dreieck | Die Aktion ist abgeschlossen, aber mit Einschränkung, beispielsweise fehlendem Equipment. Prüfen Sie die Buchung und die fehlenden Leistungen. |
 | Kreis mit Ausrufezeichen | Die Aktion wurde nicht abgeschlossen. Beachten Sie den Grund und die angebotene Korrektur. |
 
-Fehler, Teilerfolge und Reservierungsmeldungen mit Ablaufhinweis bleiben bis zum Schliessen über das Kreuz oder eine Meldungsaktion stehen. Gewöhnliche Erfolgsmeldungen verschwinden üblicherweise nach fünf Sekunden, mit **Rückgängig** nach acht Sekunden; beim Zeigen darauf oder bei Tastaturfokus pausiert die Zeit. Eine temporäre Reservierung ohne Ablaufhinweis verwendet ebenfalls die gewöhnliche Erfolgsmeldung. Im eingeklappten Stapel sehen Sie höchstens drei Meldungen. **… weitere Meldungen** öffnet die zurückgehaltenen Einträge. Das Schliessen einer Meldung annulliert keine Buchung; eine darin angebotene Aktion wie **Rückgängig** kann dagegen eine gespeicherte Buchung verändern.
+Fehler, Teilerfolge und Reservierungsmeldungen mit Ablaufhinweis bleiben bis zum Schliessen über das Kreuz oder eine Meldungsaktion stehen. Gewöhnliche Erfolgsmeldungen verschwinden üblicherweise nach fünf Sekunden, mit **Rückgängig** nach acht Sekunden. Eine temporäre Reservierung ohne Ablaufhinweis verwendet ebenfalls die gewöhnliche Erfolgsmeldung.
+
+Am Computer klappt der Meldungsstapel beim Zeigen darauf oder bei Tastaturfokus auf; dabei pausiert die Anzeigedauer der Meldungen gemeinsam. Auf einem Touchgerät ohne Zeigefunktion ist der Stapel aufgeklappt. Neue Meldungen können die älteste zeitlich begrenzte Meldung ersetzen. Meldungen ohne Zeitbegrenzung bleiben erhalten. **Escape** schliesst alle Meldungen, wenn der Tastaturfokus innerhalb des Meldungsbereichs liegt; ausserhalb davon bleiben sie stehen, etwa beim Schliessen eines Menüs oder Dialogs.
+
+Das Schliessen einer Meldung annulliert keine Buchung; eine darin angebotene Aktion wie **Rückgängig** kann dagegen eine gespeicherte Buchung verändern.
 
 Feld- und Seitenfehler stehen direkt bei der betroffenen Eingabe beziehungsweise über dem Formular. Ein abgewiesenes Ziehen im Kalender zeigt seinen Grund am Ziel der Geste. Scheitert eine Schnellbuchung unter **Jetzt frei**, steht der Grund beim Raum; über **Andere Zeit** wechseln Sie zur Eingabe.
 
