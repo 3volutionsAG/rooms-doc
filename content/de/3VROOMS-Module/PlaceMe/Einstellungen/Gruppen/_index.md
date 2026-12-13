@@ -28,7 +28,7 @@ Eigene Auswahl und Spalten können Sie mit dem [Ansichtskonzept von cordivo]({{<
 
 Mit **Neue Gruppe** geben Sie einen **Namen** ein und wählen **Anlegen**. Die Gruppe ist damit angelegt und ihre Seite öffnet sich; Mitglieder und weitere Einstellungen ergänzen Sie dort. Beim Anlegen und Umbenennen ist ein noch nicht verwendeter Name mit höchstens 200 Zeichen erforderlich.
 
-Die Seite gliedert sich in **Allgemein**, **Mitglieder**, **Wofür** und **Grenzen beim Buchen**. Auf breiten Bildschirmen fasst **Auf einen Blick** den gespeicherten Stand zusammen, nicht Ihre noch offenen Eingaben. Berechtigungen werden hier zusammengefasst, aber nicht zugewiesen. Rollen und deren Zuweisung verwalten Sie mit den zusätzlichen Rechten unter [**Einstellungen → Berechtigungen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}). Dort können Sie die Liste nach der Gruppe filtern. **Gibt nur die Rechte ohne Ort** bezeichnet eine eingeschränkte organisationsweite Zuweisung; daneben können weitere örtliche Zuweisungen derselben Rolle stehen.
+Die Seite gliedert sich in **Allgemein**, **Mitglieder**, **Wofür**, **Grenzen beim Buchen** und **Wo sie vorkommt**. Mit dem zusätzlichen globalen Recht **Bericht Berechtigungen** (59; klassisch **Darf Report 'Berechtigungen' sehen**) erscheint auch **Was sie darf**. Auf breiten Bildschirmen fasst **Auf einen Blick** den gespeicherten Stand zusammen, nicht Ihre noch offenen Eingaben.
 
 ### Mitglieder hinzufügen und entfernen
 
@@ -74,6 +74,20 @@ Bei Mitgliedschaft in mehreren Gruppen gelten unterschiedliche Kombinationsregel
 **Auf einen Blick** zeigt für den gespeicherten Stand, für wie viele Mitglieder die Grenzen dieser Gruppe gelten und welche anderen Gruppen grosszügigere oder keine Grenzen setzen. Prüfen Sie deshalb auch die weiteren Mitgliedschaften, wenn eine Grenze unerwartet nicht greift.
 
 Davon getrennt begrenzt das [**Buchungsfenster**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#buchungsfenster" >}}) unter **Regeln → Buchungen** die frühesten und spätesten Starttage. Dort gelten alle passenden Regeln gemeinsam strenger; die obige Kombination nach dem grössten Gruppenwert gilt dafür nicht.
+
+## Was darf die Gruppe?
+
+**Was sie darf** dient zum Lesen. Unter **Rollen** sehen Sie **Rolle**, **Wo** und **Gilt für**. **Ganze Organisation** steht oben; eine organisationsweite Zuweisung wird nicht für jeden Hauptstandort wiederholt. **Überall**, **Mit allem darunter** und **Nur hier** beschreiben den [Geltungsbereich]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md#berechtigungen-lesen-und-exportieren" >}}). Geerbte Kopien erscheinen nicht als zusätzliche direkte Zuweisungen.
+
+**Ohne Ort** nennt die einzelnen Rechte ohne Ort mit ihren Quellen, also Rolle und Zuweisungsort. Diese Rechte gelten in der ganzen Organisation, auch wenn die Rolle nur an einem Ort vergeben ist. **Gibt nur die Rechte ohne Ort** bezeichnet eine eingeschränkte organisationsweite Zuweisung; daneben können weitere örtliche Zuweisungen derselben Rolle stehen. Eine fehlende direkte Rolle beweist deshalb nicht, dass die Gruppe keine Rechte ohne Ort hat.
+
+Mit den passenden Änderungsrechten führt **Auf «Berechtigungen» ändern** beziehungsweise **Auf «Berechtigungen» vergeben** zur zentralen Liste mit dem Gruppenfilter. Die Gruppe ist bei **Neue Berechtigung** vorgeschlagen, bleibt dort aber änderbar. Prüfen Sie sie vor dem Hinzufügen. Auf der Gruppenseite selbst weisen Sie keine Rollen zu. Bei ausschliesslich geerbten Kopien erscheint kein Vergabe-Link; klären Sie deren Herkunft in der zentralen [Berechtigungsverwaltung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}).
+
+## Wo wird die Gruppe verwendet?
+
+**Wo sie vorkommt** zeigt Verwendungen in **Regeln**, **Abläufen**, **Mails**, **Erinnerungen**, **Angebotszonen**, **Anlassarten**, **Gliederungen** und **Klassifikationen**. Jeder Eintrag erklärt den Zweck der Zuordnung, etwa als Empfängerin oder als Ausnahme für Gruppenmitglieder. Buchungserinnerungen erscheinen zusammengefasst als Anzahl, ohne Buchungsdetails. Auch inaktive Regeln bleiben mit **(inaktiv)** sichtbar und können die Löschung verhindern.
+
+Die Übersicht ist schreibgeschützt. Bei Regeln nennt **Ändern unter «…»** die zuständige Einstellungsseite; mit dem nötigen Zugang ist die Angabe ein Link. Die übrigen Verwendungen ändern Sie in der klassischen ROOMS-Oberfläche. Lesen Sie Hinweise zu fehlenden Mailvorlagen: Eine Empfängerzuordnung allein bestätigt keinen Versand. Solange eine Verwendung besteht, lässt sich die Gruppe nicht löschen.
 
 ## Speichern und gleichzeitige Änderungen
 

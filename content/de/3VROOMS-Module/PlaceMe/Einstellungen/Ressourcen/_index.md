@@ -82,6 +82,27 @@ Speichern Sie die Änderungen ausdrücklich. Das Ausschalten von **Check-in verl
 
 Beide Bereiche gehören zum Entwurf der Ressource. Schliessen Sie Änderungen mit **Speichern** am Seitenende ab.
 
+## Berechtigungen an der Ressource verwalten
+
+Zusätzlich zu den Rechten für die Ressourcenverwaltung benötigen Sie das globale Recht **Berechtigungen an Ressourcen** (13; klassisch **Darf Berechtigungen für Ressourcen verwalten**). Damit erscheint **Berechtigungen** auch ohne **Bericht Berechtigungen** (59). Für die zentrale Liste **Alle Berechtigungen** und **Prüfen** bleibt dagegen das Leserecht **59** erforderlich. Ohne **Rollen verwalten** (4) dürfen Sie nur Rollen vergeben oder entfernen, die Sie an diesem Ort selbst haben.
+
+Die Liste zeigt **Gruppe**, **Rolle** und **Woher**:
+
+- **Hier** bezeichnet eine direkt an der Ressource vergebene Berechtigung. Mit den passenden Rechten hat sie ein Menü **… → Entfernen**.
+- **Von …** mit Schloss nennt die Herkunft einer geerbten Berechtigung. Sie lässt sich hier nicht entfernen; bearbeiten Sie die ursprüngliche Zuweisung unter [**Einstellungen → Berechtigungen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}).
+- **Für alle Standorte** bezeichnet eine organisationsweite Zuweisung mit örtlichen Rechten. **Nur Rechte ohne Ort** bezeichnet dagegen keine zusätzliche örtliche Berechtigung. Beachten Sie auch Hinweise auf Rollen, die Rechte ohne Ort enthalten: Diese Rechte sind nicht auf die Ressource beschränkt.
+
+### Eine direkte Berechtigung hinzufügen oder entfernen
+
+1. Wählen Sie **Berechtigung hinzufügen**, sofern eine am Ort vergebbare Rolle vorhanden ist.
+2. Wählen Sie **Gruppe** und **Rolle** und lesen Sie die Erklärung der Rolle. Gruppen zum **Buchen füreinander** sind für Berechtigungen gesperrt. **Wo** bleibt fest auf dieser Ressource; **Auch für alles darunter** gibt es hier nicht.
+3. Prüfen Sie die Wirkung und bestätigen Sie mit **Hinzufügen**. Die Zuweisung ist damit gespeichert, unabhängig von offenen Stammdatenänderungen.
+4. Zum Entfernen prüfen Sie die direkte Zuweisung **Hier**, öffnen **… → Entfernen**, lesen die Folgen und bestätigen nur bei beabsichtigtem Rechteentzug.
+
+Hinzufügen und Entfernen behalten einen offenen Entwurf der Ressource bei. **Verwerfen** am Seitenende macht diese bereits bestätigten Berechtigungsänderungen nicht rückgängig. Nach dem Entfernen können vom Standort geerbte oder über andere Gruppen erteilte Rechte bestehen bleiben. Prüfen Sie die betroffenen Zugriffe; die [Hinweise zu Rechteentzug und Zwischenspeichern]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md#eine-berechtigung-entfernen" >}}) gelten auch hier.
+
+Fixes Equipment hat keinen eigenen Berechtigungsabschnitt. Unter **Ort** erklärt die Seite, von welchem übergeordneten Raum es seine Berechtigungen bezieht. Verwalten Sie die Zuweisungen an diesem Raum.
+
 ## Outlook einrichten
 
 Unter **Outlook** erfassen Sie das **Postfach** und wählen **Abgleich**. Angeboten werden die eingerichteten Modi, etwa **Microsoft 365**, **Exchange Online (EWS)** oder **Exchange 1/2 (EWS)**, sowie der bereits gespeicherte Modus. Bei EWS gehört die passende **Exchange-Adresse** dazu. Eine angebotene Auswahl beweist noch keinen funktionierenden Kalenderzugriff. Stimmen Sie die Einrichtung mit der Administration ab; siehe [Synchronisation]({{< relref "Betrieb/Synchronisation/_index.md" >}}).
@@ -144,4 +165,4 @@ Beim bestätigten Löschen gehen unter anderem Fotos, Dokumente, Ausstattung und
 
 ## Welche Angaben verwalte ich in der klassischen Oberfläche?
 
-Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Preise und Tarifkategorie, Änderungen am Ablauf, fixes Equipment und Kombiräume, Berechtigungen, Türschild und weitere hier nicht bearbeitbare Angaben. Feiertage und Öffnungszeiten verwalten Sie unter **Zeiten**. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
+Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Preise und Tarifkategorie, Änderungen am Ablauf, fixes Equipment und Kombiräume, Türschild und weitere hier nicht bearbeitbare Angaben. Feiertage und Öffnungszeiten verwalten Sie unter **Zeiten**. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).

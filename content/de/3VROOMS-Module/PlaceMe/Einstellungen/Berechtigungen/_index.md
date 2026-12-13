@@ -28,7 +28,7 @@ Zusätzlich zu **Darf Sektion 'Einstellungen' nutzen** (105) gelten folgende glo
 | **Ganze Organisation** vergeben, entfernen oder Einträge **Zusammenfassen** | Beide Rechte **12 und 13** |
 {{< /bootstrap-table >}}
 
-Zum Arbeiten mit der Berechtigungsliste benötigen Sie das Leserecht **59** zusätzlich zu den betreffenden Änderungsrechten. Ohne **Rollen verwalten** dürfen Sie nur Rollen vergeben oder entfernen, die Sie am betreffenden Ort selbst haben. Für **Ganze Organisation** muss die eigene Rolle entsprechend organisationsweit gelten; eine gemischte Rolle, die Sie nur ohne örtliche Zuweisung haben, genügt nicht für ihre Rechte an Orten. Ein Konfigurationsrecht allein ersetzt diese Rechte nicht.
+Zum Arbeiten mit der zentralen Berechtigungsliste benötigen Sie das Leserecht **59** zusätzlich zu den betreffenden Änderungsrechten. Davon getrennt können Sie mit Recht **13** die Berechtigungen direkt auf einer [Ressourcenseite]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#berechtigungen-an-der-ressource-verwalten" >}}) lesen und dort direkte Zuweisungen ändern, sofern Sie die Ressourcenseite öffnen dürfen. Das gibt keinen Zugang zur zentralen Liste oder zu **Prüfen**. Ohne **Rollen verwalten** dürfen Sie nur Rollen vergeben oder entfernen, die Sie am betreffenden Ort selbst haben. Für **Ganze Organisation** muss die eigene Rolle entsprechend organisationsweit gelten; eine gemischte Rolle, die Sie nur ohne örtliche Zuweisung haben, genügt nicht für ihre Rechte an Orten. Ein Konfigurationsrecht allein ersetzt diese Rechte nicht.
 
 ## Rollen finden und Rechte ändern
 
@@ -101,6 +101,8 @@ Unter **+ Filter** grenzen Sie nach **Gruppe**, **Rolle**, **Wo** oder **Gilt f�
 **Gibt nur die Rechte ohne Ort** bei **Ganze Organisation** bedeutet: Dieser bestehende Eintrag gibt nicht zusätzlich die örtlichen Rechte der gemischten Rolle. Weitere örtliche Einträge können daneben stehen. Prüfen Sie für den konkreten Zugriff die betreffende Person und Ressource.
 
 Enthält eine so zugewiesene Rolle ausschliesslich Rechte ohne Ort und besitzen Sie die erforderlichen Änderungsrechte, bietet der Hinweis **Zusammenfassen** an. Lesen Sie den Dialog vor der Bestätigung: Die örtlichen Einträge dieser Gruppe und Rolle werden durch einen organisationsweiten Eintrag ersetzt. Die damit erteilten Rechte ändern sich nicht. Eine gemischte Rolle lässt sich so nicht zusammenfassen.
+
+Von einer [Gruppenseite]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#was-darf-die-gruppe" >}}) kann **Auf «Berechtigungen» ändern** diese Liste mit dem passenden Gruppenfilter öffnen. Hinweise auf weiter reichende Berechtigungen betreffen dann die gefilterte Gruppe. **Neue Berechtigung** schlägt diese Gruppe vor; Sie können die Auswahl im Dialog ändern. Prüfen Sie Gruppe und Geltungsbereich vor der Bestätigung.
 
 ## Eine Berechtigung hinzufügen
 
