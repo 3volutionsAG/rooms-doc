@@ -34,6 +34,8 @@ Für die Zuordnung einer Organisation und den Standardkostenträger gelten zusä
 
 ## Eine Person finden und die Liste exportieren
 
+Die Stammdaten einer Firma oder Abteilung pflegen Sie unter [**Menschen → Organisationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Organisationen/_index.md" >}}). Deren Personenabschnitt zeigt Zugehörigkeitszeiträume zum Lesen. Die Zuordnung einer Person ändern Sie hier auf ihrer Personenseite unter **Organisation**, soweit Ihre Rechte dies erlauben.
+
 1. Öffnen Sie **Einstellungen → Personen**.
 2. Wählen Sie eine Ansicht: **Mitarbeitende**, **Externe**, **Inaktive** oder **Ohne Organisation**. Ohne eigene Standardansicht beginnt die Liste mit **Mitarbeitende**. Diese Ansicht filtert nach internen Personen, nicht zusätzlich nach aktivem Status. Ergänzen Sie bei Bedarf den Filter **Status**.
 3. Nutzen Sie die Suche für Vorname, Nachname, E-Mail, Telefon, Mobile oder externe ID. Mit **+ Filter** schränken Sie die Treffer beispielsweise nach Status, Sprache, Organisation oder **Gruppen** ein. **Organisation ist innerhalb** schliesst untergeordnete Organisationen ein.

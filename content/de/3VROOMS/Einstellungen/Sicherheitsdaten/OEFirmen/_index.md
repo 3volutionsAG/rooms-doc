@@ -5,7 +5,9 @@ weight: 1
 description: 'Organisationen verwalten: Stammdaten, Adressen, Personen, Kostenträger und Präferenzen bearbeiten sowie Organisationen neu anlegen.'
 ---
 
-Unter **Einstellungen → Sicherheitsdaten für Personen → OE/Firmen** verwalten Sie Organisationen. Rechts sehen Sie die Organisationen als Liste. Links können Sie die Liste über Suchkriterien filtern.
+Diese Seite beschreibt die **klassische ROOMS-Oberfläche** unter **Einstellungen → Sicherheitsdaten für Personen → OE/Firmen**. Rechts sehen Sie die Organisationen als Liste. Links können Sie die Liste über Suchkriterien filtern.
+
+In **cordivo** öffnen Sie [**Einstellungen → Menschen → Organisationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Organisationen/_index.md" >}}). Dort finden Sie die Anleitung für Stammdaten, Adressen, Kosten, Rabatte und das Löschen. Der dortige Personenabschnitt ist schreibgeschützt; Zuordnungen ändern Sie auf der cordivo-Personenseite. Eigene Tarife, Präferenzen und Raumzutritt verwalten Sie in der klassischen Oberfläche. Die nachfolgenden Register und Schaltflächen gelten nicht für cordivo. Verwenden Sie die klassische Oberfläche nicht, um eine in cordivo angezeigte Löschsperre zu umgehen.
 
 {{< imgproc OE_Firmen_Ansicht Resize "960x" >}}
 Ansicht der Organisationen
@@ -105,7 +107,7 @@ Die Liste aktualisiert sich automatisch und Sie sehen die zugewiesenen Personen.
 | **Eine Organisation pro Zeitraum** | Eine Person kann immer nur einer Organisation gleichzeitig zugeordnet sein. Überlappende Gültigkeitszeiträume bei verschiedenen Organisationen sind nicht erlaubt. |
 | **Gültigkeitsdauer** | Jede Zuordnung hat einen Beginn und ein optionales Ende. Ohne Beginn setzt ROOMS beim Hinzufügen den aktuellen Zeitpunkt. Ohne Ende bleibt die Zuordnung unbefristet. |
 | **Suchfilter** | Personen mit einer aktuell gültigen Zuordnung zur bearbeiteten Organisation sowie importierte Personen werden beim Hinzufügen nicht zur Auswahl angeboten. Eine Zuordnung zu einer anderen Organisation blendet die Person nicht aus. Beim Speichern prüft ROOMS, ob sich die Gültigkeitszeiträume überschneiden. |
-| **Personenart** | Die aktuell gültige Zuordnung bestimmt, ob eine Person intern oder extern ist. Personen ohne aktuell gültige Organisationszuordnung gelten als intern. |
+| **Personenart** | Die aktuell gültige Zuordnung bestimmt, ob eine Person intern oder extern ist. Ohne aktuell gültige Organisationszuordnung richtet sich die Einstufung nach dem [globalen Parameter 165]({{< relref "3VROOMS/Einstellungen/System/GlobaleParameter/_index.md#benutzer-ohne-aktive-zuordnung-zu-einer-organisationseinheit-oder-firma-einstufen" >}}). |
 | **Status der Person** | Die Organisationszuordnung und der Status **Aktiv/Inaktiv** sind unabhängig. Das Beenden einer Zuordnung setzt die Person nicht automatisch auf inaktiv. |
 {{< /bootstrap-table >}}
 
