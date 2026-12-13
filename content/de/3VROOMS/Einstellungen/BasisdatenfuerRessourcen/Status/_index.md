@@ -8,7 +8,7 @@ description: 'In diesem Bereich sehen Sie den Status der Basisdaten für die Res
 ## Allgemeine Informationen
 Es gibt drei Arten von Status: Zustand einer Ressource, Systemstatus und frei definierbare Status auf Reservationen
 
-Sie können den Status inklusive der Farbe und einem Symbol selber definieren.
+Sie können die Bezeichnung und ein Symbol für den Status definieren. Farben verwalten Sie zentral über [Buchungsfarbregeln in PlaceMe]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}). Für eine statusabhängige Farbe verwenden Sie dort die Bedingung **Buchungsstatus**.
 Die bereits bestehenden Status können Sie pro Ressource aktivieren und die Reihenfolge definieren.
 
 {{< imgproc Status_einsehen Resize "1280x" >}}
@@ -51,6 +51,12 @@ Folgende Haupt Reservation-Status gibt es (System, bzw. Workflow Status)
 * Slot definiert
 * Slot publiziert
 
+### Temporäre Buchungen
+
+Eine temporäre Buchung hält eine Ressource bis zu ihrer eingerichteten Bestätigungsfrist. Ohne fristgerechte Bestätigung annulliert die Hintergrundverarbeitung die Buchung, sofern sie für die automatische Verarbeitung zugelassen ist. Die Buchung bleibt mit dem Status **Annulliert** und ihrem Verlauf erhalten und kann entsprechend den Suchfiltern und Leserechten gefunden und ausgewertet werden. In cordivo nennt der Verlauf den **Service User**. Ohne eingerichtete Frist läuft die Buchung nicht automatisch ab.
+
+Bei einer Serie verarbeitet die automatische Annullation jeden fälligen Termin einzeln. Andere Termine bleiben bestehen. Bei eingerichtetem Exchange-Abgleich wird die Entfernung des verknüpften Outlook-Vorkommens veranlasst, sofern kein Rückabgleich aussteht. Auch Anlass- und Lektionsbuchungen sowie eigenständig gebuchtes mobiles Equipment und Buchungen mit Teams-Meeting können nach ihrer Frist verarbeitet werden. Nicht für diese Verarbeitung eingerichtete Buchungen mit Zahlung und Buchungen aus persönlichen Ressourcenzuteilungen bleiben ausgeschlossen. Rechnungs- und Kostenstellenzahlungen können bei passender Einrichtung von **Zahlungen in Cordivo** für den Ressourcentyp nachgeführt werden; beim Ablauf gelten die [Zahlungsfolgen einer Annullierung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#buchungen-mit-rechnung-oder-kostenstellenzahlung" >}}). Eine angezeigte Ablaufzeit bestätigt keine erfolgte Freigabe. Prüfen Sie nach dem Ablauf den gespeicherten Status und die Ressourcenbelegung sowie gegebenenfalls Kalender und Teams-Meeting. Bleibt die Buchung temporär, ziehen Sie den Support bei.
+
 ### Status ansehen
 Klicken Sie auf das Icon "Auge": Sie können hier die gespeicherten Informationen zum Status ansehen und über den untenstehenden Button "bearbeiten" auch bearbeiten.
 
@@ -64,17 +70,10 @@ Sie können diese nur bei Besetzt (system, provisorisch, temporär, definitiv) a
 Klicken Sie auf das Plus Zeichen, um einen Status hinzuzufügen. Es öffnet sich ein neues Fenster. Hier geben Sie folgende Informationen ein:
 * Bezeichnung
 * Symbol
-* Farbe
-* Farbe (Vorlaufzeit)
-* Farbe (Nachlaufzeit)
 * Identifikationsnummer
 * Jobmanager Workflow
 
-{{< imgproc Status_hinzufügen Resize "1280x" >}}
-Abbildung sd: Individuellen Status hinzufügen
-{{< /imgproc >}}
-
-Die Pflichtfelder z.B. Bezeichnung und Farbe müssen Sie auswählen, ansonsten können Sie den neuen Status nicht speichern.
+Füllen Sie die Pflichtangaben wie **Bezeichnung** aus und speichern Sie den Status. Prüfen Sie anschliessend die Buchungsfarbregeln, wenn dieser Status eine bestimmte Farbe erhalten soll. Vorlauf- und Nachlaufzeiten im klassischen Kalender verwenden eine aus der Buchungsfarbe abgeleitete Darstellung.
 
 Beispiele von bekannte individuelle Status, welche an einem System Status angehängt werden können.
 * Kunde im Raum

@@ -4,6 +4,8 @@ linkTitle: "Ressourcen"
 weight: 6
 description: 'In diesem Bereich speichern und bearbeiten Sie die Ressourcen. Sie erstellen Ressourcenlisten, fügen neue Ressourcen hinzu oder bearbeiten bestehende Ressourcen.'
 ---
+Diese Anleitung beschreibt die klassische ROOMS-Oberfläche. In cordivo verwenden Sie die separate Anleitung [Ressourcen verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md" >}}), insbesondere für Anlegen, Buchbarkeit, Outlook-Abgleich und die dort eingeschränkte Löschaktion.
+
 ## Ansicht Ressourcen
 
 Im linken Sidepanel können Sie nach bestimmten Ressourcen suchen und die Filterkriterien hierfür einstellen.
@@ -100,9 +102,7 @@ In dem Feld, welches sich öffnet, legen Sie folgende Daten fest
 * Fixes Equipment
 * Bestuhlung
 * Virtuelle Räume
-* Sperrzeiten
 * Berechtigungen
-* Feiertage
 
 Die neu eingetragenen Daten speichern Sie über den untenstehenden Button _Speichern_.
 
@@ -174,7 +174,6 @@ Legen Sie für die ausgewählte Ressource spezifische Daten fest, indem Sie im R
 {{< bootstrap-table "table table-striped" >}}
 | Feld                                 | Funktion                                                                                                   |
 | ------------------------------------ |----------------------------------------------------------------------------------------------------------- |
-| Farbe                                | Über das Pinsel-Symbol wählen Sie die gewünschte Farbe für die Ressource aus. Diese Farbe gehört zur Ressource und kann in Ansichten zur Kennzeichnung der Ressource verwendet werden. Sie ist nicht identisch mit der Statusfarbe einer Buchung; Statusfarben werden unter [Status](/3vrooms/einstellungen/basisdatenfuerressourcen/status/) verwaltet. |
 | Workflow                             | Über Drop-Down wählen Sie den definierten [Workflow](/3vrooms/einstellungen/basisdatenfuerressourcen/workflows/) aus. |
 | Plan Label                           | Gewünschtes Plan Label eintragen |
 | Reminder für provisorische Buchungen | Verschickt einen zusätzlichen Reminder auf allen provisorischen Buchungen auf dieser Ressource in Minuten vorher (sofern Wert > 0 ist) Standardwert = leer. Die Notifikation wird an dieselbe Benutzergruppe verschickt, welche bereits beim Statuswechsel (in Status _prov. Buchung_) informiert wurde. Diese muss also vorgängig als [Workflow](/3vrooms/einstellungen/basisdatenfuerressourcen/workflows/) konfiguriert werden. Über die Pfeiltasten (oben/unten) die gewünschte Minutenanzahl auswählen. |
@@ -187,9 +186,7 @@ Legen Sie für die ausgewählte Ressource spezifische Daten fest, indem Sie im R
 
 Die geänderten Daten speichern Sie über den untenstehenden Button _Speichern_.
 
-{{< imgproc Ressourcen_Spezifische_Daten Resize "960x" >}}
-Spezifische Daten der Ressourcen bearbeiten
-{{< /imgproc >}}
+Die Farbe zur Kennzeichnung einer Ressource verwalten Sie in PlaceMe unter **Einstellungen → Farben → Ressourcenfarben**. Verwenden Sie eine [Ressourcenfarbregel]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md" >}}) für die gewünschte Ressource oder Gliederung. Die Farbe eines Buchungsblocks wird separat durch Buchungsfarbregeln bestimmt.
 
 ### Medien und Beilagen der Ressource bearbeiten
 
@@ -209,28 +206,11 @@ Medien und Beilagen einer Ressource hinzufügen
 
 ### Sperrzeiten der Ressource bearbeiten
 
-Fügen Sie entweder eine Sperrzeitserie oder eine einzelne Sperrzeit zur Ressource hinzu.
-Dazu klicken Sie auf den untenstehenden Button _Hinzufügen_. Es öffnet sich ein neues Feld, in welchem Sie die geforderten Daten eingeben.
-
-
-Wählen Sie dazu die Sperrzeit (Von/Bis) aus und beschreiben Sie diese im Feld _Bezeichnung_. Mittels Datumspicker können Sie das gewünschte Datum auswählen.
-
-{{< imgproc Ressourcen_Sperrzeiten_hinzufügen Resize "960x" >}}
-Sperrzeiten einer Ressource hinzufügen
-{{< /imgproc >}}
-
+Eigene Sperrzeiten bearbeiten Sie auf der [Ressourcenseite in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}). Für gemeinsame Regeln und Wiederholungen verwenden Sie [**Einstellungen → Zeiten → Sperrzeiten**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Sperrzeiten/_index.md" >}}). Die klassische Ressourcenseite verweist dorthin; hier werden keine Sperrzeiten erfasst. Dafür benötigen Sie **Zeiten verwalten** (1018) zusätzlich zum jeweiligen Zugang.
 
 #### Sperrzeitserie
 
-Eine Sperrzeitserie fügen Sie über den untenstehenden Button _Sperrzeitserie hinzufügen_. Sie können hierbei zwischen verschiedenen Wiederholungen wählen:
-
-* täglich
-* wöchentlich
-* monatlich
-
-{{< imgproc Ressourcen_Sperrzeitserie_hinzufügen Resize "960x" >}}
-Sperrzeitserie hinzufügen
-{{< /imgproc >}}
+Wiederholungen richten Sie am Zeitfenster der zentralen Sperrzeitregel mit **Wiederholen** ein. Auf der Ressourcenseite betrifft die Bearbeitung eines Vorkommens nur dessen einzelnen Tag, nicht das ganze Muster.
 
 ### Berechtigungen der Ressource bearbeiten
 
@@ -247,17 +227,7 @@ Mehr Information zum Thema Berechtigungen finden Sie hier: [Benutzergruppen](/3v
 
 ### Feiertage der Ressource bearbeiten
 
-Sie können einen der bereits gespeicherten Feiertage (z.B. Weihnachten) der Ressource zuordnen. Dazu klicken Sie auf den untenstehenden Button _Hinzufügen_. In dem Feld, welches sich öffnet, wählen Sie einen oder mehrere Feiertage über das linke Kästchen aus.
-
-
-{{< imgproc Ressourcen_Feiertage_hinzufügen Resize "960x" >}}
-Einer Ressource einen Feiertag zuweisen
-{{< /imgproc >}}
-
-Speichern Sie Ihre Auswahl über den untenstehenden Button _Speichern_. Die Liste aktualisiert sich automatisch und die ausgewählten Feiertage erscheinen in der Liste.
-
-
-Mehr über Feiertage erfahren Sie hier: [Feiertage](/3vrooms/einstellungen/erweitertebasisdatenfuerressourcen/feiertage/)
+Feiertage verwalten Sie unter [**Einstellungen → Zeiten → Feiertage** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Feiertage/_index.md" >}}). Wählen Sie dort den Standortzweig oder die Ressource im Geltungsbereich. Öffnungszeiten pflegen Sie ebenfalls unter **Zeiten**. Die klassische Ressource hat dafür keinen eigenen Zuordnungsdialog.
 
 ### Türschild der Ressource bearbeiten
 

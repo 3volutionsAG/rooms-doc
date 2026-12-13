@@ -4,6 +4,9 @@ linkTitle: "Benutzergruppen"
 weight: 2
 description: 'In diesem Bereich bearbeiten und speichern Sie Gruppenlisten. Ebenfalls können Sie neue Gruppen anlegen und Stammdaten, Personen und Notifikationen schon bestehender und neuer Gruppen bearbeiten und speichern.'
 ---
+
+Diese Anleitung beschreibt die klassische ROOMS-Oberfläche. Für Name, Mitgliedschaften, Verwendungszwecke und Buchungsgrenzen in cordivo verwenden Sie die [Gruppenanleitung unter Einstellungen → Gruppen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md" >}}). Die Löschprüfung unterscheidet sich zwischen den Oberflächen. **Verweise in Regeln verhindern die Gruppenlöschung in beiden Oberflächen**, beispielsweise als Zeitregel-Ausnahme oder Mail-Empfänger. Klären Sie solche Verwendungen, statt sie nur zum Ermöglichen der Löschung zu entfernen.
+
 ## Ansicht
 
 Im rechten Feld sehen Sie die bereits gespeicherten Benutzergruppen in Listenform. Im linken Sidepanel können Sie mithilfe der Filterfunktion nach Benutzergruppen suchen.

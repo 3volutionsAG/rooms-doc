@@ -5,6 +5,8 @@ weight: 3
 description: 'In diesem Bereich bearbeiten und speichern Sie Rollenlisten. Ebenfalls können Sie Rollen neu anlegen oder entfernen und diese bearbeiten und speichern.'
 ---
 
+Diese Anleitung beschreibt die klassische ROOMS-Oberfläche. In cordivo finden Sie die [Rollenverwaltung, Berechtigungszuweisung und Prüfung der Rechte einer Person]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}) unter **Einstellungen → Berechtigungen**. Beide Oberflächen verwenden dieselben Rollen.
+
 Im rechten Feld sehen Sie alle eingetragenen Rollen. Im linken Sidepanel finden Sie die Filterfunktion, mit welcher Sie nach Rollen und deren Bezeichnung suchen können.
 
 {{< imgproc Rollen_Ansicht Resize "960x" >}}

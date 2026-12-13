@@ -15,6 +15,8 @@ Um das Media Attachment-Feature zu aktivieren, muss der Eintrag `Media Attachmen
 
 Sobald das Feature aktiviert ist, wird der Reiter `Beilage` in der Detailreservation sichtbar. Dieser Reiter enthält ein Formular, über welches Dateianhänge hoch- bzw. runter-geladen werden können. Benutzende können Dateien von ihrem Computer auswählen und direkt der Reservation beifügen.
 
+Für jeden Anhang gilt die maximale Dateigrösse der Installation. Die Administration legt sie mit **KonfigurationIdMaxUploadFileSize** in den [globalen Parametern]({{< relref "3VROOMS/Einstellungen/System/GlobaleParameter/_index.md" >}}) fest. Eine Datei genau an der Grenze ist zulässig; grössere Dateien werden abgelehnt. Diese Grenze gilt auch beim Hinzufügen über das Outlook-Add-in.
+
 ### Vorteile
 
 - Dokumentation und Archivierung: Wichtige Dokumente wie Rechnungen, Verträge, Quittungen oder Genehmigungsformulare direkt mit der jeweiligen Reservation verknüpfen. Dadurch werden alle relevanten Informationen an einem zentralen Ort gespeichert und dadurch die Dokumentation verbessert.

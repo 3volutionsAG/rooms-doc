@@ -2,44 +2,11 @@
 title: "Feiertage importieren"
 linkTitle: "Feiertage importieren"
 weight: 30
-description: ''
+description: 'Feiertage aus ICS oder CSV mit Vorschau und Sprachauswahl ergänzen'
 ---
 
+Feiertage importieren Sie in cordivo unter **Einstellungen → Zeiten → Feiertage** über **Importieren** an einer bearbeitbaren gespeicherten Feiertagskarte. Ist die Liste leer, legen Sie zuerst einen Feiertag mit Name und Ort an und warten auf dessen Speicherung. Für eine Vorbereitung ohne Sperrwirkung speichern Sie ihn **Inaktiv** und importieren in diese bestehende Karte.
 
-Sie können Daten zu Feiertagen direkt aus Ihrem System importieren. Klicken Sie dazu aim View Modus auf den untenstehenden Button _Importieren_.
+Unterstützt sind **ICS** und **CSV** mit Datum und Name. Wählen Sie den Zielfeiertag und **Sprache der Namen**, prüfen Sie die Vorschau und bestätigen Sie erst dann die Übernahme. Ein erst im Importdialog neu angelegter Feiertag ist nach der Übernahme sofort aktiv und hat die Gruppen-Ausnahme **Niemand**.
 
-
-Das entsprechende File mit den Feiertagen muss mittels Browser-Control ausgewählt werden und die Datei muss eine gültige Formatierung aufweisen (Siehe Datei Format).
-
-{{< imgproc Feiertage_Importieren Resize "960x" >}}
-Feiertage aus einer Datei importieren
-{{< /imgproc >}}
-
-### Sprache der importierten Datei
-
-* Beim Import gibt es keine Sprachauswahl.
-* Nach der Auswahl der Datei werden die Feiertage als Liste zur Vorschau angezeigt (siehe Abbildung). Gespeichert werden diese erst, wenn der „Speichern“ geklickt wird
-
-### Datei Format der importierten Datei
-
-
-Da das zu importierende File jeweils nur eine Sprache beinhaltet, wird beim ersten Import (wenn noch keine Feiertage im ROOMS bestehen) die Bezeichnung für jede verfügbare Sprache (im ROOMS PRO) in der Sprache des importierten Files übernommen (z.B. in Deutsch).
-
-
-Sie können nun nach und nach die Files in den anderen Sprachen importieren. Sollte beim erneuten Import z.B. mit einem Englischen-File ein weiterer Feiertag hinzugekommen sein, wird dieser für sämtliche ROOMS PRO-Sprache wieder in Englisch dargestellt.
-
-
-Unterstützt werden die Dateien TXT und CSV (mittels Delimiter Untertrennung).
-
-
-Es reichen die Angaben Zeit, und Bezeichnung - eine Überschriftszeile darf nicht vorhanden sein.
-Die Delimiter Komma (,) und (Semikolon) ( ; ) werden unterstützt.
-
-
-Das Datum soll mindestens in den Formaten _12.04.2008_, _2008/04/12_ und _2008-04-12_ unterstützt werden.
-Es spielt keine Rolle, ob das Datum und die Bezeichnung in Hochkommas abgespeichert sind oder nicht (Beispiel:
-2008/12/25; Weihnachten ODER _2008/12/25_; _Weihnachten_).
-
-
-Als Hauptreferenz für den Import gilt http://www.feiertagskalender.ch
-Die Datei ist ROOMS Komfort anzupassen (erste Spalte = Datum, zweite Spalte = Feiertag Bezeichnung, etc.)
+Die vollständige Anleitung [Tage aus einer Datei importieren]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Feiertage/_index.md#tage-aus-einer-datei-importieren" >}}) erklärt **Neu**, **Schon da**, **Nicht lesbar**, die Grenze von 1000 Einträgen und die eingeschränkte Übernahme von Wiederholungen. Der Import ergänzt neue Tage; er ersetzt bestehende Tage nicht pauschal.

@@ -5,14 +5,14 @@ weight: 1
 description: ''
 ---
 
+Diese Anleitung gilt für die klassische ROOMS-Oberfläche. Das Anlegen und Bearbeiten in cordivo beschreibt [Standorte in cordivo verwalten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md" >}}).
+
 In der Übersicht der Standort Pfade erstellen Sie einen neuen Hauptstandort, indem Sie auf den untenstehenden Button _Haupt-Standort erstellen_ klicken.
 In dem Feld, welches sich öffnet, tragen Sie folgende Informationen ein:
 
 * Stammdaten
 * Plan
 * Berechtigungen
-* Sperrzeiten
-* Feiertage
 * Notifikationen
 * Buchungsanfragen.
 
@@ -42,6 +42,14 @@ Die folgenden Daten können Sie für die Standort-Bestimmung einfügen und ände
 | Datei-/Verzeichnis-Browser (für Plan)    |      |
 | Zugewiesener Plan    | Z.B. einen Anfahrtsplan als Bilddatei einfügen     |
 {{< /bootstrap-table >}}
+
+##### Übergeordneten Standort ändern
+
+Ein Wechsel des **Übergeordneten Standorts** verschiebt auch die Unterstandorte und beeinflusst deren Ressourcen. Die vom neuen Standortzweig weitergegebenen Zeiten und Berechtigungen können sich von den bisherigen unterscheiden. Eigene Vorgaben sowie bewusst geänderte oder entfernte geerbte Zuordnungen bleiben berücksichtigt; gestoppte oder entfernte Berechtigungen werden durch eine gleichartige Berechtigung am neuen Ort nicht automatisch wiederhergestellt. Prüfen Sie vor dem Wechsel die betroffenen Zeiten, Gruppen und Rollen. Eine Vorschau der Folgen bietet der [Verschiebedialog in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md#einen-standort-verschieben" >}}).
+
+{{% alert title="Ergebnis nach dem Speichern prüfen" color="warning" %}}
+Im klassischen Editor kann die neue Standortzuordnung bereits gespeichert sein, obwohl das anschliessende Übertragen der geerbten Vorgaben fehlschlägt. Kontrollieren Sie bei einer Fehlermeldung deshalb die tatsächliche Lage und die Vorgaben im betroffenen Zweig und lassen Sie Abweichungen durch die Administration klären. Speichern Sie nicht wiederholt in der Annahme, der gesamte Wechsel sei zurückgenommen worden. Vermeiden Sie parallele Bearbeitung desselben Standorts, besonders mit länger geöffneten klassischen Formularen: Diese können neuere Angaben überschreiben.
+{{% /alert %}}
 
 #### Plan
 
@@ -75,49 +83,11 @@ Haben Sie Berechtigungen hinzugefügt, aktualisiert sich die Liste automatisch.
 
 #### Sperrzeiten
 
-
-Fügen Sie Sperrzeiten zu einem Standort hinzu, bearbeiten Sie diese oder löschen Sie Sperrzeiten aus der Liste.
-Sehen Sie die bereits bestehenden Sperrzeiten in der Liste, können Sie diese über Aktivieren der Checkbox bearbeiten.
-
-
-Wollen Sie neue Sperrzeiten zu einem Standort hinzufügen, klicken Sie auf den Button "hinzufügen". Es öffnet sich ein neues Fenster. In diesem tragen Sie folgende Informationen ein:
-
-* Bezeichnung
-* Sperrzeit (von/bis)
-* Vererben (aktivieren ja/nein)
-* Nur Portal Integration relevant (aktivieren ja/nein)
-
-{{< imgproc Standort_Sperrzeit_hinzufügen Resize "960x" >}}
-Standort Sperrzeiten hinzufügen
-{{< /imgproc >}}
+Sperrzeiten und ihre Wiederholungen verwalten Sie unter [**Einstellungen → Zeiten → Sperrzeiten** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Sperrzeiten/_index.md" >}}). Die klassische Standortseite verweist dorthin. Wählen Sie den Standort **und darunter**, um auch seine Ressourcen und Unterstandorte einzubeziehen, und legen Sie bei Bedarf Ortsausnahmen fest. **Nur [Standort]** erfasst seine Räume nicht. Für die Bearbeitung benötigen Sie **Zeiten verwalten** (1018) im gesamten Bereich der Regel.
 
 #### Feiertage
 
-
-Zu einer Ressource können Sie Feiertage hinzufügen.
-Ein Feiertag wirkt sich so aus, dass die Ressourcen zwar buchbar sind, diese aber durch zu definierende Symbole, Farben und Meldungen z.B. im Kalender, Plan, Suchresultat, etc. erkennbar sind.
-Im Reservationsprozess wird ein Warnhinweis ausgegeben.
-
-
-Sie sehen die bereits hinzugefügten Feiertage in Listenform. Diesen können Sie über die Checkbox wieder entfernen.
-
-
-Sie fügen einen neuen Feiertag hinzu, indem Sie auf den untenstehenden Button "hinzufügen" klicken. Es öffnet sich ein Feld. In diesem wählen Sie einen oder mehrere Feiertage über das Aktivieren der Checkbox aus.
-
-Die Option **Rekursiv** ist beim Hinzufügen standardmässig aktiviert. Sie legt fest, ob die ausgewählten Feiertage auch an untergeordnete Standorte und deren Ressourcen weitergegeben werden. Ohne **Rekursiv** gilt diese Zuordnung für den gewählten Standort und seine direkt zugeordneten Ressourcen; sie wird nicht an untergeordnete Standorte weitergegeben. Festes Equipment ist von der Übernahme der Standortfeiertage ausgenommen.
-
-Sie legen die Vererbung je Standortzuordnung fest. Derselbe Feiertag kann deshalb in einem Standortzweig rekursiv und in einem anderen nicht rekursiv zugeordnet sein. Bestätigen Sie die Auswahl mit **Hinzufügen** und speichern Sie anschliessend den Standort mit **Speichern**.
-
-{{< imgproc Standort_Feiertage_hinzufügen Resize "960x" >}}
-Einen oder mehrere Feiertage hinzufügen
-{{< /imgproc >}}
-
-
-Die Liste aktualisiert sich automatisch. Die hinzugefügten Feiertage sehen Sie in der Startübersicht.
-
-{{< imgproc Standort_Feiertage_Ansicht_Liste Resize "960x" >}}
-Ansicht der eingetragenen Feiertage in der Liste
-{{< /imgproc >}}
+Feiertage mit ihren Tagen und Orten verwalten Sie unter [**Einstellungen → Zeiten → Feiertage** in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Feiertage/_index.md" >}}). Ein Feiertag sperrt die betroffene belegte Zeit; nur eine zutreffende Gruppen-Ausnahme unter **Trotzdem buchen durch** erlaubt die Überschreitung dieser Regel. Er ist nicht bloss ein Warnhinweis bei ansonsten beliebiger Buchbarkeit. Öffnungszeiten richten Sie ebenfalls unter [Zeiten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Oeffnungszeiten/_index.md" >}}) ein.
 
 #### Notifikationen
 

@@ -33,7 +33,7 @@ Folgende Tabelle erläutert die Bedeutung der Status:
 |Besetzt (definitiv)|Die Ressource ist verbindlich gebucht und wurde bestätigt.|
 |Besetzt (provisorisch)|Eine Buchung wurde erstellt, muss jedoch noch entsprechend dem hinterlegten Workflow bestätigt werden.|
 |Besetzt (System)|Eine Buchung wird gerade erstellt. Der Zeitraum wird vom System geblockt, damit keine Doppelbuchungen generiert weden.|
-|Besetzt (Temporär)| Eine Buchung wurde erstellt, muss jedoch noch entsprechend dem hinterlegten Workflow bestätigt werden. Wird die Buchung nicht im vorgegebenen Zeitraum bestätigt, wird der Eintrag automatisch gelöscht. |
+|Besetzt (Temporär)|Eine Buchung wurde erstellt und muss entsprechend dem hinterlegten Workflow bestätigt werden. Ohne Bestätigung innerhalb der eingerichteten Frist wird sie automatisch annulliert und bleibt mit ihrem Verlauf erhalten. Beachten Sie die [Grenzen der automatischen Verarbeitung]({{< relref "3VROOMS/Einstellungen/BasisdatenfuerRessourcen/Status/_index.md#temporäre-buchungen" >}}).|
 {{< /bootstrap-table >}}
 
 ---

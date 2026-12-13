@@ -72,6 +72,8 @@ Sie haben die Möglichkeit die Detailansicht des Anlasses auszudrucken. Über di
 
 ### Anlass stornieren
 
+Enthält die geplante Stornierung eine vorausbezahlte Buchung über eine Zahlungsverbindung, weist ROOMS die Anlassstornierung ab. [Annullieren Sie die betroffene Buchung zuerst einzeln mit Erstattung]({{< relref "3VROOMS/Listen/BuchungenSuchen/Anzeigenbereich/WeitereFunktionen/_index.md#vorauszahlung-über-eine-zahlungsverbindung-erstatten" >}}) und prüfen Sie den gespeicherten Buchungsstatus. Prüfen und stornieren Sie anschliessend den Anlass erneut. Eine offene oder abgelehnte Erstattung ist keine abgeschlossene Annullierung.
+
 Über die Schaltfläche _Anlass stornieren_ sagen Sie einen Anlass mit allen zugehörigen Buchungen ab und entfernen diese aus dem Kalender. Der Anlass und die zugehörigen Buchungen bleiben jedoch in den Listen und in den Reports sichtbar.
 Es könnten Stornierungskosten anfallen.
 Im erscheinenden Dialogfenster muss der Stornierungsvorgang bestätigt werden. Zudem haben Sie die Möglichkeit, Notifikation an die organisierenden und verantwortlichen Personen zu versenden, in dem Sie die Checkbox vor dem Bestätigen aktivieren. Die Teilnehmenden erhalten Notifikation.
