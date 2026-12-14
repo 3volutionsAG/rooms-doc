@@ -32,6 +32,8 @@ Die Buchungsauswahl einer Exportdatei ist nicht auf Ihre persönlichen Buchungs-
 
 Öffnen Sie **Einstellungen** und wählen Sie in der Gruppe **Austausch** **Integrationen**, **Exportdateien** oder **Automationen**. Auf dem Telefon beginnen Sie unter **Mehr → Einstellungen**. Die SFTP-Verbindung zeigt ihre Automationen sowie **Zugangsdaten** und **Verlauf**; die Versandsteuerung liegt bei der jeweiligen Automation.
 
+An einer Verbindung zeigt **Automationen** zunächst bis zu drei passende Einträge. **Automation suchen**, **Braucht dich** und **Pausiert** grenzen die Anzeige ein; **Alle … Automationen anzeigen** öffnet die vollständige Liste. Beim Öffnen einer Automation führt der Rückweg zur Verbindung mit derselben Listenauswahl zurück. Das Durchsuchen startet keinen Versand.
+
 Die angegebene **Zeitzone der Installation** gilt für Integrationsanzeigen, relative Filtertage wie **Heute**, Zeitpläne und die Datums-/Zeitplatzhalter im Dateinamen. Sie ist unabhängig von Ihrer Profilzeitzone. Eine ausdrücklich konfigurierte Datumsumformung kann stattdessen die Zeitzone der Ressource oder UTC verwenden.
 
 ## SFTP-Verbindung einrichten
@@ -66,6 +68,8 @@ Bei Auswahlfeldern wie **Status** oder **Standort** legen Sie unter **Senden als
 {{< /bootstrap-table >}}
 
 Die Auswahl zeigt für eine vorhandene Vorschaubuchung Beispielwerte. Prüfen Sie die erwartete Form mit dem Empfänger und kontrollieren Sie auch die Vorschau nach Umformungen oder einer **Übersetzung**. Ihre selbst vergebenen Spaltennamen und die optionale Kopfzeile richten sich nach der Exportdatei, nicht nach der Spaltenauswahl unter **Übersichten**.
+
+Eine **Übersetzung** zeigt zunächst bis zu drei Werte. **Alle … Werte anzeigen** öffnet die vollständige Wertetabelle mit **Alle Werte**, **Ohne Übersetzung** und **Mit Problem**. Ein Hinweis auf ausgeblendete Probleme führt mit **Anzeigen** zu den betroffenen Zeilen. Prüfen Sie auch **Für alle anderen Werte**: Ein aufgeführter Wert ohne eigene Übersetzung verwendet diese Vorgabe. Änderungen speichern Sie mit der Exportdatei.
 
 ### Vorschau, Download und Änderungen
 

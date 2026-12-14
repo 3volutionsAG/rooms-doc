@@ -47,9 +47,13 @@ Bei fixem Equipment und Teilräumen stammen Standort und Aktivstatus vom überge
 
 Für Türen gilt eine eigene Konfliktbehandlung; siehe [Türzuordnungen speichern]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md#türen-zuordnen" >}}).
 
+### Lange Ressourcenlisten öffnen
+
+Die eingebetteten Listen zeigen zunächst bis zu drei passende Einträge. Nutzen Sie bei längeren Listen die Suche und **Alle … anzeigen**; bei Sperrzeiten führt **Alle Sperrzeiten** zur vollständigen Liste. Beim Rückweg zur Ressource bleiben offene Eingaben erhalten. Auch in der vollständigen Liste übernimmt erst **Speichern** die Änderungen an Ausstattung, Fotos, Dokumenten, Bestuhlungen und eigenen Sperrzeiten. Berechtigungen haben dagegen eigene sofortige Bestätigungen; Türzuordnungen werden separat nach den Ressourcendaten gespeichert.
+
 ## Fotos und Dokumente pflegen
 
-Fügen Sie Dateien unter **Fotos und Dokumente** hinzu. Beachten Sie das angezeigte Dateigrössenlimit und die zugelassenen Fotoformate Ihrer Installation. Dateinamen müssen über Fotos und Dokumente hinweg eindeutig sein, auch bei unterschiedlicher Gross-/Kleinschreibung.
+Fügen Sie Dateien in den getrennten Abschnitten **Fotos** und **Dokumente** hinzu. Beachten Sie das angezeigte Dateigrössenlimit und die zugelassenen Fotoformate Ihrer Installation. Dateinamen müssen über Fotos und Dokumente hinweg eindeutig sein, auch bei unterschiedlicher Gross-/Kleinschreibung.
 
 Dateien laden bereits beim Hinzufügen hoch. Währenddessen sehen Sie Prozentanzeige und Fortschrittsbalken; ein Foto erscheint nach erfolgreichem Upload als Vorschaukachel. Eine zu grosse Datei wird beim Hinzufügen abgelehnt. Bei Fotos prüft ROOMS auch den tatsächlichen Bildinhalt: Das Umbenennen einer Datei in eine zugelassene Endung genügt nicht. Die Meldung nennt die erlaubten Fotoformate.
 

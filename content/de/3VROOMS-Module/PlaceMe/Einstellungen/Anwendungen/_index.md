@@ -75,6 +75,10 @@ Bei **Inzwischen von jemand anderem gespeichert** bleiben Ihre bearbeiteten Absc
 - Wählen Sie **Übernehmen**, wenn Sie für den betreffenden Abschnitt den gespeicherten Wert behalten möchten.
 - Prüfen Sie die übrigen Eingaben und wählen Sie **Speichern**, wenn Ihre eigenen Werte gelten sollen. Damit ersetzen Sie für diese Abschnitte die inzwischen gespeicherten Werte.
 
+### Viele Rückleitungsadressen prüfen
+
+Das Panel zeigt zunächst bis zu drei passende Adressen. Suchen Sie nach einer Adresse oder öffnen Sie **Alle … Adressen anzeigen**. Bei gemischten Adressen können Sie nach Herkunft filtern; mitgelieferte Adressen bleiben gesperrt. Ein Speicherfehler an einer ausgeblendeten Adresse führt mit **Ändern** zur betroffenen Eingabe. Auch in der vollständigen Liste gelten **Speichern** und **Verwerfen** des Anwendungspanels.
+
 ## Das Geheimnis einer selbst angelegten Anwendung erneuern
 
 {{% alert title="Wechsel mit der anderen Anwendung abstimmen" color="warning" %}}

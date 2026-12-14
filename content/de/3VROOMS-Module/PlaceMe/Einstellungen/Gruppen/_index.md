@@ -34,14 +34,16 @@ Die Seite gliedert sich in **Allgemein**, **Mitglieder**, **Wofür**, **Grenzen 
 
 1. Gehen Sie zu **Mitglieder**. Mit **Mitglieder durchsuchen** suchen Sie in den gespeicherten Mitgliedern nach Name, Funktion oder Organisation.
 2. Wählen Sie **Mitglieder hinzufügen**, suchen und markieren Sie die gewünschten aktiven Personen und bestätigen Sie die Auswahl mit **Hinzufügen** beziehungsweise der angezeigten Anzahl. Die neuen Einträge sind mit **Neu** gekennzeichnet.
-3. Entfernen Sie eine manuell zugeordnete Person mit dem Entfernen-Symbol neben ihrem Eintrag. Die Person selbst wird dadurch nicht gelöscht.
+3. Entfernen Sie eine manuell zugeordnete Person über ihr Menü **… → Entfernen**. Die Person selbst wird dadurch nicht gelöscht.
 4. Wählen Sie **Speichern** am Seitenende und warten Sie auf **Gespeichert**. Hinzufügen und Entfernen gelten erst nach diesem Speichern.
+
+Die Vorschau zeigt bis zu drei passende Mitglieder. **Alle … Mitglieder anzeigen** öffnet die vollständige Liste mit Suche, Herkunftsfilter und weiteren Seiten. Markierte Personen bleiben beim Hinzufügen über mehrere Suchanfragen ausgewählt; **Prüfen** zeigt die Auswahl vor der Übernahme. **Änderungen anzeigen** macht vorgemerkte Änderungen auch ausserhalb der aktuellen Treffer auffindbar und einzeln rückgängig. Suchen und Blättern verändern die Mitgliedschaften nicht.
 
 **Aus der Schnittstelle** mit Schloss kennzeichnet eine importierte Mitgliedschaft. Sie lässt sich hier nicht entfernen; lassen Sie die Zuordnung im führenden System ändern. Eine importierte Gruppe ist deshalb nicht als Ganzes schreibgeschützt: Manuelle Mitglieder können Sie weiterhin hinzufügen und entfernen.
 
 **Neue Personen kommen in diese Gruppe** legt die Gruppenzuordnung in der Vorlage für neue Personen fest. Der Schalter fügt bestehende Personen nicht nachträglich hinzu. Die Vorlage selbst erscheint weder als Mitglied noch in der Mitgliederanzahl. Fehlt eine gültige Personenvorlage, ist das Einschalten gesperrt.
 
-Über **Mehr → Mitglieder in «Personen»** öffnen Sie mit den erforderlichen Leserechten die nach dieser Gruppe gefilterte Personenliste. Dort steht auch unabhängig davon der Filter **Gruppen** zur Verfügung. Ein Gruppenname im Profil bleibt eine Anzeige; Mitgliedschaften ändern Sie auf der Gruppenseite.
+Über **Mehr → Mitglieder in «Personen»** öffnen Sie mit den erforderlichen Leserechten die nach dieser Gruppe gefilterte Personenliste. Dort steht auch unabhängig davon der Filter **Gruppen** zur Verfügung. Ein Gruppenname im eigenen Profil bleibt eine Anzeige. Mit dem Gruppenverwaltungsrecht können Sie Mitgliedschaften auch auf der [administrativen Personenseite unter **Gruppen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#organisationen-und-gruppen-auf-der-personenseite" >}}) ändern; dafür benötigen Sie zusätzlich Zugang zur Personenliste.
 
 ### Wofür wird die Gruppe verwendet?
 

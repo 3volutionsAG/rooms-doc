@@ -36,7 +36,7 @@ Für die Zuordnung einer Organisation und den Standardkostenträger gelten zusä
 
 ## Eine Person finden und die Liste exportieren
 
-Die Stammdaten einer Firma oder Abteilung pflegen Sie unter [**Menschen → Organisationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Organisationen/_index.md" >}}). Deren Personenabschnitt zeigt Zugehörigkeitszeiträume zum Lesen. Die Zuordnung einer Person ändern Sie hier auf ihrer Personenseite unter **Organisation**, soweit Ihre Rechte dies erlauben.
+Die Stammdaten einer Firma oder Abteilung pflegen Sie unter [**Menschen → Organisationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Organisationen/_index.md" >}}). Deren Personenabschnitt und der Abschnitt **Organisationen** der administrativen Personenseite erlauben mit den passenden Rechten dieselben Zugehörigkeitsaktionen.
 
 1. Öffnen Sie **Einstellungen → Personen**.
 2. Wählen Sie eine Ansicht: **Mitarbeitende**, **Externe**, **Inaktive** oder **Ohne Organisation**. Ohne eigene Standardansicht beginnt die Liste mit **Mitarbeitende**. Diese Ansicht filtert nach internen Personen, nicht zusätzlich nach aktivem Status. Ergänzen Sie bei Bedarf den Filter **Status**.
@@ -45,7 +45,7 @@ Die Stammdaten einer Firma oder Abteilung pflegen Sie unter [**Menschen → Orga
 
 Am Computer zeigt die Tabelle zunächst **Name**, **Organisation**, **E-Mail**, **Telefon** und **Status**. Über die Spaltenauswahl ergänzen und ordnen Sie weitere Angaben. **Name** zeigt **Vorname Nachname** und sortiert nach diesem angezeigten Namen. Die Personenauswahl in anderen Formularen behält dagegen ihre Sortierung nach Nachname. Auf dem Telefon zeigt die Liste kompakte Zeilen mit Name und Organisation; inaktive Personen sind gekennzeichnet.
 
-**Organisation** nennt in der Liste und im CSV-Export alle aktuellen Organisationen einer Person, getrennt durch **·**. Frühere oder erst künftige Zugehörigkeiten gehören nicht zu dieser Anzeige. Die Überschrift der geöffneten Personenseite und ihr Organisationsfeld beziehen sich dagegen auf die erste aktuelle Organisation; die vollständigen Zugehörigkeitszeiträume lesen Sie auf der jeweiligen Organisationsseite.
+**Organisation** nennt in der Liste und im CSV-Export alle aktuellen Organisationen einer Person, getrennt durch **·**. Frühere oder erst künftige Zugehörigkeiten gehören nicht zu dieser Anzeige. Die Überschrift der geöffneten Personenseite und ihr einzelnes Organisationsfeld beziehen sich dagegen auf die erste aktuelle Organisation. Mit den unten genannten Zugehörigkeitsrechten ersetzt **Organisationen** dieses einzelne Feld und zeigt die vollständigen Zeiträume.
 
 Die Liste verwendet das [Ansichtskonzept von cordivo]({{< relref "3VROOMS-Module/PlaceMe/_index.md#ansichten-speichern-und-teilen" >}}). Eigene Personenansichten sind von Buchungsansichten getrennt. Speichern Sie eine angepasste Auswahl als eigene Ansicht, wenn Sie sie wiederverwenden möchten.
 
@@ -165,7 +165,52 @@ Die persönlichen Einstellungen ersetzen weder die eingerichteten Benachrichtigu
 4. Prüfen Sie die Angaben und wählen Sie **Anlegen**. Bei **Diese Angabe fehlt.** ergänzen Sie das genannte Pflichtfeld; korrigieren Sie Formatfehler direkt am Feld. Gruppen, Kostenträger und Einstellungen stammen aus der Vorlage für neue Personen; ohne angegebene Personalnummer wird eine erzeugt.
 5. Prüfen Sie die anschliessend geöffnete Personenseite und ergänzen Sie die zugänglichen Angaben. Speichern Sie weitere Änderungen ausdrücklich.
 
-Das Anlegen einer Person richtet auf dieser Seite keine Anmeldung mit Passwort oder sonstige Zugangsmittel ein. Verwenden Sie für die Zugangsverwaltung die dafür vorgesehenen Funktionen der klassischen ROOMS-Oberfläche.
+Das Anlegen einer Person richtet im Anlegedialog keine Anmeldung mit Passwort oder sonstige Zugangsmittel ein. Öffnen Sie danach mit den erforderlichen Rechten **Anmeldungen → Anmeldung hinzufügen** auf der Personenseite.
+
+## Organisationen und Gruppen auf der Personenseite
+
+Diese beiden Verwaltungsabschnitte gehören zur über **Einstellungen → Personen** geöffneten Person, nicht zum eigenen **Profil**. Der Zugang zur Personenliste bleibt Voraussetzung; die Mitgliedschaftsrechte allein öffnen sie nicht.
+
+### Organisationen
+
+Mit **Personen zuordnen** (65; klassisch **Darf Firmen mit Personen verwalten**) und **Interne Organisationen verwalten** (3) beziehungsweise **Externe Organisationen verwalten** (22) erscheint **Organisationen**. Suchen Sie mit **Organisation suchen** oder wählen Sie **Zeitraum → Alle**, **Aktuell**, **Künftig** oder **Früher**. Die Liste zählt Zugehörigkeitszeiträume, nicht nur aktuelle Organisationen.
+
+**Organisation zuordnen** legt einen neuen Zeitraum an. **… → Zeitraum ändern**, **Zugehörigkeit beenden** und **Geplante Zuordnung zurücknehmen** betreffen den gewählten Zeitraum; die Änderungsrechte werden je Organisationsart geprüft. Es gelten dieselben [Datumsgrenzen, Wechselbestätigungen und Importsperren wie auf der Organisationsseite]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Organisationen/_index.md#personen-und-zugehörigkeiten-verwalten" >}}). Diese Aktionen speichern sofort. **Verwerfen** am Seitenende macht sie nicht rückgängig und speichert auch keine anderen offenen Personenfelder.
+
+### Gruppen
+
+Mit **Darf Benutzergruppen verwalten** (2) erscheint **Gruppen** unabhängig vom Personenänderungsrecht. Wählen Sie **Gruppen hinzufügen**, suchen und markieren Sie mehrere Gruppen und bestätigen Sie **Hinzufügen**. Über **… → Entfernen** merken Sie das Entfernen einer manuellen Mitgliedschaft vor. **Aus der Schnittstelle** mit Schloss bleibt geschützt. Die vollständige Liste bietet Suche und Herkunftsfilter; **Änderungen anzeigen** macht auch ausgeblendete vorgemerkte Änderungen auffindbar und einzeln rückgängig.
+
+Gruppenänderungen gelten erst mit **Speichern** am Seitenende. Dabei speichert cordivo zuerst geänderte Personenfelder, danach die Gruppen. Bei **Teilweise gespeichert** sind Personenfelder bereits übernommen, Gruppenänderungen aber noch offen. Prüfen und speichern Sie diese erneut; **Verwerfen** setzt bereits gespeicherte Felder nicht zurück. Beachten Sie die [Folgen für Berechtigungen und deren Zwischenspeicher]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#speichern-und-gleichzeitige-änderungen" >}}).
+
+## Anmeldungen verwalten
+
+Unter **Anmeldungen** verwalten Sie die Zugangsmittel der geöffneten Person. Für aktive interne Personen benötigen Sie **Darf Personen editieren (intern)** (63), für aktive externe Personen **Darf Personen editieren (extern)** (64). Das gilt auch für Ihre eigene Person im **Profil**. **Darf Personen sehen** allein genügt nicht. Anmeldungen inaktiver Personen, der Personenvorlage und des Systemkontos bleiben unveränderbar.
+
+Wer sich selbst über das Formular registriert hat, kann im eigenen aktiven Profil die eigene manuelle Anmeldung **Benutzername und Passwort** bearbeiten. Diese Ausnahme erlaubt weder weitere Anmeldungen hinzuzufügen oder zu entfernen noch eine Passwort-Mail auszulösen.
+
+### Eine Anmeldung hinzufügen oder ändern
+
+1. Wählen Sie **Anmeldung hinzufügen** und die angebotene Art: **Benutzername und Passwort**, **Windows-Konto**, **Externes Konto**, **PIN** oder **QR-Code**. PIN wird nur angeboten, wenn die Installation die PIN-Anmeldung erlaubt; pro Person sind höchstens eine PIN und ein QR-Code vorgesehen.
+2. Erfassen Sie bei einer Passwortanmeldung den Benutzernamen und zweimal dasselbe Passwort. Beim Bearbeiten lässt **Neues Passwort (optional)** das bisherige Passwort bestehen, wenn Sie es leer lassen. Die Passwortregeln der Installation und bereits verwendete Namen werden geprüft.
+3. Bei einem Windows- oder externen Konto tragen Sie die Kontobezeichnung ein. Dies ordnet ein vorhandenes Konto zu; es legt kein Konto beim Anbieter an.
+4. Prüfen Sie die Angaben und bestätigen Sie die Dialogaktion. Sie speichert die Anmeldung sofort, unabhängig von **Speichern** am Seitenende.
+
+**Neue PIN erzeugen** und **Neuen QR-Code erzeugen** ersetzen das bisherige Zugangsmittel nach Bestätigung. Die neue sechsstellige PIN wird nur einmal angezeigt: Notieren beziehungsweise übermitteln Sie sie sicher, bevor Sie **Ich habe sie notiert** wählen. Einen vorhandenen bearbeitbaren QR-Code öffnen Sie mit **QR-Code anzeigen** erneut. Behandeln Sie ihn wie ein Passwort: Wer den Code sieht, kann sich damit anmelden. Geben Sie PIN oder QR-Code nicht in Tickets oder Screenshots weiter.
+
+### Einen Link zum Festlegen des Passworts senden
+
+Öffnen Sie **… → Link zum Festlegen des Passworts senden** an der gewünschten Passwortanmeldung. Prüfen Sie Anmeldung und die angezeigte **gespeicherte E-Mail-Adresse** und bestätigen Sie **Senden**. Ein offener E-Mail-Entwurf der Personenseite wird nicht verwendet. Das bisherige Passwort bleibt bis zur Neufestlegung gültig.
+
+Eine fehlende E-Mail-Adresse, ein mehrdeutiger Benutzername oder eine fehlende passende Benachrichtigungsvorlage **Passwort vergessen** kann den Versand verhindern. Wird inzwischen eine andere Adresse oder Kontobezeichnung angezeigt, prüfen und bestätigen Sie erneut bewusst. Eine ausgelöste Mail ist keine Zustellbestätigung.
+
+### Eine Anmeldung entfernen
+
+Prüfen Sie bei **… → Entfernen** die verbleibenden Browseranmeldungen. Importierte und unbekannte Anmeldearten bleiben unveränderbar. Die letzte aktuell nutzbare Browseranmeldung und die letzte Anmeldung mit Administrationszugang sind geschützt. PIN und QR-Code ersetzen keine Browseranmeldung. Auch das Umbenennen eines letzten entsprechenden Windows- oder externen Kontos kann gesperrt sein; fügen Sie zuerst eine weitere passende Anmeldung hinzu.
+
+{{% alert title="Zugangsmittel ändern sich sofort" color="warning" %}}
+Bestätigte Änderungen, Erneuern und Entfernen gelten sofort. **Verwerfen** der Personenseite nimmt sie nicht zurück. Prüfen Sie bei einer Fehlermeldung oder gleichzeitig geänderten Anmeldung den neu geladenen Stand, bevor Sie erneut bestätigen.
+{{% /alert %}}
 
 ## Deaktivieren und wieder aktivieren
 
@@ -183,4 +228,4 @@ Zum Wiederaktivieren öffnen Sie die Person über die Ansicht **Inaktive** und w
 - **Diese Änderung darfst du nicht speichern:** Prüfen Sie, ob die erforderlichen Rechte weiterhin bestehen und ob die Person inzwischen deaktiviert wurde.
 - **Keine Verbindung:** Prüfen Sie die Verbindung und den gespeicherten Personenstand, bevor Sie den Vorgang wiederholen. Ein fehlgeschlagener Hinweis ist kein Beleg, dass noch nichts gespeichert wurde.
 
-Gruppenmitgliedschaften verwalten Sie mit dem Gruppenverwaltungsrecht unter [**Einstellungen → Gruppen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#mitglieder-hinzufügen-und-entfernen" >}}). Ein sichtbarer Gruppenname im Profil ist keine Bearbeitungsfunktion. Für Logins, Passwort, PIN, Türzugang, Stellvertretungen, Rollenzuordnungen und weitere hier nicht angebotene Personenfunktionen verwenden Sie die klassische ROOMS-Oberfläche.
+Gruppenmitgliedschaften verwalten Sie auch unter [**Einstellungen → Gruppen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#mitglieder-hinzufügen-und-entfernen" >}}). Ein sichtbarer Gruppenname im eigenen Profil ist keine Bearbeitungsfunktion. Für Türzugang, Stellvertretungen, Rollenzuordnungen und weitere hier nicht angebotene Personenfunktionen verwenden Sie die klassische ROOMS-Oberfläche.

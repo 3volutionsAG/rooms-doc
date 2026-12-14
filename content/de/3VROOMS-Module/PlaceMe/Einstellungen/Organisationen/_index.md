@@ -2,7 +2,7 @@
 title: "Organisationen in cordivo verwalten"
 linkTitle: "Organisationen"
 weight: 3
-description: 'Organisationen finden und anlegen, Angaben und Adressen speichern, Personen ansehen sowie Kosten, Rabatte und das Löschen prüfen'
+description: 'Organisationen pflegen, Personen zuordnen und Zugehörigkeiten beenden sowie Kosten, Rabatte und das Löschen prüfen'
 ---
 
 Organisationen sind Firmen, Ämter und Abteilungen, denen Personen zugeordnet sind. Sie beeinflussen unter anderem die Einstufung als intern oder extern, Preise, Rabatte und die Kostenträgerauswahl. Organisationen sind von [Gruppen für Berechtigungen und Buchungsgrenzen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md" >}}) zu unterscheiden.
@@ -16,7 +16,7 @@ Sie benötigen Zugang zu **Einstellungen** (globales Recht 105) und mindestens e
 | --- | --- |
 | **Interne Organisationen verwalten** (3) | Interne Organisationen finden, anlegen, ändern und nach Prüfung löschen. |
 | **Externe Organisationen verwalten** (22) | Entsprechende Verwaltung externer Organisationen. |
-| Zusätzlich **Personen zuordnen** (65) | Den Abschnitt **Personen** mit den Zugehörigkeitszeiträumen lesen. Zuordnungen ändern Sie auf der Personenseite mit den dort erforderlichen Rechten. |
+| Zusätzlich **Personen zuordnen** (65) | Zugehörigkeitszeiträume lesen und für die erlaubte Organisationsart Personen zuordnen, Zeiträume ändern, laufende Zugehörigkeiten beenden und geplante zurücknehmen. |
 | Zusätzlich **Rabatte von Organisationen** (114) | Den Abschnitt **Rabatte** lesen und bearbeiten. |
 {{< /bootstrap-table >}}
 
@@ -65,11 +65,36 @@ Unter **Adressen** verwenden Sie **Adresse hinzufügen** oder bearbeiten eine vo
 
 Die erste hinzugefügte Adresse wird zur **Standardadresse**. Wenn Sie mehrere Adressen bearbeiten, muss eine Standardadresse gewählt sein. Mit **Als Standard festlegen** wechseln Sie die Auswahl. Entfernen Sie die Standardadresse, wird die erste verbleibende Adresse bereits im Entwurf als Standard markiert. Prüfen Sie diese Auswahl vor **Speichern**.
 
-## Personen und Buchungen ansehen
+## Personen und Zugehörigkeiten verwalten
 
-Mit Recht **Personen zuordnen** (65) zeigt **Personen** die früheren, aktuellen und künftigen Zugehörigkeitszeiträume. Eine Person kann deshalb in mehreren Zeilen erscheinen. **Aktuelle zuerst** ist die Vorgabe; die Sortierung nach einer Spalte ordnet die Zeiträume über alle Seiten hinweg.
+Mit Recht **Personen zuordnen** (65) zeigt **Personen** zunächst bis zu drei aktuelle Einträge. Suchen Sie nach Name oder E-Mail und wählen Sie bei Bedarf unter **Zeitraum** **Aktuell**, **Früher**, **Künftig** oder **Alle**. **Alle … anzeigen** öffnet die vollständige Liste mit Sortierung und weiteren Seiten. Auch ohne aktuelle Personen bleiben andere Zeiträume erreichbar. **Aktuell** zählt Personen einmal, andere Zeitraumauswahlen zählen Zugehörigkeitszeiträume. Eine Person kann deshalb mehrere Zeilen haben.
 
-Die Tabelle dient zum Lesen. Ändern Sie die Zuordnung unter **Organisation** auf der [Personenseite]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md" >}}). Personenlinks und der Link zur gefilterten Personenliste stehen nur mit dem Zugang zur Personenverwaltung zur Verfügung. Die Anzeige einer Zugehörigkeit erteilt keine zusätzlichen Personenänderungsrechte.
+Für Änderungen benötigen Sie Recht **65** und das Verwaltungsrecht für die betreffende Organisationsart (**3** intern beziehungsweise **22** extern). Beim Wechsel sind auch die Rechte für die verlassene Organisation erforderlich. Ein zusätzliches Personenänderungsrecht ist für diese Zugehörigkeitsaktionen nicht erforderlich. Personenlinks und der Link zur gefilterten Personenliste benötigen dagegen den Zugang zur Personenverwaltung.
+
+### Vorhandene oder neue Personen zuordnen
+
+1. Wählen Sie **Personen hinzufügen**. Prüfen Sie **Gültig ab** und **Endet am**. Ohne Beginn gilt die neue Zuordnung ab sofort, ohne Ende unbefristet. Am unter **Endet am** gewählten Tag gehört die Person bereits nicht mehr dazu; die Datumswahl richtet sich nach Ihrer Profilzeitzone.
+2. Suchen Sie vorhandene Personen nach Name oder E-Mail und wählen Sie die gewünschten Einträge. Die Auswahl bleibt über mehrere Suchanfragen erhalten; **Prüfen** zeigt die ausgewählten Personen. Gesperrte Einträge nennen den Grund.
+3. Prüfen Sie Organisation und Zeitraum und wählen Sie **… Personen zuordnen**. Das speichert die Zuordnungen unmittelbar, unabhängig vom offenen Organisationsentwurf.
+4. Falls eine andere Zugehörigkeit enden müsste, prüfen Sie **Wechsel bestätigen**: welche Organisation wann verlassen wird, welche Personen nicht zugeordnet werden können und wer ohne Wechsel hinzukommt. Erst **Wechsel bestätigen** speichert die angebotenen Zuordnungen; abgewiesene Personen bleiben ausgeschlossen.
+
+Mit zusätzlichem Recht **Darf Personen erstellen** (1) öffnet **Neue Person anlegen** einen Anlegedialog mit dieser Organisation und dem gewählten Zeitraum. **Anlegen** speichert die Person und ihre erste Zuordnung zusammen sofort. Andere bereits ausgewählte Personen warten weiterhin auf **… Personen zuordnen**. Das Abbrechen des Auswahldialogs entfernt eine so bereits angelegte Person nicht.
+
+### Einen Zeitraum ändern, beenden oder zurücknehmen
+
+Öffnen Sie **…** an der betroffenen Zugehörigkeit:
+
+- **Zeitraum ändern:** Prüfen Sie **Gültig ab** und **Endet am** und wählen Sie **Speichern** im Dialog. Das Ende muss nach dem Beginn liegen. Würde eine aktuelle Zugehörigkeit dadurch bereits jetzt wegfallen, verlangt **Speichern und beenden** eine zusätzliche Bestätigung.
+- **Zugehörigkeit beenden:** Beendet eine laufende Zugehörigkeit mit **Beenden** ab sofort. Der frühere Zeitraum bleibt sichtbar; die Person und andere Zugehörigkeiten werden nicht gelöscht.
+- **Geplante Zuordnung zurücknehmen:** Entfernt einen noch nicht begonnenen Zeitraum mit **Zurücknehmen** vollständig.
+
+Ein Wiedereintritt wird als neuer Zeitraum zugeordnet. Neue oder geänderte Zeiträume dürfen sich nicht mit anderen Zugehörigkeiten der Person überschneiden. Ein ausdrücklich bestätigter Wechsel kann eine frühere Zuordnung am Beginn der neuen beenden. **Aus der Schnittstelle** mit Schloss schützt importierte Zugehörigkeiten; diese ändern Sie im führenden System.
+
+{{% alert title="Zugehörigkeitsaktionen gelten sofort" color="warning" %}}
+Zuordnen, Wechseln und die bestätigten Aktionen im Zeilenmenü warten nicht auf **Speichern** am Seitenende. **Verwerfen** der Organisationsseite macht sie nicht rückgängig. Ein Wechsel kann interne/externe Einstufung, Tarife, Rabatte und Kostenstellenauswahl ändern; Telefon und Fax der bisherigen Zuordnung bleiben dort. Ohne aktuelle Organisation entscheidet **Personen ohne Organisation gelten als extern** (Parameter 165) über die Einstufung. Bestehende Buchungen werden durch die Zugehörigkeitsaktion nicht pauschal neu berechnet. Prüfen Sie die Folgen vor der Bestätigung.
+{{% /alert %}}
+
+Bei inzwischen geänderten Personendaten wird die Aktion abgewiesen und die Liste aktualisiert. Prüfen Sie den neuen Stand und wählen Sie die betroffenen Personen beziehungsweise Zeiträume erneut. Dieselben Zugehörigkeiten verwalten Sie mit den passenden Rechten auf der [administrativen Personenseite unter **Organisationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#organisationen-und-gruppen-auf-der-personenseite" >}}), nicht im eigenen Profil.
 
 **Auf einen Blick** zeigt unter anderem Art, aktuelle und ehemalige Personen sowie die Anzahl eigener Tarife. Der Buchungslink öffnet **Übersichten** mit laufenden und zukünftigen Hauptbuchungen der aktuell zugehörigen Personen, soweit Ihre Buchungsrechte reichen. Die Zahl ist keine vollständige Buchungshistorie der Organisation.
 
@@ -83,7 +108,7 @@ Unter **Kosten** bearbeiten Sie **Kostenstelle** und **Bezeichnung der Kostenste
 - Speichern Sie die Organisation, damit die geänderten Zuordnungen gelten. Der persönliche Standardkostenträger wird dadurch nicht automatisch gesetzt.
 
 {{% alert title="Entfernen kann die Auswahl erweitern" color="warning" %}}
-Die gewöhnliche Buchungsauswahl berücksichtigt organisationsgebundene Kostenträger anhand der Zuordnungen des Organisators und bietet zusätzlich gültige Kostenträger **ohne Organisation** an. Entfernen Sie die Organisationszuordnung, löschen Sie den Kostenträger nicht: Er kann danach auch Personen anderer Organisationen angeboten werden. Prüfen Sie die gewünschte Freigabe vor dem Speichern. Zusätzliche Rechte zum Buchen für andere können die Organisationseinschränkung ebenfalls aufheben; eine Zuordnung ist keine allgemeine Zugriffssperre.
+Die Buchungsauswahl in cordivo berücksichtigt organisationsgebundene Kostenträger anhand der **aktuell gültigen** Zuordnungen des Organisators und bietet zusätzlich gültige Kostenträger **ohne Organisation** an. Entfernen Sie die Organisationszuordnung, löschen Sie den Kostenträger nicht: Er kann danach auch Personen anderer Organisationen angeboten werden. Prüfen Sie die gewünschte Freigabe vor dem Speichern. Zusätzliche Rechte zum Buchen für andere können die Organisationseinschränkung ebenfalls aufheben; eine Zuordnung ist keine allgemeine Zugriffssperre.
 {{% /alert %}}
 
 ## Rabatte nach Zeitraum pflegen
