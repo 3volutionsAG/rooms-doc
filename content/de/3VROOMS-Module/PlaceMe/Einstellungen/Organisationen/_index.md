@@ -29,8 +29,8 @@ Die Liste, ihre Zähler, Suche und CSV-Ausgabe berücksichtigen nur die Organisa
 ### Finden, Ansichten und Export
 
 - Wählen Sie **Alle**, **Intern**, **Extern** oder **Nicht verifiziert**. Die Ansicht der jeweils nicht erlaubten Art fehlt. Ohne eigene Standardansicht beginnt die Liste mit **Alle**.
-- Suchen Sie nach Name oder Abteilung. Mit **+ Filter** schränken Sie die Auswahl beispielsweise nach Art, Verifizierung, Kostenstelle, Person oder Personenzahl ein. Der Personenfilter berücksichtigt aktuelle Zugehörigkeiten.
-- Die Tabelle zeigt **Name** mit einer vorhandenen Abteilung darunter, **Art**, **Personen**, **E-Mail**, **Kostenstelle** und **Verifiziert**. Auf dem Telefon erscheinen kompakte Zeilen. Die Personenzahl zählt aktuell zugehörige Personen einmal, nicht ihre einzelnen Zugehörigkeitszeiträume.
+- Suchen Sie nach Name, Abteilung, E-Mail, Kostenstelle oder deren Bezeichnung, Organisationsnummer oder externer ID. Mit **+ Filter** schränken Sie die Auswahl beispielsweise nach Art, Verifizierung, **Kostenstelle**, **Bezeichnung der Kostenstelle**, **Organisationsnummer**, **Externe ID**, Person oder Personenzahl ein. Der Personenfilter berücksichtigt aktuelle Zugehörigkeiten.
+- Die Tabelle zeigt **Organisation** mit einer vorhandenen Abteilung darunter, **Art**, **Personen**, **E-Mail**, **Kostenstelle**, **Bezeichnung der Kostenstelle** und **Status**. Kostenstellencode und Bezeichnung sind getrennte Spalten. Auf dem Telefon erscheinen kompakte Zeilen. Die Personenzahl zählt aktuell zugehörige Personen einmal, nicht ihre einzelnen Zugehörigkeitszeiträume.
 - Nutzen Sie die [Ansichten und Spaltenauswahl]({{< relref "3VROOMS-Module/PlaceMe/_index.md#ansichten-speichern-und-teilen" >}}), um die Auswahl wiederzuverwenden. **Aktualisieren** liest die Liste und ihre Zähler neu.
 - **CSV exportieren** exportiert die passenden Treffer mit den gewählten Spalten und der Sortierung, nicht nur die sichtbare Seite. Bewahren Sie den Export gemäss den Datenschutzvorgaben Ihrer Organisation auf.
 

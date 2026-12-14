@@ -27,8 +27,10 @@ Für **Einstellungen → Personen** benötigen Sie **Darf Sektion 'Einstellungen
 | **Darf Personen sehen** (88) | Personen auflisten und ihre sichtbaren Angaben lesen. |
 | **Darf Personen editieren (intern)** (63) | Aktive interne Personen bearbeiten; erlaubt auch das Lesen der Personenliste. |
 | **Darf Personen editieren (extern)** (64) | Aktive externe Personen bearbeiten; erlaubt auch das Lesen der Personenliste. |
-| **Darf Personen erstellen** (1) | Neue Personen anlegen, inaktive Personen bearbeiten sowie Personen deaktivieren und aktivieren; erlaubt auch das Lesen der Personenliste. Zum Bearbeiten einer aktiven anderen Person ist weiterhin das passende interne oder externe Änderungsrecht nötig. |
+| **Darf Personen erstellen** (1) | Neue Personen anlegen, inaktive Personen bearbeiten sowie Personen deaktivieren und aktivieren; erlaubt auch das Lesen der Personenliste. Zum Bearbeiten einer aktiven Person ist in der Personenverwaltung weiterhin das passende interne oder externe Änderungsrecht nötig. |
 {{< /bootstrap-table >}}
+
+Unter **Einstellungen → Personen** gelten diese Verwaltungsrechte auch für Ihre eigene Person. Das Öffnen Ihres eigenen Datensatzes gibt dort keine zusätzlichen Änderungsmöglichkeiten. Für Ihre selbst bearbeitbaren persönlichen Angaben verwenden Sie **Profil**, wenn Ihnen das passende Verwaltungsrecht fehlt.
 
 Für die Zuordnung einer Organisation und den Standardkostenträger gelten zusätzliche Rechte: **Darf Firmen mit Personen verwalten** (65) beziehungsweise **Darf Kostenträger anpassen** (82). Auch die Verwaltungsrechte für interne und externe Firmen können eine Organisationszuordnung erlauben; die ausgewählte Organisation wird beim Speichern geprüft. Die Administration vergibt die Rechte unter [Rollen und Rechte]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/RechteVerwalten/_index.md" >}}).
 
@@ -42,6 +44,8 @@ Die Stammdaten einer Firma oder Abteilung pflegen Sie unter [**Menschen → Orga
 4. Öffnen Sie die Person über ihren Namen oder ihre Zeile. Über **Personen** oberhalb der geöffneten Seite kehren Sie zur Liste mit derselben Ansicht, denselben Filtern, derselben Suche und Seite zurück.
 
 Am Computer zeigt die Tabelle zunächst **Name**, **Organisation**, **E-Mail**, **Telefon** und **Status**. Über die Spaltenauswahl ergänzen und ordnen Sie weitere Angaben. **Name** zeigt **Vorname Nachname** und sortiert nach diesem angezeigten Namen. Die Personenauswahl in anderen Formularen behält dagegen ihre Sortierung nach Nachname. Auf dem Telefon zeigt die Liste kompakte Zeilen mit Name und Organisation; inaktive Personen sind gekennzeichnet.
+
+**Organisation** nennt in der Liste und im CSV-Export alle aktuellen Organisationen einer Person, getrennt durch **·**. Frühere oder erst künftige Zugehörigkeiten gehören nicht zu dieser Anzeige. Die Überschrift der geöffneten Personenseite und ihr Organisationsfeld beziehen sich dagegen auf die erste aktuelle Organisation; die vollständigen Zugehörigkeitszeiträume lesen Sie auf der jeweiligen Organisationsseite.
 
 Die Liste verwendet das [Ansichtskonzept von cordivo]({{< relref "3VROOMS-Module/PlaceMe/_index.md#ansichten-speichern-und-teilen" >}}). Eigene Personenansichten sind von Buchungsansichten getrennt. Speichern Sie eine angepasste Auswahl als eigene Ansicht, wenn Sie sie wiederverwenden möchten.
 
@@ -116,17 +120,17 @@ Zum Ändern benötigen Sie dasselbe Personenänderungsrecht wie für **Abgleich*
 
 Bei Microsoft 365 bezieht sich die Verbindungskarte auf den gespeicherten Abgleich, nicht auf eine noch ungespeicherte Auswahl. Verlangt Ihre Organisation eine persönliche Freigabe, speichern Sie zuerst alle offenen Änderungen und warten Sie, bis der Speichervorgang abgeschlossen ist. Ist die persönliche Verbindung noch nicht hergestellt, erscheint **Verbinden** erst, wenn keine Änderung offen ist und kein Speichervorgang läuft; bis dahin fordert die Karte zum Speichern auf. Wählen Sie anschliessend im eigenen Profil **Verbinden** und schliessen Sie die Anmeldung beziehungsweise Freigabe bei Microsoft ab. Die Aktion führt aus cordivo zu Microsoft.
 
-**Trennen** beendet diese persönliche Verbindung unmittelbar; dafür müssen Sie nicht erst **Speichern** wählen. Ohne Verbindung fehlt der benötigte Kalenderzugriff. Trennen Sie nur bewusst und prüfen Sie danach den Verbindungsstand.
+**Trennen** steht nur im eigenen **Profil** zur Verfügung, nicht auf einer über **Einstellungen → Personen** geöffneten Personenseite, auch wenn Sie dort Ihre eigene Person verwalten. Die Aktion beendet diese persönliche Verbindung unmittelbar; dafür müssen Sie nicht erst **Speichern** wählen. Ohne Verbindung fehlt der benötigte Kalenderzugriff. Trennen Sie nur bewusst und prüfen Sie danach den Verbindungsstand.
 
 Verwaltet die Organisation den Zugriff zentral, steht die persönliche Verbindungsaktion nicht zur Verfügung. Bei **Nicht mit Microsoft 365 verbunden** prüft die berechtigte Administration, ob die Microsoft-365-Freigabe das betroffene Postfach einschliesst. Ohne die entsprechenden Berechtigungen wenden Sie sich an die Administration. Die Karte ist kein Nachweis, dass jede einzelne Buchung bereits erfolgreich abgeglichen wurde; prüfen Sie dafür den [Abgleichstand der Buchung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#kalender-abgleich-prüfen-und-anstossen" >}}).
 
 #### Abgleich testen
 
-Mit **Abgleich testen** prüfen Sie den gespeicherten Outlook-Abgleich einer Person. Erforderlich ist das Personenänderungsrecht für **Abgleich**. Der Test erscheint bei vollständig ausgefüllter gespeicherter Konfiguration: E-Mail-Adresse und Abgleichmodus sowie bei EWS die passende Exchange-Adresse. Eine ausgefüllte Konfiguration allein beweist noch keinen Kalenderzugriff.
+Mit **Abgleich testen** prüfen Sie unter **Einstellungen → Personen** den gespeicherten Outlook-Abgleich einer Person, auch der eigenen. Im eigenen **Profil** steht der Test nicht zur Verfügung. Erforderlich ist das Personenänderungsrecht für **Abgleich** und der Zugang zur Personenverwaltung. Der Test erscheint bei vollständig ausgefüllter gespeicherter Konfiguration: E-Mail-Adresse und Abgleichmodus sowie bei EWS die passende Exchange-Adresse. Eine ausgefüllte Konfiguration allein beweist noch keinen Kalenderzugriff.
 
 Der Test schreibt tatsächlich in den Outlook-Kalender der Person: Er legt einen Eintrag **TEST** zehn Jahre in der Zukunft an, ändert ihn und versucht, ihn wieder zu löschen. Ändern Sie während des Tests weder E-Mail-Adresse noch Abgleichmodus oder Exchange-Adresse.
 
-1. Öffnen Sie die Person beziehungsweise Ihr **Profil** und gehen Sie zu **Kalender und Outlook**.
+1. Öffnen Sie unter **Einstellungen → Personen** die gewünschte Person und gehen Sie zu **Kalender und Outlook**.
 2. Speichern Sie Änderungen an E-Mail-Adresse, **Abgleich** oder Exchange-Adresse und warten Sie auf den Abschluss. Bei solchen offenen Änderungen ist der Teststart gesperrt; **Speichere zuerst. Der Test prüft den gespeicherten Abgleich.** erklärt den Grund.
 3. Wählen Sie **Abgleich testen**. Die Aktion startet den Test sofort, ohne einen weiteren Klick auf **Speichern**. Während **Test läuft** können Sie keinen zweiten Test starten. Sie können die Seite verlassen und später zurückkehren; speichern Sie andere offene Formulareingaben vorher separat.
 4. Prüfen Sie das Ergebnis und alle fünf Schritte: **Einstellungen prüfen**, **Testeintrag anlegen**, **Testeintrag ändern**, **Auf die Rückmeldung von Exchange warten** und **Testeintrag löschen**. Die Prüfung kann mehrere Minuten dauern.

@@ -112,6 +112,12 @@ Unter **Automationen** sehen Sie die einzelnen Zustände. Die Zahl am Navigation
 - **Fehler** kann nach zwei Fehlläufen nacheinander, bei einem länger als eine Stunde bestehenden einzelnen Fehllauf, bei ausgebliebenen Läufen oder gestörtem Zeitplan erscheinen. Ein alter Erfolg hebt den aktuellen Fehler nicht auf.
 - Beachten Sie auch **Pausiert**, eine unvollständige Exportdatei, eine getrennte Verbindung und **Trennung ausstehend**. Diese Zustände sind keine Zustellbestätigung.
 
+### Verlauf eingrenzen
+
+Der Verlauf von Verbindungen, Automationen und Exportdateien beginnt mit **Letzte 7 Tage**. Das gilt auch für die kurze Verlaufsvorschau an einer Automation oder Exportdatei. **In diesem Zeitraum gibt es keine Einträge.** bedeutet deshalb nicht, dass noch nie etwas geschehen ist.
+
+Öffnen Sie für ältere Einträge den **Verlauf** beziehungsweise **Ganzer Verlauf**. Auch **Ganzer Verlauf** beginnt mit den letzten sieben Tagen. Wählen Sie **Letzte 30 Tage**, **Letzte 90 Tage** oder **Alle Einträge** und bei Bedarf **Alle**, **Fehler** oder **Änderungen**. **Alle Einträge** umfasst nur die noch aufbewahrten Einträge. Bei vielen Treffern blättern Sie im Verlauf weiter. Die Auswahl bleibt auch bei leerem Zeitraum erreichbar.
+
 ### Fehlgeschlagene oder unklare Zustellung
 
 Eine vorbereitete Datei bleibt nach einem fehlgeschlagenen Versand erhalten. Der nächste zulässige Lauf verwendet **dieselbe Datei mit demselben Namen**; neue Buchungen kommen erst in eine nachfolgende Datei. Änderungen an Spalten oder Format verändern die vorbereitete Datei nicht.
