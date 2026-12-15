@@ -62,6 +62,12 @@ Im Feld **Typ** heissen die Auswahlwerte `Saferpay`, `Invoice` (Rechnung) und `C
 Führen Sie **Test** und **Produktion** getrennt (eigene Zugangsdaten/URLs), damit Testzahlungen nicht versehentlich im Produktivsystem landen.
 {{% /alert %}}
 
+## Anbieter mit Zahlungsverbindung ändern
+
+Für einen Zahlungsanbieter mit Zahlungsverbindung gilt eine zusätzliche Schutzregel: Sobald Zahlungen auf diesen Anbieter verweisen, lassen sich **Typ** und die Vorauszahlungseinstellung **Im Voraus bezahlt** nicht ändern. Die bestehende Zahlungsverbindung bleibt für die Erstattung massgebend. Das gilt auch, wenn die Anbieterart bereits früher geändert wurde, aber die Verbindung noch zugeordnet ist. Eine reine Namensänderung ist möglich.
+
+Diese Sperre gilt nicht pauschal für jeden Rechnungs- oder Kostenstellenanbieter. Beachten Sie den beim Speichern angezeigten Grund. Entfernen oder ersetzen Sie die Verbindung nicht, um die Sperre zu umgehen. Klären Sie offene Zahlungen und Erstattungen unter [Integrationen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md#zahlungsverbindung-und-erstattungen-prüfen" >}}) und stimmen Sie den Wechsel mit der zuständigen Administration ab. Der dort verfügbare **Zahlungsanbieter (Simulator)** ist kein echter Zahlungsdienst.
+
 ## Saferpay einrichten
 
 Für Saferpay benötigen Sie typischerweise **URL**, **Benutzername**, **Passwort** und eine **Konfiguration**.

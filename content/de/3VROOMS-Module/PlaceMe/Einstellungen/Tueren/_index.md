@@ -5,7 +5,7 @@ weight: 35
 description: 'Türzuordnung, Regeln, Pausieren und Rückmeldungen beim Check-in mit dem Türsystem-Simulator'
 ---
 
-Eine Türzuordnung legt fest, welche Türen zu einem Raum gehören und über welche Verbindung sie angesprochen werden. Eine Regel unter **Einstellungen → Buchungen → Türen** bestimmt, bei welchem Check-in cordivo diese Türen öffnet. Ohne passende Regel öffnet cordivo keine Tür.
+Diese Anleitung beschreibt regelgesteuerte Türanfragen über eine Verbindung in cordivo. Eine Türzuordnung legt fest, welche Türen zu einem Raum gehören und über welche Verbindung sie angesprochen werden. Eine Regel unter **Einstellungen → Buchungen → Türen** bestimmt, bei welchem Check-in cordivo diese Türen öffnet. Ohne passende Regel öffnet dieser Ablauf keine Tür.
 
 {{% alert title="Der Simulator öffnet keine echten Türen" color="warning" %}}
 Der verfügbare Connector **Türsystem (Simulator)** dient zum Prüfen der Zuordnung, Regeln und Rückmeldungen. Auch eine Meldung wie **Eingecheckt. Haupteingang ist offen.** bestätigt beim Simulator keine physische Türöffnung. Er ersetzt keine Zutrittslösung.
@@ -18,7 +18,7 @@ Der verfügbare Connector **Türsystem (Simulator)** dient zum Prüfen der Zuord
 - Eine Verbindung zum **Türsystem (Simulator)** unter [**Einstellungen → Integrationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md" >}}).
 - Eine Raumbuchung, deren [Check-in-Voraussetzungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#einchecken" >}}) erfüllt sind. Eine Türregel erweitert keine Check-in-Berechtigung.
 
-Steuert die klassische ROOMS-Anbindung die Türen der Installation, fehlt die Türzuordnung in cordivo. Verwenden Sie für den Check-in in dieser Installation die klassische Oberfläche.
+Verwendet Ihre Installation eine eigene Türsteuerung, fehlt die hier beschriebene Türzuordnung in cordivo. Für diese Anbindung gelten die installationsspezifischen Einrichtungs- und Betriebsanweisungen Ihrer ROOMS-Betreuung, nicht die folgenden Simulator-Schritte. Lehnt cordivo den Check-in wegen der Anbindung ab, lassen Sie die Voraussetzungen prüfen; wechseln Sie nicht zur Umgehung der Meldung in eine andere Oberfläche.
 
 ## Türen zuordnen
 
@@ -44,11 +44,11 @@ Die gemeinsame Leiste speichert zuerst die übrigen Ressourcendaten und danach d
 3. Warten Sie auf **Gespeichert**, aktivieren Sie die geprüfte Regel und warten Sie erneut auf den Speicherabschluss. Die Regeln speichern automatisch; siehe [Regeln sicher einrichten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Buchungsregeln/_index.md#regeln-sicher-einrichten" >}}).
 4. Prüfen Sie mit einer abgestimmten Buchung passende und nicht passende Fälle. Kontrollieren Sie die Check-in-Rückmeldung und den **Verlauf** der Verbindung unter **Integrationen**.
 
-Mehrere passende Regeln lösen beim selben Check-in keine mehrfachen Türanfragen aus. Kann cordivo eine Türregel nicht zuverlässig auswerten, öffnet es die Türen nicht. Eine Regel öffnet keine Türen rückwirkend für bereits eingecheckte Buchungen und gewährt keinen zeitgesteuerten Zutritt vor Buchungsbeginn.
+Mehrere passende Regeln lösen beim selben Check-in keine mehrfachen Türanfragen aus. Kann cordivo eine Türregel nicht zuverlässig auswerten, öffnet es die Türen nicht. Im **Verlauf** der zugeordneten Verbindung nennt der Eintrag die betroffenen Regeln; prüfen Sie dort die Ursache und korrigieren Sie die Regel, bevor Sie weitere Check-ins darauf stützen. Eine Regel öffnet keine Türen rückwirkend für bereits eingecheckte Buchungen und gewährt keinen zeitgesteuerten Zutritt vor Buchungsbeginn.
 
 ## Rückmeldung beim Check-in verstehen
 
-Die Türanfrage erfolgt erst nach dem Speichern des Check-ins. Der Check-in bleibt auch bei einem Türproblem gespeichert. Ohne passende Regel oder ohne zugeordnete Türen erscheint die gewöhnliche Check-in-Bestätigung ohne Türmeldung.
+Die Türanfrage erfolgt erst nach dem Speichern des Check-ins. Der Check-in bleibt auch bei einem Türproblem gespeichert. Im hier beschriebenen regelgesteuerten Ablauf erscheint ohne passende Regel oder ohne zugeordnete Türen die gewöhnliche Check-in-Bestätigung ohne Türmeldung.
 
 {{< bootstrap-table "table table-striped" >}}
 | Rückmeldung | Bedeutung und nächster Schritt |
