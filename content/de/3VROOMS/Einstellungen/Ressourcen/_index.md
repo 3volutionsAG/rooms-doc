@@ -137,9 +137,9 @@ Legen Sie für die ausgewählte Ressource spezifische Daten fest, indem Sie im R
 {{< bootstrap-table "table table-striped" >}}
 | Feld                                 | Funktion                                                                                                   |
 | ------------------------------------ |----------------------------------------------------------------------------------------------------------- |
-| Workflow                             | Über Drop-Down wählen Sie den definierten [Workflow](/3vrooms/einstellungen/basisdatenfuerressourcen/workflows/) aus. |
+| Workflow | Schreibgeschützt; den zugewiesenen Ablauf ändern und seine Schritte prüfen Sie [in cordivo unter **Ablauf**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#ablauf-wählen-und-prüfen" >}}). Die Definition des Workflows selbst bleibt in der klassischen Workflowverwaltung. |
 | Plan Label                           | Gewünschtes Plan Label eintragen |
-| Reminder für provisorische Buchungen | Verschickt einen zusätzlichen Reminder auf allen provisorischen Buchungen auf dieser Ressource in Minuten vorher (sofern Wert > 0 ist) Standardwert = leer. Die Notifikation wird an dieselbe Benutzergruppe verschickt, welche bereits beim Statuswechsel (in Status _prov. Buchung_) informiert wurde. Diese muss also vorgängig als [Workflow](/3vrooms/einstellungen/basisdatenfuerressourcen/workflows/) konfiguriert werden. Über die Pfeiltasten (oben/unten) die gewünschte Minutenanzahl auswählen. |
+| Verfall und Erinnerungen | Schreibgeschützte Minutenwerte; ändern Sie diese [in cordivo unter **Ablauf → Erinnern und verfallen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#erinnerungen-und-verfall-einstellen" >}}). Bei anderen Ressourcenarten steht nur die Erinnerung für provisorische Buchungen zur Verfügung. |
 | Equipment Equipmenttyp | Schreibgeschützte Ausstattungszuordnung; in cordivo unter **Ausstattung** ändern. Nicht mit dem Register **Fixes Equipment** verwechseln. |
 | Telefonnummer | Schreibgeschützt; auf der Ressourcenseite in cordivo ändern. |
 | Alarmierung in Status                | Erscheint nur bei Ressourcenart _Raum_. Dropdown zeigt alle erfassten Status (unabhängig vom Status der Ressource). Es muss der Status erfasst werden, bei welchem das Alarmierungspopup angezeigt werden soll (siehe UC xxx ) in Kombination mit dem _Dauer nach Statuswechsel_. |
@@ -178,16 +178,7 @@ Für das Türschild wählen Sie den Konfigurationsbenutzer aus und aktivieren da
 
 ### Fixes Equipment der Ressource bearbeiten
 
-Wenn Sie die Ressourcenart _Raum_ bearbeiten, können Sie diesem fixes Equipment zuordnen.
-
-
-Um einem bestehenden Raum weiteres fixes Equipment zuzuordnen, klicken Sie auf **Equipment hinzufügen**. Wählen Sie ein oder mehrere Equipments über die Checkboxen aus.
-
-{{< imgproc Ressourcen_fixes_Equipment_hinzufügen Resize "960x" >}}
-Fixes Equipment zuordnen und hinzufügen
-{{< /imgproc >}}
-
-Speichern Sie Ihre Auswahl über den Button _Speichern_. Die Liste aktualisiert sich automatisch und Sie sehen das hinzugefügte Equipment.
+Das Register zeigt bestehende Gerätezuordnungen schreibgeschützt. Verwenden Sie **In Cordivo öffnen** und dort [**Fixes Equipment**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#fixes-equipment-zuordnen-oder-lösen" >}}), um bestehende Geräte hinzuzufügen oder zu lösen. Beachten Sie die dort beschriebenen Rechte und Folgen für Berechtigungen, Preise und geplante Buchungen. Die klassische **Equipment Schnellerfassung** für neue Geräte mit Kopien bleibt davon getrennt.
 
 
 #### Equipment Schnellerfassung
@@ -214,6 +205,6 @@ Mehr Information über die Bestuhlung finden Sie hier: [Bestuhlung](/3vrooms/ein
 
 ### Virtuelle Räume der Ressource bearbeiten
 
-Im Kapitel virtuelle Räume werden diese genauer beschreiben.
+Das Register **Virtuelle Räume** zeigt bestehende Teilraumzuordnungen schreibgeschützt. Hinzufügen und Entfernen erfolgt [in cordivo unter **Teilräume**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#teilräume-verwalten" >}}). Prüfen Sie vor dem Speichern die Folgen für bestehende Belegungen.
 
 [^1]: Die Priorisierung wird in den Daten der Ressource hinterlegt. Bei einer automatischen Vergabe der Ressourcen zu einer Buchung, wird die Ressource mit der obersten Priorisierung, beginnend mit 1, vergeben.

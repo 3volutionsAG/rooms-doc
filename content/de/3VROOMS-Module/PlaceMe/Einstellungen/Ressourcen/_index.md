@@ -37,7 +37,7 @@ Unter **Allgemein** und **Ort** bearbeiten Sie auch Telefon, Info-Link, Standort
 
 Das Feld **Standort** bietet auch neue, leere Standorte an, an denen Sie Ressourcen platzieren dürfen. Suchen Sie nach dem Standortnamen oder dem zugehörigen Pfad, etwa **Bern › OG 01**. Ein Recht nur an einer einzelnen Ressource berechtigt nicht zum Platzieren weiterer Ressourcen an deren Standort. Der gespeicherte Standort bleibt bei dieser Ressource dennoch angezeigt und auswählbar. Die Standortfilter der Buchungssuche bieten dagegen nur Standorte mit buchbaren Ressourcen an.
 
-Bei fixem Equipment und Teilräumen stammen Standort und Aktivstatus vom übergeordneten Raum. Die gesperrte Angabe verweist auf diesen Raum. Ein Standortwechsel des Raums nimmt seine untergeordneten Ressourcen mit und ersetzt geerbte Rechte durch die Vorgaben des Zielstandorts; eigene Rechte bleiben erhalten. Die Zeitregeln des neuen Standortzweigs werden wirksam, während ausdrücklich an der Ressource festgelegte Regeln und Ausnahmen an ihr bleiben. Fixes Equipment hat keine eigenen Zeitbeschränkungen. Prüfen Sie Zugang und Buchbarkeit vor dem Speichern.
+Bei fixem Equipment und Teilräumen stammen Standort und Aktivstatus vom übergeordneten Raum. Die gesperrte Angabe nennt alle zugehörigen Räume; mit dem passenden Bearbeitungsrecht können Sie diese öffnen. Gehört ein Teilraum zu mehreren Räumen, stimmen Sie Standortwechsel und Aktivierung für den ganzen Verbund ab: Der Teilraum folgt dem zuletzt geänderten übergeordneten Raum. Ein Standortwechsel des Raums nimmt seine untergeordneten Ressourcen mit und ersetzt geerbte Rechte durch die Vorgaben des Zielstandorts; eigene Rechte bleiben erhalten. Die Zeitregeln des neuen Standortzweigs werden wirksam, während ausdrücklich an der Ressource festgelegte Regeln und Ausnahmen an ihr bleiben. Fixes Equipment hat keine eigenen Zeitbeschränkungen. Prüfen Sie Zugang und Buchbarkeit vor dem Speichern.
 
 **Verwerfen** nimmt nur ungespeicherte Eingaben zurück. Beim Verlassen innerhalb von cordivo fragt die Seite bei offenen Änderungen nach; **Weiter bearbeiten** behält den Entwurf. Speichern Sie vor dem Neuladen oder Schliessen des Browsers und verlassen Sie sich nicht auf eine Wiederherstellung.
 
@@ -49,7 +49,7 @@ Für Türen gilt eine eigene Konfliktbehandlung; siehe [Türzuordnungen speicher
 
 ### Lange Ressourcenlisten öffnen
 
-Die eingebetteten Listen zeigen zunächst bis zu drei passende Einträge. Nutzen Sie bei längeren Listen die Suche und **Alle … anzeigen**; bei Sperrzeiten führt **Alle Sperrzeiten** zur vollständigen Liste. Beim Rückweg zur Ressource bleiben offene Eingaben erhalten. Auch in der vollständigen Liste übernimmt erst **Speichern** die Änderungen an Ausstattung, Fotos, Dokumenten, Bestuhlungen und eigenen Sperrzeiten. Berechtigungen haben dagegen eigene sofortige Bestätigungen; Türzuordnungen werden separat nach den Ressourcendaten gespeichert.
+Die eingebetteten Listen zeigen zunächst bis zu drei passende Einträge. Nutzen Sie bei längeren Listen die Suche und **Alle … anzeigen**; bei Sperrzeiten führt **Alle Sperrzeiten** zur vollständigen Liste. Beim Rückweg zur Ressource bleiben offene Eingaben erhalten. Auch in der vollständigen Liste übernimmt erst **Speichern** die Änderungen an Ausstattung, Fotos, Dokumenten, Bestuhlungen, eigenen Sperrzeiten, fixem Equipment und Teilräumen. **Neues Equipment → Anlegen** speichert dagegen das neue Gerät samt Zuordnung sofort. Berechtigungen haben ebenfalls eigene sofortige Bestätigungen; Türzuordnungen werden separat nach den Ressourcendaten gespeichert.
 
 ## Fotos und Dokumente pflegen
 
@@ -87,6 +87,78 @@ Speichern Sie die Änderungen ausdrücklich. Das Ausschalten von **Check-in verl
 **Sperrzeiten** sind in **Kommende** und **Vergangene** gegliedert. Mit **Zeiten verwalten** können Sie eigene Einträge über **Sperrzeit hinzufügen**, **Ändern** und **Entfernen** bearbeiten. Erfassen Sie Bezeichnung, Beginn und Ende. Bei einer Wiederholung betreffen **Ändern** und **Diesen Tag entfernen** nur dieses Vorkommen, nicht das ganze Muster. Feiertage und gemeinsame Regeln für mehrere Orte stehen mit Schloss und Begründung; der Link **Sperrzeiten** beziehungsweise **Feiertage** führt mit dem nötigen Zugang zur Regel unter [Zeiten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/_index.md" >}}). Dort ändern Sie auch Wiederholungsmuster und Gruppen-Ausnahmen. Bei fixem Equipment können keine neuen eigenen Sperrzeiten angelegt werden.
 
 Beide Bereiche gehören zum Entwurf der Ressource. Schliessen Sie Änderungen mit **Speichern** am Seitenende ab.
+
+## Ablauf wählen und prüfen
+
+Unter **Ablauf** wählen Sie einen vorhandenen Workflow. Die Vorschau zeigt die Schritte des gewählten Ablaufs, die Gruppen mit dem jeweiligen Statuswechselrecht und die Empfänger von Mitteilungen getrennt voneinander. Eine eingetragene Gruppe allein garantiert keinen Versand: Beachten Sie Hinweise auf fehlende Mailvorlagen. Lange Gruppenlisten lassen sich vollständig anzeigen.
+
+Die angezeigte Anzahl nennt die Ressourcen, die den Ablauf verwenden. Den Workflow selbst mit seinen Ereignissen pflegen Sie in der klassischen Oberfläche unter [Workflows]({{< relref "3VROOMS/Einstellungen/BasisdatenfuerRessourcen/Workflows/_index.md" >}}). **Genehmigungsregeln ansehen** führt bei passenden Regeln und dem nötigen Zugang zu den Genehmigungsregeln; es ändert den Ablauf nicht.
+
+1. Wählen Sie den vorgesehenen Ablauf und prüfen Sie dessen Schritte und Empfänger.
+2. Wählen Sie **Speichern**. Sind kommende oder auf Bestätigung wartende Buchungen betroffen, zeigt die Rückfrage deren Anzahl und die Folgen.
+3. Prüfen Sie die Rückfrage vor dem Bestätigen. Bestehende Buchungen behalten ihren Status; wartende Buchungen werden durch den Wechsel nicht automatisch bestätigt.
+4. Warten Sie auf **Gespeichert** und prüfen Sie offene Buchungen separat.
+
+Bei **Ablauf lässt sich noch nicht wechseln** könnten offene Buchungen im neuen Ablauf nicht mehr bestätigt werden. Lassen Sie diese mit den nötigen Buchungsrechten zuerst bestätigen oder annullieren, oder wählen Sie einen passenden Ablauf. **Buchungen ansehen** erscheint nur, wenn Sie die betroffenen Buchungen in der Liste sehen dürfen; die gefilterte Liste kann zusätzlich mitbelegte Buchungen eines zusammengelegten Raums enthalten. Fehlt der Link, wenden Sie sich an die zuständige Buchungsadministration.
+
+Die Prüfung erfolgt auch beim Speichern. Eine abgebrochene Rückfrage oder ein abgelehnter Wechsel lässt Ihre ungespeicherten Eingaben offen. Verlassen Sie sich bei gleichzeitig neu angelegten Buchungen nicht auf eine vollständig abgeschlossene Bestandsprüfung; prüfen Sie wartende Buchungen nach dem Wechsel nochmals.
+
+### Erinnerungen und Verfall einstellen
+
+Unter **Ablauf → Erinnern und verfallen** stellen Sie bei Räumen vier Zeiten ein. Andere Ressourcenarten bieten unter **Erinnern** nur **Provisorische Buchungen**.
+
+{{< bootstrap-table "table table-striped" >}}
+| Einstellung | Bedeutung |
+| --- | --- |
+| **Reservierung verfällt nach** | Gültigkeitsdauer ab dem Zeitpunkt der Reservierung, nicht ab Buchungsbeginn. |
+| **Reservierte Buchungen** | Zeitvorgabe für die Erinnerung an Personen vor Beginn einer reservierten Buchung. Deren persönliche Erinnerungseinstellung ist zusätzlich relevant. |
+| **Provisorische Buchungen** | Erinnerung vor Beginn an die beim gewählten Ablauf angezeigten Gruppen. Dabei zählt der Vorlauf mit. Nennt die Seite keine Empfängergruppe, löst ein Zeitwert allein keine Gruppenerinnerung aus. |
+| **Alle Buchungen** | Zeitvorgabe für die Erinnerung an Personen vor Buchungsbeginn. |
+{{< /bootstrap-table >}}
+
+Wählen Sie **Min.**, **Std.** oder **Tage** und erfassen Sie eine Dauer, die ganzen Minuten entspricht. Ein Einheitenwechsel erhält die Dauer. **Aus** schaltet nur die betreffende Zeit aus; die übrigen Zeiten bleiben unverändert. Schliessen Sie Änderungen mit **Speichern** ab. Die klassischen Angaben zeigen die entsprechenden Minuten schreibgeschützt.
+
+Für den Versand sind passende Notifikationsvorlagen erforderlich. Die Einstellungen der Ressource sind von [persönlichen Erinnerungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#mitteilungen" >}}) zu unterscheiden. Das Speichern der Ressource ist kein Versandtest und plant bereits vorgemerkte Erinnerungen nicht neu; **Aus** ist deshalb kein Rückruf schon vorgemerkter Nachrichten.
+
+## Fixes Equipment zuordnen oder lösen
+
+**Fixes Equipment** bezeichnet eigene Geräte-Ressourcen, die mit dem Raum gebucht werden, nicht die Gliederungsangaben unter **Ausstattung**. Zum Ändern benötigen Sie zusätzlich zu den Bearbeitungsrechten am Raum **Darf Ressourcetyp Equipment verwalten** (8). Ohne dieses Recht bleibt vorhandenes fixes Equipment lesbar. **Öffnen** steht nur mit Bearbeitungszugang zum jeweiligen Gerät zur Verfügung.
+
+1. Öffnen Sie am Raum **Fixes Equipment → Equipment hinzufügen**.
+2. Suchen und wählen Sie ein oder mehrere sichtbare Geräte am Standort des Raums oder an übergeordneten Standorten. Ein gesperrter Eintrag nennt den Grund, etwa eine feste Zuordnung zu einem anderen Raum, kommende Buchungen oder einen abweichenden Aktivstatus.
+3. Übernehmen Sie die Auswahl mit **Hinzufügen** beziehungsweise **… hinzufügen** und prüfen Sie die Liste.
+4. Wählen Sie **Speichern** und warten Sie auf **Gespeichert**.
+
+Beim Zuordnen übernimmt das Gerät Standort, Aktivstatus und Berechtigungen des Raums. Seine eigenen Berechtigungszuweisungen werden entfernt; seine Tarifkategorie sowie Vor- und Nachlauf entfallen. Gespeicherte Kosten vergangener Buchungen bleiben erhalten. Prüfen Sie die Folgen für Zugriff und Preisberechnung vor dem Speichern.
+
+Zum Lösen wählen Sie am Gerät **… → Lösen**, lesen und bestätigen die Rückfrage und speichern anschliessend die Ressource. Das Gerät bleibt bestehen und gehört auch bei bereits geplanten Buchungen nicht mehr fest zum Raum. Ohne weitere übergeordnete Zuordnung gelten wieder Sperrzeiten, Feiertage und Berechtigungen seines Standorts. Prüfen Sie diese und die selbständige Buchbarkeit des Geräts.
+
+Vor **Speichern** können Sie einzelne Zuordnungsänderungen über **Änderungen anzeigen → Rückgängig** zurücknehmen. **Verwerfen** nimmt den ungespeicherten Ressourcenentwurf zurück.
+
+### Ein neues Gerät direkt am Raum anlegen
+
+**Equipment hinzufügen → Neues Equipment** steht zusätzlich mit **Darf Ressource bearbeiten** (1006) am gespeicherten Standort des Raums zur Verfügung. Erfassen Sie die verlangten Angaben und prüfen Sie den Hinweis, bevor Sie **Anlegen** wählen: Das Gerät und seine Zuordnung werden **sofort gespeichert**. Das Gerät hat den Aktivstatus des Raums und kann damit sofort aktiv sein.
+
+Andere offene Änderungen am Raum bleiben ungespeichert; **Verwerfen** macht die bereits angelegte Gerätezuordnung nicht rückgängig. Bei einem noch nicht gespeicherten Standortwechsel entsteht das Gerät am gespeicherten Standort und zieht erst mit dem später gespeicherten Raum um.
+
+## Teilräume verwalten
+
+Ein zusammengelegter Raum besteht aus einzeln nutzbaren Teilräumen; die klassische Oberfläche nennt diese **Virtuelle Räume**. Eine Buchung des ganzen Raums belegt seine Teile mit. Eine Teilraumbuchung belegt auch den zugehörigen ganzen Raum, andere Teile können separat frei bleiben. Bei **Mehrfach buchbar** gilt keine ausschliessliche Belegung des betreffenden Raums.
+
+Für **Teilräume** benötigen Sie neben den Rechten am Raum **Zusammengelegte Räume** (127; klassisch **Darf virtuelle Räume editieren**). Ohne dieses Recht ist der Abschnitt ausgeblendet. Ein Raum, der selbst Teilraum ist, kann hier keine weiteren Teilräume verwalten.
+
+1. Wählen Sie **Teilräume → Teilraum hinzufügen**.
+2. Wählen Sie ein oder mehrere sichtbare Räume am gleichen Standort mit gleichem Aktivstatus. Ein Raum mit eigenen Teilräumen ist gesperrt; der Raum selbst kann nicht sein eigener Teilraum sein.
+3. Übernehmen Sie die Auswahl und prüfen Sie die Änderungen. Zum Lösen einer bestehenden Zuordnung verwenden Sie **… → Entfernen** und bestätigen die Rückfrage. Der entfernte Raum bleibt als eigene Ressource bestehen.
+4. Prüfen Sie die Folgen für kommende Buchungen und wählen Sie erst dann **Speichern**. Warten Sie auf **Gespeichert** und kontrollieren Sie die Belegungen.
+
+{{% alert title="Bestehende Belegungen mitprüfen" color="warning" %}}
+Das Speichern führt auch kommende Buchungen der betroffenen ganzen Räume und Teilräume nach. Neue Teile werden nur belegt, soweit sie zur betreffenden Zeit frei sind; vorhandene Teilraumbuchungen bleiben erhalten. Erfolgreiches Speichern der Zuordnung garantiert deshalb nicht, dass jede bestehende Buchung bereits alle neu zugeordneten Räume belegt.
+
+Belegungen entfernter Teile werden für noch nicht begonnene Belegungen freigegeben. Ein zusätzlich über eine Gliederung oder Klassifizierung mitgebuchter Raum kann belegt bleiben. Prüfen Sie die betroffenen Termine im Kalender und bearbeiten Sie Konflikte separat. Die Nachführung selbst versendet keine Änderungsmitteilungen und gleicht die Änderungen nicht mit Outlook ab.
+{{% /alert %}}
+
+Der wiederkehrende Abgleich ergänzt fehlende Belegungen, entfernt aber keine bestehenden Belegungen. Verwenden Sie ihn nicht als Ersatz für die Kontrolle nach einer geänderten Zuordnung. Bei mehreren Zuordnungen eines Teilraums zeigt **Ort** alle übergeordneten Räume; Standort und Aktivstatus ändern Sie dort, nicht am Teilraum selbst.
 
 ## Berechtigungen an der Ressource verwalten
 
@@ -153,7 +225,7 @@ Scheitert **Testeintrag löschen**, prüfen Sie den angezeigten Tag im Raumkalen
 3. Wählen Sie **Anlegen**. Die Ressource entsteht **inaktiv** und ihre Detailseite öffnet sich.
 4. Ergänzen Sie die Angaben und speichern Sie. Aktivieren Sie die Ressource erst, wenn ihre Einrichtung geprüft ist.
 
-Die Art lässt sich nach dem Anlegen nicht ändern. Den gewählten Ablauf ändern Sie anschliessend in der klassischen Oberfläche. Bei Überschreitung der Ressourcenlizenz verlangt die Aktivierung eine Bestätigung; sie kann trotzdem ausgeführt werden.
+Die Art lässt sich nach dem Anlegen nicht ändern. Den gewählten Ablauf ändern Sie anschliessend unter **Ablauf** auf dieser Seite. Bei Überschreitung der Ressourcenlizenz verlangt die Aktivierung eine Bestätigung; sie kann trotzdem ausgeführt werden. Für **Neues Equipment** an einem bestehenden Raum gilt dagegen die oben beschriebene sofortige Zuordnung mit dem Aktivstatus des Raums.
 
 ### Deaktivieren und wieder aktivieren
 
@@ -171,4 +243,4 @@ Beim bestätigten Löschen gehen unter anderem Fotos, Dokumente, Ausstattung und
 
 ## Welche Angaben verwalte ich in der klassischen Oberfläche?
 
-Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Preise und Tarifkategorie, Änderungen am Ablauf, Fehlermeldung, externe ID, Erinnerungen, fixes Equipment und Kombiräume sowie Türschild. Bei bestehenden Bestuhlungen bleiben dort Kosten, Annullierungskosten und Mehrwertsteuer bearbeitbar; bei Beilagen die Bezeichnung und Notifikationstypen. Die gemeinsamen Angaben, Ausstattungszuordnungen, Bestuhlungszuordnungen, Dateien und direkten Berechtigungen werden dort nur angezeigt. Feiertage und Öffnungszeiten verwalten Sie unter **Zeiten**. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
+Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Preise und Tarifkategorie, Fehlermeldung, externe ID und Türschild sowie die **Equipment Schnellerfassung** mit Kopien. Bei bestehenden Bestuhlungen bleiben dort Kosten, Annullierungskosten und Mehrwertsteuer bearbeitbar; bei Beilagen die Bezeichnung und Notifikationstypen. Die gemeinsamen Angaben, Ausstattungszuordnungen, Bestuhlungszuordnungen, Dateien, direkten Berechtigungen, der zugewiesene Ablauf, Erinnerungen und bestehenden Geräte- und Teilraumzuordnungen werden dort nur angezeigt. Die Definition der Workflows selbst bleibt in der klassischen Workflowverwaltung. Feiertage und Öffnungszeiten verwalten Sie unter **Zeiten**. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
