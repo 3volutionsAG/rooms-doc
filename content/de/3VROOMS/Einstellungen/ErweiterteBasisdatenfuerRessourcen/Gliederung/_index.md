@@ -121,7 +121,7 @@ Wenn Sie Fragen haben oder Unterstützung benötigen, stehen wir Ihnen gerne zur
 
 Das Register **Ressourcen** zeigt vorhandene Zuordnungen schreibgeschützt. Ändern Sie die Zuordnung unter **Ausstattung** auf der [Ressourcenseite in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#angaben-ändern-und-speichern" >}}). Die Gliederungseinträge selbst pflegen Sie weiterhin hier.
 
-Ressourcen derselben Gliederung müssen dasselbe Tarifmodell verwenden. Prüfen Sie bei einer abgelehnten Zuordnung die Tarifkategorie der Ressource.
+Die Preise der Ressourcen bestimmen [Preisregeln in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}). Prüfen Sie bei einer Ausstattungsänderung separat die betroffenen Preisregeln und Buchungskosten.
 
 ### Gruppe
 

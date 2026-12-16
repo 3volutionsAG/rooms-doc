@@ -66,4 +66,6 @@ Die Kosten sind in folgende vier Bereiche eingeteilt:
 {{< /imgproc >}}
 
 
-Anstelle der manuellen Eingabe von Rabatten, kann von berechtigten Personen in den Stammdaten ein Standard Rabatt für eine Firma/OE (Kunde) eingetragen werden. Dieser wird bei allen Organisatoren einer Reservation angezeigt, die dieser Firma/OE zugeordnet sind.
+Automatische Tarife und Rabatte werden als [Preisregeln in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}) verwaltet. Je Position gilt die erste passende Tarifregel und höchstens eine passende Rabattregel. Besondere Organisationspreise müssen entsprechend eingeschränkt und eingeordnet sein.
+
+Die Buchung behält ihre vereinbarten Preise und Annullierungsbedingungen bei späteren Regeländerungen. Änderungen an preisrelevanten Buchungsangaben können eine neue Berechnung auslösen; eine reine Titeländerung allein tut dies nicht. Prüfen Sie die aktuellen Positionen vor dem Speichern. Ein fehlender erforderlicher Preis verhindert den Abschluss, statt die Buchung als kostenlos zu behandeln.

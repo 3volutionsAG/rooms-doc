@@ -4,6 +4,8 @@ linkTitle: "Bestuhlung"
 weight: 4
 description: 'In diesem Bereich legen Sie die Bestuhlungspläne bzw. die Bestuhlungslisten fest. Sie erfassen und verwalten die Bestuhlungsoptionen und die Zuweisung auf der Ressource. Eine *Bestuhlungsoption* beinhaltet alle Felder der Tabelle *Bestuhlung</i.'
 ---
+Die Zuordnung einer Bestuhlung zum Raum und den Standard verwalten Sie an der [Ressource in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}). Preise und Annullierungsbedingungen pflegen Sie als [eigene Preisregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}), zusätzlich zum Raumpreis. Die nachfolgende Liste enthält die allgemeinen Bestuhlungsstammdaten.
+
 ## Ansicht: Bestuhlung
 
 

@@ -105,9 +105,8 @@ Speichern Sie Ihre Angaben mit dem Button "Speichern". DIe Liste aktualisiert si
 | Überschreibbar   |  Erlaubt dem Benutzer während des Bestellprozesses nach Selektion des Angebots dieses zu editieren. Editert werden können Kosten und Angebotstext ändern. |
 | Artikel-Nr  | Alphanummerische Eingabe von Artikelnummern möglich      |
 | Währung  | alle aktivierten Währungen. Standardwert = Währung der im Profil der angemeldeten gewählten Kultur die Anzahl der aktivierten Währungen ist abhängig von der Anzahl der zur Verfügung gestellten Kulturen. |
-| Kosten  |  Standardwert: leer (keine Kosten)    |
-| Annullierungskosten  | Standardwert = leer (keine Annullationskosten). Wert > 0 entspricht dem Wert, welcher bei einer Annullation Pauschal erhoben wird .|
-| Annullierung vor Beginn (Minuten)  | Definiert ab wie viele Minuten vor Reservationsbeginn Annullationskosten erhoben werden. 0 = Annullationskosten werden zur Laufzeit erhoben. Standardwert = leer (ausgeschalten).Beispiel: Bei einem Wert von 60 wird bis 60 Minuten vor Reservationsstart KEINE Annullationskosten erhoben. Zwischen 60 Minuten und der Endzeit der Reservation wird der Pauschalbetrag, welcher unter "Annullationskosten" definiert wurde in Rechung gestellt.|
+| Kosten | Grundpreis des Artikels. Er gilt ohne passende Tarifregel. Einen fehlenden Grundpreis dürfen Sie nicht als Nullpreis behandeln. In cordivo bearbeiten Sie ihn unter **Einstellungen → Ressourcen → Catering und Services** mit Recht 35 und Einstellungszugang 105. |
+| Annullierungsbedingungen | Verwalten Sie als [Preisregeln in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}), getrennt vom Artikelgrundpreis. Preisregeln benötigen Konfigurationsrecht 26 und speichern automatisch. |
 | Sortierung  |  Validierung auf nummerischen Wert. Gibt Sortierung im Baum auf gleicher hierarchischen Stufe vor Definiert auch die Standardsortierung im Buchungsprozess.   |
 {{< /bootstrap-table >}}
 

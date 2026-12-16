@@ -17,10 +17,10 @@ Sie benötigen Zugang zu **Einstellungen** (globales Recht 105) und mindestens e
 | **Interne Organisationen verwalten** (3) | Interne Organisationen finden, anlegen, ändern und nach Prüfung löschen. |
 | **Externe Organisationen verwalten** (22) | Entsprechende Verwaltung externer Organisationen. |
 | Zusätzlich **Personen zuordnen** (65) | Zugehörigkeitszeiträume lesen und für die erlaubte Organisationsart Personen zuordnen, Zeiträume ändern, laufende Zugehörigkeiten beenden und geplante zurücknehmen. |
-| Zusätzlich **Rabatte von Organisationen** (114) | Den Abschnitt **Rabatte** lesen und bearbeiten. |
+| Zusätzlich **Darf Konfiguration System verwalten** (26) | Die Preisregeln der Organisation lesen, prüfen und bearbeiten. |
 {{< /bootstrap-table >}}
 
-Die Liste, ihre Zähler, Suche und CSV-Ausgabe berücksichtigen nur die Organisationsarten, die Sie verwalten dürfen. Für den Wechsel zwischen **Intern** und **Extern** benötigen Sie **beide Verwaltungsrechte 3 und 22**. Recht 65 oder 114 allein öffnet die Organisationsverwaltung nicht. Die Administration vergibt die Rechte unter [Berechtigungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}).
+Die Liste, ihre Zähler, Suche und CSV-Ausgabe berücksichtigen nur die Organisationsarten, die Sie verwalten dürfen. Für den Wechsel zwischen **Intern** und **Extern** benötigen Sie **beide Verwaltungsrechte 3 und 22**. Recht 65 oder 26 allein öffnet die Organisationsverwaltung nicht. Die Administration vergibt die Rechte unter [Berechtigungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}).
 
 ## Wo finde ich die Organisationen?
 
@@ -45,10 +45,10 @@ Die Liste, ihre Zähler, Suche und CSV-Ausgabe berücksichtigen nur die Organisa
 
 ## Angaben ändern und speichern
 
-Die Abschnitte **Allgemein**, **Adressen**, **Kosten** und, mit den zusätzlichen Rechten, **Rabatte** teilen einen Entwurf. Die Seite speichert nicht automatisch. Unter **Allgemein** stehen **Name**, **Abteilung**, **Organisationsnummer**, **E-Mail**, **Art** und **Verifiziert**.
+Die Abschnitte **Allgemein**, **Adressen** und **Kosten** teilen einen Entwurf. Diese Angaben speichern Sie ausdrücklich; Preisregeln speichern davon unabhängig automatisch. Unter **Allgemein** stehen **Name**, **Abteilung**, **Organisationsnummer**, **E-Mail**, **Art** und **Verifiziert**.
 
 1. Öffnen Sie die Organisation und ändern Sie die gewünschten Angaben. **Name** ist erforderlich. **E-Mail** bezeichnet die allgemeine Adresse der Organisation, nicht die einer Person. **Verifiziert** bedeutet, dass die Existenz und Angaben geprüft wurden.
-2. Bestätigen Sie Eingaben in Adress- oder Rabattdialogen mit deren Abschlussaktion. Sie gehören damit erst zum Seitenentwurf.
+2. Bestätigen Sie Eingaben in Adressdialogen mit deren Abschlussaktion. Sie gehören damit erst zum Seitenentwurf.
 3. Prüfen Sie **Geändert: …** am unteren Rand und wählen Sie **Speichern**. Warten Sie auf **Gespeichert**; angezeigte Feldfehler müssen Sie zuerst korrigieren.
 
 **Verwerfen** nimmt die noch nicht gespeicherten Eingaben zurück, nicht bereits gespeicherte Änderungen. Beim Verlassen innerhalb von cordivo fragt die Seite bei offenen Änderungen nach. Speichern Sie vor dem Neuladen oder Schliessen des Browsers; ein Entwurf ist keine gesicherte Wiederherstellungskopie.
@@ -57,7 +57,7 @@ Die Abschnitte **Allgemein**, **Adressen**, **Kosten** und, mit den zusätzliche
 
 Unabhängige Änderungen können zusammengeführt werden. Bei abweichenden Änderungen am selben Feld erscheint **Inzwischen von jemand anderem gespeichert** mit dem gespeicherten Wert. Prüfen Sie beide Werte: **Übernehmen** setzt den gespeicherten Wert in Ihren Entwurf. Wenn Sie Ihren Wert behalten wollen, prüfen beziehungsweise bearbeiten Sie ihn und speichern Sie erneut bewusst.
 
-Bei **Adressen** oder **Rabatten** ersetzt **Übernehmen** Ihre Änderungen an der betreffenden Liste durch die gespeicherte Liste. Wurde ein von Ihnen bearbeiteter Eintrag inzwischen entfernt, ist er entsprechend markiert. Prüfen Sie, ob Sie ihn tatsächlich wieder hinzufügen wollen, bevor Sie erneut speichern.
+Bei **Adressen** ersetzt **Übernehmen** Ihre Änderungen an der betreffenden Liste durch die gespeicherte Liste. Wurde ein von Ihnen bearbeiteter Eintrag inzwischen entfernt, ist er entsprechend markiert. Prüfen Sie, ob Sie ihn tatsächlich wieder hinzufügen wollen, bevor Sie erneut speichern.
 
 ## Adressen pflegen
 
@@ -96,7 +96,7 @@ Zuordnen, Wechseln und die bestätigten Aktionen im Zeilenmenü warten nicht auf
 
 Bei inzwischen geänderten Personendaten wird die Aktion abgewiesen und die Liste aktualisiert. Prüfen Sie den neuen Stand und wählen Sie die betroffenen Personen beziehungsweise Zeiträume erneut. Dieselben Zugehörigkeiten verwalten Sie mit den passenden Rechten auf der [administrativen Personenseite unter **Organisationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Personen/_index.md#organisationen-und-gruppen-auf-der-personenseite" >}}), nicht im eigenen Profil.
 
-**Auf einen Blick** zeigt unter anderem Art, aktuelle und ehemalige Personen sowie die Anzahl eigener Tarife. Der Buchungslink öffnet **Übersichten** mit laufenden und zukünftigen Hauptbuchungen der aktuell zugehörigen Personen, soweit Ihre Buchungsrechte reichen. Die Zahl ist keine vollständige Buchungshistorie der Organisation.
+**Auf einen Blick** zeigt unter anderem Art sowie aktuelle und ehemalige Personen. Der Buchungslink öffnet **Übersichten** mit laufenden und zukünftigen Hauptbuchungen der aktuell zugehörigen Personen, soweit Ihre Buchungsrechte reichen. Die Zahl ist keine vollständige Buchungshistorie der Organisation.
 
 ## Kostenstelle und Kostenträger pflegen
 
@@ -111,23 +111,17 @@ Unter **Kosten** bearbeiten Sie **Kostenstelle** und **Bezeichnung der Kostenste
 Die Buchungsauswahl in cordivo berücksichtigt organisationsgebundene Kostenträger anhand der **aktuell gültigen** Zuordnungen des Organisators und bietet zusätzlich gültige Kostenträger **ohne Organisation** an. Entfernen Sie die Organisationszuordnung, löschen Sie den Kostenträger nicht: Er kann danach auch Personen anderer Organisationen angeboten werden. Prüfen Sie die gewünschte Freigabe vor dem Speichern. Zusätzliche Rechte zum Buchen für andere können die Organisationseinschränkung ebenfalls aufheben; eine Zuordnung ist keine allgemeine Zugriffssperre.
 {{% /alert %}}
 
-## Rabatte nach Zeitraum pflegen
+## Preise und Rabatte pflegen {#rabatte-nach-zeitraum-pflegen}
 
-Mit zusätzlichem Recht **Rabatte von Organisationen** (114) verwenden Sie unter **Rabatte** die Aktion **Rabatt hinzufügen**. Einen vorhandenen Zeitraum öffnen Sie über sein Menü **… → Ändern**. Ohne dieses Recht fehlt der Abschnitt.
+Mit zusätzlichem Recht **Darf Konfiguration System verwalten** (26) sehen Sie die Preisregeln der Organisation. Öffnen Sie eine Regel oder wählen Sie **Preisregel hinzufügen**. Die Regel öffnet im gemeinsamen [Preiseditor]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}); der Rückweg führt zur Organisation. Neue Regeln beginnen ausgeschaltet und auf diese Organisation eingeschränkt. Prüfen Sie Positionen, Bedingungen und Vorrang vor dem Einschalten.
 
-1. Prüfen Sie **Gültig ab** und **Gültig bis**. Ein leeres Feld lässt die jeweilige Grenze offen; beide leer bedeuten **Unbefristet**.
-2. Geben Sie die Sätze für **Ressourcen**, **Catering**, **Equipment** und **Auf alles** ein: jeweils 0 bis 100 % mit höchstens zwei Nachkommastellen. Ein leeres Prozentfeld entspricht 0.
-3. Wählen Sie **Übernehmen** und speichern Sie anschliessend die Organisation mit **Speichern**.
+Pro Position gilt die erste passende Tarifregel und höchstens eine passende Rabattregel. Rabattsätze werden nicht addiert. **Preis prüfen** verwendet die gespeicherten Angaben und aktiven Regeln. Es erstellt keine Buchung und berechnet bestehende Buchungen nicht neu.
 
-Über **… → Entfernen** am betreffenden Rabatt öffnen Sie die Rückfrage. Auch eine bestätigte Entfernung betrifft zunächst nur den Entwurf; der Rabatt entfällt erst mit **Speichern** der Organisation.
+Regeln speichern automatisch und unabhängig vom Organisationsentwurf. **Verwerfen** auf der Organisationsseite macht bereits gespeicherte Preisregeln nicht rückgängig. Warten Sie vor dem Verlassen auf **Gespeichert**.
 
-Bei überlappenden Zeiträumen gilt **je Rabattart der höchste Satz**, nicht die Summe der Sätze dieser Art. **Auf alles** ist ein zusätzlicher Rabatt auf die rabattfähigen Grundkosten, nicht auf den nach den anderen Rabatten verbleibenden Rest. Massgebend ist der Zeitpunkt der Preisberechnung, nicht allein das Datum der Buchung. Prüfen Sie die berechneten Buchungskosten; das Speichern der Organisation ist keine Bestätigung einer Neuberechnung aller bestehenden Buchungen.
+## Präferenzen und Raumzutritt {#eigene-tarife-präferenzen-und-raumzutritt}
 
-Neu gewählte Datumsgrenzen beziehen sich auf Ihre Profilzeitzone und schliessen den letzten gewählten Tag ein. Unveränderte Datumswerte behalten dagegen ihre gespeicherten genauen Zeitpunkte, auch wenn Sie nur Prozente ändern. Ein angezeigtes Ende **00:00 Uhr** liegt am Anfang dieses Tages, nicht an dessen Ende. Ändern Sie den Zeitraum nur, wenn auch diese Grenze geändert werden soll.
-
-## Eigene Tarife, Präferenzen und Raumzutritt
-
-Diese Angaben verwalten Sie in der klassischen ROOMS-Oberfläche, nicht auf der cordivo-Organisationsseite: [Tarife]({{< relref "3VROOMS/Einstellungen/ErweiterteBasisdatenfuerRessourcen/Tarife/_index.md" >}}) sowie [Präferenzen und weitere Organisationsangaben]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/OEFirmen/_index.md" >}}). Die Anzeige eigener Tarife unter **Auf einen Blick** ist kein Tarifeditor. Neue Kostenträger legen Sie in der [Kostenträgerverwaltung]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Kostentraeger/_index.md" >}}) an; hier ordnen Sie vorhandene Kostenträger zu.
+[Präferenzen und Raumzutritt]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/OEFirmen/_index.md" >}}) verwalten Sie in der klassischen ROOMS-Oberfläche, nicht auf der cordivo-Organisationsseite. Neue Kostenträger legen Sie in der [Kostenträgerverwaltung]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Kostentraeger/_index.md" >}}) an; hier ordnen Sie vorhandene Kostenträger zu.
 
 ## Eine Organisation löschen
 
@@ -135,7 +129,7 @@ Diese Angaben verwalten Sie in der klassischen ROOMS-Oberfläche, nicht auf der 
 **Löschen** entfernt die Organisation, alle ihre Adressen und sämtliche Personenzuordnungen, auch frühere und künftige Zeiträume. Die Personen selbst und ihre Zuordnungen zu anderen Organisationen bleiben erhalten. Prüfen Sie vor der Bestätigung, ob Sie diese Daten noch benötigen. Für Personen ohne verbleibende aktuelle Organisation entscheidet **Personen ohne Organisation gelten als extern** (Parameter 165) über die interne oder externe Einstufung; damit können sich auch Preise ändern.
 {{% /alert %}}
 
-Vorhandene **Rabatte**, **Kostenträgerzuordnungen**, **eigene Tarife**, **Präferenzen** oder **Raumzutritt** sperren das Löschen. Das gilt auch für abgelaufene Einträge. Das Menü **…** nennt die Gründe einzeln. Fehlende Bearbeitungsrechte für einen solchen Eintrag heben die Sperre nicht auf. Entfernen Sie benötigte Zuordnungen nicht nur, um das Löschen freizugeben; klären Sie die Folgen mit der zuständigen Administration.
+Vorhandene **Kostenträgerzuordnungen**, **Regelverweise**, **Präferenzen** oder **Raumzutritt** sperren das Löschen. Das gilt auch für inaktive Regeln und abgelaufene Zuordnungen. Das Menü **…** nennt die Gründe einzeln. Fehlende Bearbeitungsrechte für einen solchen Eintrag heben die Sperre nicht auf. Entfernen Sie benötigte Zuordnungen nicht nur, um das Löschen freizugeben; klären Sie die Folgen mit der zuständigen Administration.
 
 1. Öffnen Sie die Organisation und prüfen Sie ihre Angaben, Zugehörigkeiten und allfällige Gründe im Menü **…**.
 2. Wenn **Löschen** verfügbar ist, öffnen Sie die Aktion. Lesen Sie die Bestätigung und die Zahl der Personen, die dadurch ihre letzte aktuelle Organisationszuordnung verlieren.

@@ -37,6 +37,12 @@ Bei einzeln aus Outlook übernommenen Serienterminen kann nur **Termin einer Ser
 5. Korrigieren Sie nicht buchbare Termine mit den angebotenen Aktionen, beispielsweise **Wählen**, **Freie Räume suchen** oder einer anderen Zeit. **Auslassen** beziehungsweise **Ausgelassen** bedeutet, dass dieser Termin nicht gebucht wird. Nicht jede Raumregel erlaubt Auslassen. Prüfen Sie die verbleibende Anzahl und die Hinweise zu **Ohne Raum**.
 6. Prüfen Sie Status, Versandoptionen, Enddatum und die Anzahl in der Buchungsaktion. Erst die abschliessende Buchungsaktion erstellt die Serie. Prüfen Sie danach die Erfolgsmeldung und die gespeicherten Termine über **Alle Termine**.
 
+### Preise je Termin prüfen
+
+Die Kostenvorschau zeigt die Positionen und Annullierungsbedingungen je Termin sowie die Gesamtsumme. Unterschiedliche Daten, Organisationen, Bestuhlungen oder Bedingungen können zu unterschiedlichen Preisen führen. Prüfen Sie die Einzeltermine, nicht nur die Summe. Ein erforderlicher, aber fehlender Preis ist keine kostenlose Buchung.
+
+Bestehende Termine behalten ihre vereinbarten Preise bei späteren Regeländerungen. Preisrelevante Buchungsänderungen können neue Preise und Bedingungen auslösen. Verlangt cordivo vor dem Speichern eine erneute Preisbestätigung, prüfen und bestätigen Sie das aktualisierte Angebot; ohne Bestätigung wird die Aktion nicht abgeschlossen. Siehe [Kosten beim Buchen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#pflichtangaben-kosten-und-kostenträger" >}}).
+
 ### Ablehnung durch konfigurierte Prüfungen
 
 [Prüfregeln Ihrer Organisation]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) können Termine unabhängig von einer freien Raumbelegung ablehnen, beispielsweise aufgrund des Titels. Die Vorschau nennt den Grund und zählt die **buchbaren** Termine. Prüfen Sie bei einer neuen Serie auch ausgelassene Termine; diese werden nicht gebucht.
@@ -66,7 +72,7 @@ Ein synchronisierter Raum kann Serien verbieten, nur bis zu einem bestimmten Tag
 4. Prüfen Sie die Aktion, beispielsweise **… Termine speichern** oder **Ab … neu anlegen**, und führen Sie sie erst danach aus. Kontrollieren Sie die Erfolgsmeldung, ausgelassene Termine und die gespeicherte Auswahl. Ein Teilerfolg ist keine Bestätigung jeder vorgesehenen Änderung.
 
 {{% alert title="Eigene Felder mit Wirkung auf folgende Termine" color="warning" %}}
-Die Administration kann für ein [eigenes Buchungsfeld]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) **Gilt für die ganze Serie** festlegen. Ändern Sie dessen Wert, gilt die Änderung auch bei **Nur dieser Termin** für folgende, noch nicht begonnene Termine. Unverändert gelassene Felder behalten dort ihre eigenen Werte. Prüfen Sie den Hinweis am Feld und die gespeicherten Folgetermine.
+Die Administration kann für ein [eigenes Buchungsfeld]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) **Gilt für die ganze Serie** festlegen. Ändern Sie dessen Wert, gilt die Änderung auch bei **Nur dieser Termin** für folgende, noch nicht begonnene Termine. Unverändert gelassene Felder behalten dort ihre eigenen Werte. Verwendet eine aktive Preisregel dieses Feld, können dadurch auch Preise und Annullierungsbedingungen dieser Folgetermine neu berechnet werden. Prüfen Sie vor dem Speichern die betroffenen Termine und Beträge. Nicht erlaubte oder nicht bepreisbare Folgetermine können ausgelassen werden; kontrollieren Sie die Rückmeldung und die gespeicherten Termine.
 {{% /alert %}}
 
 **Anlass- und Lektionsbuchungen:** Ab einem damit verknüpften Termin ist **Dieser und alle folgenden** ausgeschlossen. Verknüpfte folgende Termine können auch bei einem anderen Starttermin nicht mitgehen. Bearbeiten Sie die einzelne Buchung im erlaubten Umfang; für die gemeinsame Änderung verwenden Sie die klassische ROOMS-Oberfläche. Beim Annullieren gelten stattdessen die Rechte je Termin, einschliesslich der zusätzlichen Rechte für importierte Lektionen; siehe [Anlass- und Lektionsbuchungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#eine-buchung-eines-anlasses-oder-einer-lektion-bearbeiten" >}}).

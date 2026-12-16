@@ -55,12 +55,9 @@ Sie finden die Administration unter:
 Übersicht einer „MWSt“
 {{< /imgproc >}}
 
-### 3) Mehrwertsteuer in Tarifkategorien zuweisen
+### 3) Mehrwertsteuer in Preisregeln zuweisen {#3-mehrwertsteuer-in-tarifkategorien-zuweisen}
 
-1. Öffnen Sie `Tarife` (unter denselben Menüpunkt `Erweiterte Basisdaten für Ressourcen`).
-2. Wählen Sie die Tarifkategorie, der Sie einen Steuersatz zuordnen möchten.
-3. Wählen Sie aus der Dropdown-Liste **„Mehrwertsteuer"** die gewünschte Mehrwertsteuer-Kategorie aus.
-4. Speichern Sie.
+Öffnen Sie in cordivo **Einstellungen → Regeln → Preise → Tarife**. Ergänzen Sie im Tarifsatz die Mehrwertsteuerzuordnung und warten Sie auf **Gespeichert**. Dafür benötigen Sie zusätzlich zum Einstellungszugang **Darf Konfiguration System verwalten** (26). Prüfen Sie den berechneten Betrag mit **Preis prüfen**; siehe [Preisregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}).
 
 ### 4) Mehrwertsteuer in Angebotszonen-Angeboten verwenden
 
@@ -68,13 +65,9 @@ Sie finden die Administration unter:
 2. Wählen Sie die Angebotszone, der Sie ein Angebot mit Steuersatz zuordnen möchte.
 3. In der Liste der **Angebote** können Sie Angebote hinzufügen und für jedes Angebot eine Mehrwertsteuer-Kategorie auswählen.
 4. Speichern Sie.
-### 5) Mehrwertsteuer in Ressourcen-Bestuhlung zuweisen
+### 5) Mehrwertsteuer für Bestuhlungspreise zuweisen {#5-mehrwertsteuer-in-ressourcen-bestuhlung-zuweisen}
 
-1. Öffnen Sie `Ressourcen`.
-2. Wählen Sie die Ressource aus, für die Sie Bestuhlungsoptionen mit Steuersätzen definieren möchten.
-3. Wechseln Sie in den Reiter **Bestuhlung**.
-4. Wählen Sie bei einer bereits zugeordneten Bestuhlung die Kategorie im Feld **Mehrwertsteuer**. Fehlende Bestuhlungen ordnen Sie zuerst [in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}) zu.
-5. Speichern Sie.
+Die Mehrwertsteuerzuordnung gehört zum Tarif der Bestuhlung unter **Preise → Tarife** in cordivo. Eine Bestuhlung ist eine eigene Preisposition zusätzlich zum Raumpreis. Prüfen Sie in der Preisprobe Raum und Bestuhlung zusammen. Die [Zuordnung der Bestuhlung zum Raum]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}) bleibt davon getrennt.
 ## Wichtige Regeln
 
 ### Erforderliche Felder – Mehrwertsteuer
@@ -110,9 +103,9 @@ Das System prüft diese Regel beim Speichern und verhindert doppelte Codes.
 
 **Lösung:**
 
-1. Prüfen Sie, in welchen **Tarifkategorien**, **Angebotszonen** und **Ressourcen-Bestuhlungen** dieser Satz noch verwendet wird.
-2. Ändern Sie in diesen Einträgen die Mwst auf einen anderen Satz, oder löschen Sie die Einträge, falls nicht mehr benötigt.
-3. Erst dann können Sie den MWSt-Satz löschen.
+1. Prüfen Sie, in welchen **Preisregeln** und **Angebotszonen-Angeboten** die Mehrwertsteuer noch verwendet wird. Beachten Sie auch bereits vereinbarte Preise bestehender Buchungen.
+2. Klären Sie mit der zuständigen Administration, welche Zuordnungen weiterhin benötigt werden. Entfernen Sie keine Preisvereinbarungen oder benötigten Einträge nur zum Erzwingen der Löschung.
+3. Versuchen Sie das Löschen nur erneut, wenn keine benötigten Referenzen verbleiben. Eine Änderung der Preisregel entfernt keine Vereinbarung bestehender Buchungen.
 
 ### „Ungültiger Prozentsatz" oder „Datum existiert bereits"
 
@@ -125,6 +118,6 @@ Das System prüft diese Regel beim Speichern und verhindert doppelte Codes.
 
 ## Hilfreiche Links
 
-- [`Tarife`](/3vrooms/einstellungen/erweitertebasisdatenfuerressourcen/tarife/) – Wie Sie Tarifkategorien mit Mehrwertsteuerkategorien verknüpfen.
+- [Preisregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}) – Tarife und deren Mehrwertsteuerzuordnung prüfen.
 - [`Angebotszone`](/3vrooms/einstellungen/cateringservices/angebotszonen/) – Wie Sie Angebotszonen-Angebote mit Mehrwertsteuerkategorien versehen.
 - [`Rechte verwalten`](/3vrooms/einstellungen/sicherheitsdaten/rollen/rechteverwalten/) – Wie Sie die Berechtigung „Mehrwertsteuer verwalten" vergeben.

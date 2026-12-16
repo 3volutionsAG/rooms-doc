@@ -198,7 +198,7 @@ description: 'Hier finden Sie applikationsspezifische Begriffe und Fachbegriffe 
 {{< bootstrap-table "table table-striped" >}}
 |Begriff|Erklärung|
 |---|---|
-|Tarifkategorie|Bestimmten Themen oder Gruppen zugeordnete Tarife, z.B. gestaffelt nach Tageszeit.|
+|Tarif|Eine [Preisregel]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}), die bestimmt, was eine Position kostet. Je Position gilt die erste passende aktive Tarifregel.|
 |Terminieren|Eine laufende Buchung kann vorzeitig beendet werden, wenn z.B. eine Besprechung früher endet. Die Nachlaufzeit bleibt jedoch bestehen. Die Buchungsdauer wird minutengenau gespeichert.|
 |TMS System Id|TelePresence Management Suite System ID: eindeutige Kennzeichnung einer Ressource, die gebucht werden kann, z.B. Raumkennzeichnung.|
 |Tooltipp|Ein Tooltipp ist eine kleine Informationsblase, die erscheint, wenn man mit dem Mauszeiger über ein Symbol fährt.|

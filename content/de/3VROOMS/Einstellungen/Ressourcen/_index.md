@@ -109,7 +109,7 @@ Die Tabelle unterscheidet klassische Eingabefelder von Angaben, die Sie in cordi
 | Ressourcenart                                    | Nur Bezeichnungsfeld (nicht editierbar)                           |
 | Status | Schreibgeschützt; in cordivo über **Mehr → Deaktivieren** beziehungsweise **Aktivieren** ändern. |
 | Checkin aktiviert, NoShow Delay | Schreibgeschützt; in cordivo unter **Buchbarkeit** ändern. Die [Check-in-Einstellungen der Gruppen]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Benutzergruppen/_index.md#checkin-einzelbuchungen" >}}) bleiben zusätzlich relevant. |
-| Tarifkategorie                                   | Es muss keine [Tarifkategorie](/3vrooms/einstellungen/erweitertebasisdatenfuerressourcen/tarife/) gewählt werden. Falls keine Tarifkategorie gewählt wurde, erfolgt keine Preisberechnung auf der Ressource. Standard = leer (keine Selektion). Ressourcen innerhalb derselben Gliederung müssen jedoch dasselbe Tarifmodell verwenden. Beim Speichern der Ressource prüft das System diese Regel und zeigt bei Abweichungen eine Validierungsmeldung an. |
+| Preise | Verwalten Sie Ressourcen- und Bestuhlungspreise als [Preisregeln in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}). Sie benötigen zusätzlich das Konfigurationsrecht 26; das Ressourcenverwaltungsrecht allein erlaubt keine Preispflege. |
 | Info Url, Verantwortliche Person | Schreibgeschützt; auf der Ressourcenseite in cordivo ändern. |
 | Sync. Modus | Schreibgeschützt; in cordivo unter **Outlook** einrichten. |
 | Minimale/Maximale Buchungsdauer, Vorlaufdauer, Nachlaufdauer | Schreibgeschützt; in cordivo unter **Buchbarkeit** ändern. Bei Outlook-Abgleich werden Vor- und Nachlauf nicht als zusätzliche Belegungszeit angewendet. |
@@ -123,12 +123,6 @@ Die Tabelle unterscheidet klassische Eingabefelder von Angaben, die Sie in cordi
 {{< /bootstrap-table >}}
 
 Die geänderten Daten speichern Sie über den untenstehenden Button _Speichern_.
-
-{{% alert color="info" title="Validierung auf Ressource" %}}
-Wenn eine Ressource bereits einer Gliederung zugeordnet ist, prüft das System beim Speichern der Ressource, ob das Tarifmodell zur Gliederung passt. Ressourcen derselben Gliederung können nicht mit unterschiedlichen Tarifmodellen gespeichert werden.
-{{% /alert %}}
-
-
 
 ### Spezifische Daten der Ressource bearbeiten
 
@@ -192,7 +186,7 @@ Schnellerfassung von Equipment
 
 ### Bestuhlung der Ressource bearbeiten
 
-Bestuhlungen, Standardbestuhlung und Gültigkeit verwalten Sie [an der Ressource in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}). Die klassische Liste zeigt diese Zuordnungen schreibgeschützt. Kosten, Annullierungskosten und Mehrwertsteuer bleiben hier bearbeitbar; speichern Sie diese Änderungen mit **Speichern**.
+Bestuhlungen, Standardbestuhlung und Gültigkeit verwalten Sie [an der Ressource in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}). Die klassische Liste zeigt diese Zuordnungen schreibgeschützt. Preise, Mehrwertsteuerzuordnung und Annullierungsbedingungen pflegen Sie als [Bestuhlungspreisregeln in cordivo]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}).
 
 
 #### Informationen zur Bestuhlung
