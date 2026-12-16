@@ -30,7 +30,7 @@ Diese Anleitung beschreibt die Regeln für Buchungen in cordivo. Sie ersetzt kei
 
 Wo die erste passende Regel entscheidet, ordnen Sie spezielle Fälle oberhalb allgemeiner Regeln an. Eine neue Regel prüft oder verändert bestehende Buchungen nicht rückwirkend; ihre Wirkung zeigt sich beim nächsten passenden Vorgang.
 
-**Genehmigung** zeigt beide Teile auf einer Seite, jeweils mit eigener Reihenfolge und **Regel hinzufügen**. Wer eine Buchung bestätigt, legen Sie weiterhin im Ablauf der Ressource fest. Gespeicherte Produktlinks zu den früheren Einzelbereichen öffnen den zugehörigen Teil; Links zu **Felder** oder **Allgemein** führen zu deren Verwaltung unter **System**.
+**Genehmigung** zeigt beide Teile auf einer Seite, jeweils mit eigener Reihenfolge und **Regel hinzufügen**. Wer eine Buchung bestätigt, legen Sie weiterhin im Workflow der Ressource fest. Gespeicherte Produktlinks zu den früheren Einzelbereichen öffnen den zugehörigen Teil; Links zu **Felder** oder **Allgemein** führen zu deren Verwaltung unter **System**.
 
 ## Buchungsfenster
 

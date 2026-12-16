@@ -88,31 +88,31 @@ Speichern Sie die Änderungen ausdrücklich. Das Ausschalten von **Check-in verl
 
 Beide Bereiche gehören zum Entwurf der Ressource. Schliessen Sie Änderungen mit **Speichern** am Seitenende ab.
 
-## Ablauf wählen und prüfen
+## Workflow wählen und prüfen {#ablauf-wählen-und-prüfen}
 
-Unter **Ablauf** wählen Sie einen vorhandenen Workflow. Die Vorschau zeigt die Schritte des gewählten Ablaufs, die Gruppen mit dem jeweiligen Statuswechselrecht und die Empfänger von Mitteilungen getrennt voneinander. Eine eingetragene Gruppe allein garantiert keinen Versand: Beachten Sie Hinweise auf fehlende Mailvorlagen. Lange Gruppenlisten lassen sich vollständig anzeigen.
+Unter **Workflow** wählen Sie einen vorhandenen Workflow. Die Vorschau zeigt die Schritte des gewählten Workflows, die Gruppen mit dem jeweiligen Statuswechselrecht und die Empfänger von Mitteilungen getrennt voneinander. Eine eingetragene Gruppe allein garantiert keinen Versand: Beachten Sie Hinweise auf fehlende Mailvorlagen. Lange Gruppenlisten lassen sich vollständig anzeigen.
 
-Die angezeigte Anzahl nennt die Ressourcen, die den Ablauf verwenden. Den Workflow selbst mit seinen Ereignissen pflegen Sie in der klassischen Oberfläche unter [Workflows]({{< relref "3VROOMS/Einstellungen/BasisdatenfuerRessourcen/Workflows/_index.md" >}}). **Genehmigungsregeln ansehen** führt bei passenden Regeln und dem nötigen Zugang zu den Genehmigungsregeln; es ändert den Ablauf nicht.
+Die angezeigte Anzahl nennt die Ressourcen, die den Workflow verwenden. Den Workflow selbst mit seinen Ereignissen pflegen Sie in der klassischen Oberfläche unter [Workflows]({{< relref "3VROOMS/Einstellungen/BasisdatenfuerRessourcen/Workflows/_index.md" >}}). **Genehmigungsregeln ansehen** führt bei passenden Regeln und dem nötigen Zugang zu den Genehmigungsregeln; es ändert den Workflow nicht.
 
-1. Wählen Sie den vorgesehenen Ablauf und prüfen Sie dessen Schritte und Empfänger.
+1. Wählen Sie den vorgesehenen Workflow und prüfen Sie dessen Schritte und Empfänger.
 2. Wählen Sie **Speichern**. Sind kommende oder auf Bestätigung wartende Buchungen betroffen, zeigt die Rückfrage deren Anzahl und die Folgen.
 3. Prüfen Sie die Rückfrage vor dem Bestätigen. Bestehende Buchungen behalten ihren Status; wartende Buchungen werden durch den Wechsel nicht automatisch bestätigt.
 4. Warten Sie auf **Gespeichert** und prüfen Sie offene Buchungen separat.
 
-Bei **Ablauf lässt sich noch nicht wechseln** könnten offene Buchungen im neuen Ablauf nicht mehr bestätigt werden. Lassen Sie diese mit den nötigen Buchungsrechten zuerst bestätigen oder annullieren, oder wählen Sie einen passenden Ablauf. **Buchungen ansehen** erscheint nur, wenn Sie die betroffenen Buchungen in der Liste sehen dürfen; die gefilterte Liste kann zusätzlich mitbelegte Buchungen eines zusammengelegten Raums enthalten. Fehlt der Link, wenden Sie sich an die zuständige Buchungsadministration.
+Bei **Workflow lässt sich noch nicht wechseln** könnten offene Buchungen im neuen Workflow nicht mehr bestätigt werden. Lassen Sie diese mit den nötigen Buchungsrechten zuerst bestätigen oder annullieren, oder wählen Sie einen passenden Workflow. **Buchungen ansehen** erscheint nur, wenn Sie die betroffenen Buchungen in der Liste sehen dürfen; die gefilterte Liste kann zusätzlich mitbelegte Buchungen eines zusammengelegten Raums enthalten. Fehlt der Link, wenden Sie sich an die zuständige Buchungsadministration.
 
 Die Prüfung erfolgt auch beim Speichern. Eine abgebrochene Rückfrage oder ein abgelehnter Wechsel lässt Ihre ungespeicherten Eingaben offen. Verlassen Sie sich bei gleichzeitig neu angelegten Buchungen nicht auf eine vollständig abgeschlossene Bestandsprüfung; prüfen Sie wartende Buchungen nach dem Wechsel nochmals.
 
 ### Erinnerungen und Verfall einstellen
 
-Unter **Ablauf → Erinnern und verfallen** stellen Sie bei Räumen vier Zeiten ein. Andere Ressourcenarten bieten unter **Erinnern** nur **Provisorische Buchungen**.
+Unter **Workflow → Erinnern und verfallen** stellen Sie bei Räumen vier Zeiten ein. Andere Ressourcenarten bieten unter **Erinnern** nur **Provisorische Buchungen**.
 
 {{< bootstrap-table "table table-striped" >}}
 | Einstellung | Bedeutung |
 | --- | --- |
 | **Reservierung verfällt nach** | Gültigkeitsdauer ab dem Zeitpunkt der Reservierung, nicht ab Buchungsbeginn. |
 | **Reservierte Buchungen** | Zeitvorgabe für die Erinnerung an Personen vor Beginn einer reservierten Buchung. Deren persönliche Erinnerungseinstellung ist zusätzlich relevant. |
-| **Provisorische Buchungen** | Erinnerung vor Beginn an die beim gewählten Ablauf angezeigten Gruppen. Dabei zählt der Vorlauf mit. Nennt die Seite keine Empfängergruppe, löst ein Zeitwert allein keine Gruppenerinnerung aus. |
+| **Provisorische Buchungen** | Erinnerung vor Beginn an die beim gewählten Workflow angezeigten Gruppen. Dabei zählt der Vorlauf mit. Nennt die Seite keine Empfängergruppe, löst ein Zeitwert allein keine Gruppenerinnerung aus. |
 | **Alle Buchungen** | Zeitvorgabe für die Erinnerung an Personen vor Buchungsbeginn. |
 {{< /bootstrap-table >}}
 
@@ -221,11 +221,11 @@ Scheitert **Testeintrag löschen**, prüfen Sie den angezeigten Tag im Raumkalen
 ### Eine neue Ressource anlegen
 
 1. Wählen Sie in der Liste **Neue Ressource**.
-2. Erfassen Sie **Art**, **Bezeichnung**, **Beschreibung**, **Kurzname** (eindeutig), **Standort** und **Ablauf**. Sie können nur Arten mit dem passenden Verwaltungsrecht anlegen; am Zielstandort benötigen Sie das Recht **Darf Ressource bearbeiten**.
+2. Erfassen Sie **Art**, **Bezeichnung**, **Beschreibung**, **Kurzname** (eindeutig), **Standort** und **Workflow**. Sie können nur Arten mit dem passenden Verwaltungsrecht anlegen; am Zielstandort benötigen Sie das Recht **Darf Ressource bearbeiten**.
 3. Wählen Sie **Anlegen**. Die Ressource entsteht **inaktiv** und ihre Detailseite öffnet sich.
 4. Ergänzen Sie die Angaben und speichern Sie. Aktivieren Sie die Ressource erst, wenn ihre Einrichtung geprüft ist.
 
-Die Art lässt sich nach dem Anlegen nicht ändern. Den gewählten Ablauf ändern Sie anschliessend unter **Ablauf** auf dieser Seite. Bei Überschreitung der Ressourcenlizenz verlangt die Aktivierung eine Bestätigung; sie kann trotzdem ausgeführt werden. Für **Neues Equipment** an einem bestehenden Raum gilt dagegen die oben beschriebene sofortige Zuordnung mit dem Aktivstatus des Raums.
+Die Art lässt sich nach dem Anlegen nicht ändern. Den gewählten Workflow ändern Sie anschliessend unter **Workflow** auf dieser Seite. Bei Überschreitung der Ressourcenlizenz verlangt die Aktivierung eine Bestätigung; sie kann trotzdem ausgeführt werden. Für **Neues Equipment** an einem bestehenden Raum gilt dagegen die oben beschriebene sofortige Zuordnung mit dem Aktivstatus des Raums.
 
 ### Deaktivieren und wieder aktivieren
 
@@ -243,4 +243,4 @@ Beim bestätigten Löschen gehen unter anderem Fotos, Dokumente, Ausstattung und
 
 ## Welche Angaben verwalte ich in der klassischen Oberfläche?
 
-Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Preise und Tarifkategorie, Fehlermeldung, externe ID und Türschild sowie die **Equipment Schnellerfassung** mit Kopien. Bei bestehenden Bestuhlungen bleiben dort Kosten, Annullierungskosten und Mehrwertsteuer bearbeitbar; bei Beilagen die Bezeichnung und Notifikationstypen. Die gemeinsamen Angaben, Ausstattungszuordnungen, Bestuhlungszuordnungen, Dateien, direkten Berechtigungen, der zugewiesene Ablauf, Erinnerungen und bestehenden Geräte- und Teilraumzuordnungen werden dort nur angezeigt. Die Definition der Workflows selbst bleibt in der klassischen Workflowverwaltung. Feiertage und Öffnungszeiten verwalten Sie unter **Zeiten**. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
+Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Preise und Tarifkategorie, Fehlermeldung, externe ID und Türschild sowie die **Equipment Schnellerfassung** mit Kopien. Bei bestehenden Bestuhlungen bleiben dort Kosten, Annullierungskosten und Mehrwertsteuer bearbeitbar; bei Beilagen die Bezeichnung und Notifikationstypen. Die gemeinsamen Angaben, Ausstattungszuordnungen, Bestuhlungszuordnungen, Dateien, direkten Berechtigungen, der zugewiesene Workflow, Erinnerungen und bestehenden Geräte- und Teilraumzuordnungen werden dort nur angezeigt. Die Definition der Workflows selbst bleibt in der klassischen Workflowverwaltung. Feiertage und Öffnungszeiten verwalten Sie unter **Zeiten**. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
