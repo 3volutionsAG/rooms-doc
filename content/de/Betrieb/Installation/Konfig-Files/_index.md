@@ -91,6 +91,34 @@ enthält die Konfiguration für API und Worker. Beide Komponenten müssen insbes
 
 Der Konfigurationsschlüssel heisst `IdentityServer:RoomsDatabase`. Bei Konfiguration über Umgebungsvariablen entspricht dies `IdentityServer__RoomsDatabase`. Bewahren Sie Zugangsdaten nicht in Beispielen, Skripten oder ungeschützten Dateien auf.
 
+### Signaturschlüssel des Identity Providers
+
+Der integrierte Identity Provider der RoomsPro API signiert Anmeldetokens mit einem eigenen Schlüssel. Die Vorlage `appsettings.json` enthält keinen Schlüssel, und ohne gültigen Schlüssel startet die RoomsPro API nicht. Der Worker benötigt ihn nicht.
+
+Erzeugen Sie den Schlüssel im Installationsverzeichnis der API. Der Befehl benötigt weder Datenbank noch Konfiguration:
+
+```powershell
+Set-Location C:\inetpub\wwwroot\API
+.\RoomsPro.Web.exe keys new
+```
+
+Die Ausgabe beginnt mit der Protokollzeile `Starting web host`. Die Zeile darunter enthält den Schlüssel als durchgehende Hexadezimalzeichenfolge. Übernehmen Sie nur diese Zeile in den bestehenden `IdentityServer`-Abschnitt:
+
+```json
+{
+  "IdentityServer": {
+    "ECDsaKey": "<Ausgabe von keys new>"
+  }
+}
+```
+
+Als Umgebungsvariable lautet der Schlüssel `IdentityServer__ECDsaKey`. Standardmässig verwendet `keys new` die Kurve P-256. Mit `--curve nistP384` oder `--curve nistP521` wählen Sie eine andere Kurve.
+
+- Erzeugen Sie für jede Umgebung einen eigenen Schlüssel. Übernehmen Sie ihn nicht aus Beispielen oder einer anderen Umgebung, auch nicht mit einer kopierten `appsettings.json`.
+- Alle API-Instanzen derselben Umgebung müssen denselben Schlüssel verwenden.
+- Behandeln Sie den Schlüssel wie ein Passwort. Wer ihn kennt, kann Anmeldetokens ausstellen, die die API akzeptiert.
+- Ein neuer Schlüssel macht bereits ausgestellte Tokens ungültig. Ersetzen Sie einen eingerichteten Schlüssel deshalb nur geplant, etwa wenn er offengelegt wurde.
+
 ### Schutz vor wiederholten Anmeldeversuchen
 
 RoomsPro begrenzt fehlgeschlagene Prüfungen von Benutzername und Passwort, persönlichen PINs und QR-Codes. Für Buchungs-PINs am Türschild gilt zusätzlich eine Grenze pro Raum. Diese Grenzen betreffen die Anmeldung über den integrierten Identity Provider der RoomsPro API, nicht die direkte Anmeldung an der Legacy Website oder die Anmeldung beim externen Anbieter, etwa Microsoft.

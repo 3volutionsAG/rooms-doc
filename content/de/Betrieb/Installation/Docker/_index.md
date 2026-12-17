@@ -261,6 +261,14 @@ docker compose -f /opt/rooms/compose.linux.yaml config
 docker compose -f /opt/rooms/compose.linux.yaml pull
 ```
 
+Die API startet nur mit einem eigenen [Signaturschlüssel]({{< relref "Betrieb/Installation/Konfig-Files/_index.md#signaturschlüssel-des-identity-providers" >}}) in `IdentityServer:ECDsaKey`. Erzeugen Sie ihn mit dem API-Image und tragen Sie ihn in `appsettings.json` ein:
+
+```bash
+docker compose -f /opt/rooms/compose.linux.yaml run --rm --no-deps \
+  --entrypoint dotnet rooms-api \
+  RoomsPro.Web.dll keys new
+```
+
 ## Nginx für Hostnamen und TLS konfigurieren
 
 Die folgende Konfiguration ersetzt die Host-Header- und Zertifikat-Bindings aus IIS. Speichern Sie sie als `/opt/rooms/proxy/conf.d/rooms.conf` und ersetzen Sie die beiden Beispiel-DNS-Namen sowie `<Windows-Container-Host>`:
