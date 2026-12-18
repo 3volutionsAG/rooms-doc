@@ -17,7 +17,7 @@ Diese Verwaltung ist von den [Personenkonten]({{< relref "3VROOMS-Module/PlaceMe
 
 ## Wo finde ich die Anwendungen?
 
-Öffnen Sie **Einstellungen → Anwendungen** in der Gruppe **System**. Auf dem Telefon gelangen Sie über **Mehr → Einstellungen** dorthin. Wählen Sie eine Anwendung, um ihre Angaben zu öffnen; am Computer stehen sie neben der Liste, bei wenig Platz in einem eingeblendeten Panel.
+Öffnen Sie **Einstellungen → Anwendungen** in der Gruppe **Austausch**. Auf dem Telefon gelangen Sie über **Mehr → Einstellungen** dorthin. Wählen Sie eine Anwendung, um ihre Angaben zu öffnen; am Computer stehen sie neben der Liste, bei wenig Platz in einem eingeblendeten Panel.
 
 Die Liste ist in **Eigene** und **Mitgeliefert** gegliedert:
 
@@ -25,6 +25,8 @@ Die Liste ist in **Eigene** und **Mitgeliefert** gegliedert:
 - **Mitgeliefert** enthält die Anwendungen der Installation, beispielsweise **Cordivo**, **Altes Rooms**, **Outlook-Add-in**, **Türschilder** oder **API-Dokumentation**. Hier können Sie bei Anwendungen für Personen zusätzliche Rückleitungsadressen hinterlegen. Die festen Angaben, Berechtigungen und Geheimnisse lassen sich auf dieser Seite nicht ändern; auch Sperren ist hier nicht vorgesehen.
 
 Zu jeder Anwendung sehen Sie den Namen und die **Client-ID**, die **Art**, Angaben zum **Geheimnis** und den **Zustand**. **Personen melden sich an** unterscheidet sich von **Ein System meldet sich an**. **Aktiv** bedeutet, dass die Anwendung nicht gesperrt ist; es ist kein Verbindungstest. **Gesperrt** verhindert neue Anmeldungen.
+
+**Gehört zu einer Integration** kennzeichnet beispielsweise den Systemzugang der [SCIM-Provisionierung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md#personen-und-gruppen-provisionieren" >}}). Er entsteht beim Verbinden unter **Integrationen**, nicht über **Anwendung hinzufügen**. Seine Berechtigung gehört zur Integration; zum Wechsel der Zugangsdaten verwenden Sie einen Nachfolger.
 
 ## Eine eigene Anwendung hinzufügen
 
@@ -91,6 +93,17 @@ Nach dem bestätigten **Erneuern** ist das bisherige Geheimnis sofort ungültig.
 4. Schliessen Sie mit **Ich habe es kopiert** und prüfen Sie die Anmeldung in der anderen Anwendung.
 
 Das Erneuern ist eine eigene Aktion und wartet nicht auf **Speichern** für Adressen oder Berechtigungen. Es ist kein Ersatz für das Sperren eines Zugangs.
+
+## Zugang einer Integration erneuern
+
+Für eine Anwendung mit **Gehört zu einer Integration** erneuern Sie den Zugang über **Nachfolger anlegen**. Anders als beim sofortigen Erneuern einer selbst angelegten Personenanwendung erhält der Nachfolger eine **eigene Client-ID** und ein **eigenes Geheimnis**.
+
+1. Öffnen Sie die Anwendung der Integration und wählen Sie unter **Geheimnis** **Nachfolger anlegen**.
+2. Kopieren Sie die einmalig angezeigten Zugangsdaten sicher. Hinterlegen Sie im anderen System **beide** neuen Werte, nicht nur das Geheimnis.
+3. Prüfen Sie im anderen System, dass es sich mit dem Nachfolger anmeldet und die gewünschte Übertragung funktioniert. Die bisherige Anwendung gilt nur bis zum angezeigten Ende, höchstens 30 Tage weiter; planen Sie den Wechsel vor diesem Zeitpunkt.
+4. Öffnen Sie den Nachfolger und wählen Sie erst nach erfolgreicher Umstellung **Wechsel bestätigen**. Der bisherige Zugang wird damit beendet. Prüfen Sie anschliessend die Übertragung erneut.
+
+Soll der Wechsel nicht stattfinden, stellen Sie sicher, dass das andere System noch den bisherigen Zugang verwendet, und wählen Sie am Nachfolger **Nachfolger verwerfen**. Der Nachfolger ist danach nicht mehr nutzbar. Diese Aktionen wirken sofort und warten nicht auf **Speichern**. Zum vollständigen Beenden der Anbindung verwenden Sie **Trennen** an der zugehörigen Integration; das ist kein Zugangsdatenwechsel.
 
 ## Den Zugang sperren oder entsperren
 

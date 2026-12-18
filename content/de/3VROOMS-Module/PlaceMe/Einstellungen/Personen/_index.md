@@ -17,6 +17,8 @@ Nicht bearbeitbare, ausgefüllte Angaben stehen unter **Ändert die Administrati
 
 Die E-Mail-Adresse ist im eigenen Profil bearbeitbar. Übernimmt Ihre Organisation Name und E-Mail-Adresse bei der Anmeldung aus einem Verzeichnis, kann die nächste Anmeldung eine eigene Änderung ersetzen. Lassen Sie in diesem Fall die zugrunde liegenden Kontodaten durch Ihre Administration ändern.
 
+Bei [SCIM-Provisionierung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md#personen-und-gruppen-provisionieren" >}}) führt das Verzeichnis die übertragenen Angaben. Eine lokale Änderung kann beim nächsten Übertragen ersetzt werden, auch wenn das Feld bearbeitbar ist. Lassen Sie solche Korrekturen im Verzeichnis vornehmen. Die **externe ID** setzt das passende Personenänderungsrecht voraus; die eigene Profilbearbeitung allein genügt nicht. Solange importierte Gruppenmitgliedschaften bestehen, lässt sie sich nicht leeren; diese Mitgliedschaften muss zuerst das führende Verzeichnis beenden.
+
 ## Voraussetzung für die Personenverwaltung
 
 Für **Einstellungen → Personen** benötigen Sie **Darf Sektion 'Einstellungen' nutzen** (105) und mindestens eines der folgenden globalen Rechte:
@@ -71,7 +73,7 @@ Bei einem Konflikt in **Mitteilungen** übernimmt **Übernehmen** die gespeicher
 {{< bootstrap-table "table table-striped" >}}
 | Abschnitt | Angaben und Bedeutung |
 | --- | --- |
-| **Person** und **Kontakt** | Unter anderem Name, Initialen, Funktion, E-Mail, Mobile und Adresse. Die Telefonnummer setzt eine Organisationszuordnung voraus. |
+| **Person** und **Kontakt** | Unter anderem Name, Initialen, Funktion, E-Mail, Mobile und Adresse. Die Teile der persönlichen Adresse sind einzeln optional; beispielsweise darf nur der Ort ausgefüllt sein. Die Telefonnummer setzt eine Organisationszuordnung voraus. |
 | **Organisation** | Organisation, Standardkostenträger, Personalnummer und externe ID. Kostenträger mit Anteilen bleiben hier schreibgeschützt; ändern Sie die Aufteilung in der klassischen ROOMS-Oberfläche. |
 | **Buchen** | **Standardstandorte** und **Personen** als persönliche Suchvorgaben, **Personenzahl aus den Teilnehmenden übernehmen** und **Dauer beim Schnellbuchen**. Eine eigene Suchauswahl oder gespeicherte Ansicht kann andere Kriterien vorgeben. Die Vorgaben erweitern keine Buchungsrechte. |
 | **Kalender und Outlook** | **Arbeitszeit** und **Wochenbeginn** für die Kalenderdarstellung sowie die zugänglichen Outlook-Einstellungen. Die Arbeitszeit wird in ganzen Stunden gewählt; **Übliche Zeit** verwendet die angezeigte Organisationsvorgabe. Sie ist keine Öffnungszeit der Ressource. |
@@ -224,7 +226,7 @@ Zum Wiederaktivieren öffnen Sie die Person über die Ansicht **Inaktive** und w
 
 ## Wenn sich eine Änderung nicht speichern lässt
 
-- **Fehler am Feld:** Ergänzen oder korrigieren Sie den genannten Wert. Auch bestehende ungültige E-Mail- oder unvollständige Adressangaben können das Speichern einer anderen Änderung verhindern; lassen Sie diese Angaben bei Bedarf durch die Administration bereinigen.
+- **Fehler am Feld:** Ergänzen oder korrigieren Sie den genannten Wert. Auch eine bestehende ungültige E-Mail-Adresse kann das Speichern einer anderen Änderung verhindern; lassen Sie sie bei Bedarf durch die Administration bereinigen. Die persönliche Adresse muss nicht vollständig ausgefüllt sein.
 - **Diese Änderung darfst du nicht speichern:** Prüfen Sie, ob die erforderlichen Rechte weiterhin bestehen und ob die Person inzwischen deaktiviert wurde.
 - **Keine Verbindung:** Prüfen Sie die Verbindung und den gespeicherten Personenstand, bevor Sie den Vorgang wiederholen. Ein fehlgeschlagener Hinweis ist kein Beleg, dass noch nichts gespeichert wurde.
 

@@ -2,7 +2,7 @@
 title: "Verbindungen, Exportdateien und Automationen verwalten"
 linkTitle: "Integrationen"
 weight: 30
-description: 'Verbindungen verwalten, Buchungsdateien per SFTP versenden und simulierte Erstattungen prüfen'
+description: 'Verbindungen verwalten, Personen und Gruppen aus einem Verzeichnis übernehmen, Buchungsdateien versenden und simulierte Erstattungen prüfen'
 ---
 
 Für einen Dateiversand richten Sie drei getrennte Bausteine ein. Mehrere Automationen können dieselbe Verbindung und dieselbe Exportdatei verwenden.
@@ -15,7 +15,7 @@ Für einen Dateiversand richten Sie drei getrennte Bausteine ein. Mehrere Automa
 | **Automationen** | Eine Automation vom Typ **Datei senden** verschickt eine Exportdatei über eine Verbindung. Sie hat einen eigenen Zielordner, Dateinamen, Versandmodus, Zeitplan, Pausenzustand und Verlauf. |
 {{< /bootstrap-table >}}
 
-Eine Verbindung kann auch einem anderen Zweck dienen. Für [Türregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}) steht **Türsystem (Simulator)** zur Verfügung; es öffnet keine echten Türen. **Zahlungsanbieter (Simulator)** dient zum Prüfen von Erstattungen vorausbezahlter Buchungen und bewegt kein echtes Geld.
+Eine Verbindung kann auch einem anderen Zweck dienen. Mit **SCIM-Provisioning** übernimmt cordivo Personen und Gruppen aus einem Verzeichnis, beispielsweise Microsoft Entra ID; siehe [Personen und Gruppen provisionieren](#personen-und-gruppen-provisionieren). Für [Türregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}) steht **Türsystem (Simulator)** zur Verfügung; es öffnet keine echten Türen. **Zahlungsanbieter (Simulator)** dient zum Prüfen von Erstattungen vorausbezahlter Buchungen und bewegt kein echtes Geld.
 
 ## Voraussetzung
 
@@ -35,6 +35,52 @@ Die Buchungsauswahl einer Exportdatei ist nicht auf Ihre persönlichen Buchungs-
 An einer Verbindung zeigt **Automationen** zunächst bis zu drei passende Einträge. **Automation suchen**, **Braucht dich** und **Pausiert** grenzen die Anzeige ein; **Alle … Automationen anzeigen** öffnet die vollständige Liste. Beim Öffnen einer Automation führt der Rückweg zur Verbindung mit derselben Listenauswahl zurück. Das Durchsuchen startet keinen Versand.
 
 Die angegebene **Zeitzone der Installation** gilt für Integrationsanzeigen, relative Filtertage wie **Heute**, Zeitpläne und die Datums-/Zeitplatzhalter im Dateinamen. Sie ist unabhängig von Ihrer Profilzeitzone. Eine ausdrücklich konfigurierte Datumsumformung kann stattdessen die Zeitzone der Ressource oder UTC verwenden.
+
+## Personen und Gruppen provisionieren
+
+**SCIM-Provisioning** lässt einen Identity Provider wie Microsoft Entra ID Personen und Gruppen in cordivo anlegen, ändern, deaktivieren und löschen. Diese Übernahme richtet weder die Anmeldung beim Identity Provider noch den Outlook-Kalenderabgleich ein. Eine Installation kann nur eine SCIM-Verbindung haben.
+
+### Vor dem Verbinden klären
+
+- Stimmen Sie mit der Verzeichnisadministration ab, welche Personen und Gruppen sie verwaltet und welche Angaben sie liefert. Die Verbindung allein startet keine Übernahme; die Auswahl und Ausführung liegen beim Identity Provider, nicht bei einer cordivo-Automation.
+- Lassen Sie die technische Einrichtung und die Zuordnung zum Anmeldekonto prüfen. Eine übernommene Kontobezeichnung muss zur Anmeldung über den eingerichteten Identity Provider passen; die E-Mail-Adresse allein ist dafür kein Nachweis.
+- Lassen Sie vor der Übernahme vorhandener Personen und Gruppen die Zuordnung zum Verzeichnis durch das Betriebsteam prüfen. Starten Sie nicht parallel einen weiteren führenden Personenimport.
+- Für das dauerhafte Löschen von Personen muss das Betriebsteam einen Archivbenutzer eingerichtet haben. Stimmen Sie die Löschregeln mit den Datenschutzvorgaben Ihrer Organisation ab.
+
+{{% alert title="Das Verzeichnis führt die übernommenen Daten" color="warning" %}}
+Übertragene Angaben können lokale Änderungen ersetzen, auch wenn ein Personenfeld in cordivo bearbeitbar ist. Korrigieren Sie solche Angaben im führenden Verzeichnis. Deaktivieren lässt Buchungen bestehen. Dauerhaftes Löschen entfernt die Person und ihre personenbezogenen Verlaufsdaten; gemeinsam verwendete Datensätze und Teilnahmen werden dem Archivbenutzer zugeordnet. Begrenzen und prüfen Sie deshalb die Auswahl beim Identity Provider vor dem ersten Lauf.
+{{% /alert %}}
+
+### SCIM-Verbindung anlegen
+
+1. Öffnen Sie **Einstellungen → Austausch → Integrationen** und wählen Sie **Connector verbinden**.
+2. Wählen Sie unter **Personen und Gruppen** **SCIM-Provisioning**.
+3. Geben Sie einen **Namen** ein und prüfen Sie die beiden Schalter unten. Beide sind zunächst eingeschaltet.
+4. Wählen Sie **Verbinden**. Kopieren Sie die angezeigte **Client-ID** und das **Geheimnis** in die sichere Konfiguration des Identity Providers, bevor Sie den Dialog mit **Ich habe es kopiert** schliessen. Das Geheimnis wird nur einmal angezeigt. Geben Sie es nicht in Tickets, E-Mails oder Screenshots weiter.
+5. Lassen Sie beim Identity Provider zuerst einzelne zugewiesene Personen und Gruppen provisionieren. Prüfen Sie danach deren Angaben und Mitgliedschaften in cordivo, bevor die regelmässige Übernahme beginnt.
+
+**Verbinden** bestätigt bei SCIM keinen erfolgreichen Zugriff vom Identity Provider auf cordivo. Prüfen Sie diesen beim Provider. Ein verlorenes Geheimnis lässt sich nicht wieder anzeigen; verwenden Sie den [Nachfolger unter Anwendungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Anwendungen/_index.md#zugang-einer-integration-erneuern" >}}), statt die Verbindung auf Verdacht neu anzulegen.
+
+### Einstellungen und übernommene Zuordnungen
+
+An der Verbindung öffnen Sie **Einstellungen → Ändern** und bestätigen die geänderten Schalter mit **Prüfen und speichern**. Auch diese Bestätigung prüft bei SCIM keinen Zugriff des Identity Providers. Die folgenden Regeln gelten für die Standardzuordnung:
+
+{{< bootstrap-table "table table-striped" >}}
+| Schalter | Wirkung |
+| --- | --- |
+| **Unbekannte Organisationen anlegen** | Ein unbekannter Firmenname legt eine interne Organisation an. Ausgeschaltet bleibt bei einem unbekannten Namen die bisherige Zuordnung unverändert. |
+| **Unbekannte Kostenstellen anlegen** | Die Kostenstelle wird mit der **Nummer** eines Kostenträgers verglichen, nicht mit dessen Beschreibung. Ein unbekannter Wert legt einen importierten, verrechenbaren Kostenträger mit diesem Wert als Nummer und Beschreibung an. Ausgeschaltet bleiben bei einem unbekannten Wert die bisherigen Kostenträger unverändert. |
+{{< /bootstrap-table >}}
+
+Ohne gelieferte Organisation oder Kostenstelle erhält eine neue provisionierte Person keine entsprechende Zuordnung. Bei bestehenden Personen kann das ausdrückliche Leeren durch das Verzeichnis die Organisationszugehörigkeit beenden beziehungsweise die Kostenträgerzuordnung entfernen. Eine geänderte Kostenstelle ersetzt die bisherigen Kostenträger durch einen einzelnen mit 100 Prozent Anteil. Liefert das Verzeichnis unverändert die Nummer des Hauptkostenträgers zurück, bleibt eine vorhandene Aufteilung erhalten. Stimmen Sie Vorgabewerte und das Leeren von Angaben mit der Verzeichnisadministration ab.
+
+Vom Verzeichnis hinzugefügte Gruppenmitgliedschaften erscheinen als **Aus der Schnittstelle** und lassen sich in cordivo nicht manuell entfernen. Ändern Sie sie beim Identity Provider. Manuelle Mitgliedschaften von Personen ausserhalb der Provisionierung werden dadurch nicht pauschal übernommen. Die [Gruppenverwaltung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#mitglieder-hinzufügen-und-entfernen" >}}) bleibt für manuelle Zuordnungen getrennt zuständig.
+
+### Abgelehnte Übernahmen prüfen und die Verbindung trennen
+
+Unter **Verlauf → Fehler** der Verbindung zeigt **Provisionierung abgelehnt** die externe ID der betroffenen Person oder Gruppe und den Ablehnungsgrund. Bei Entra ist dies die Objekt-ID. Prüfen Sie zusätzlich das Provisionierungsprotokoll beim Identity Provider: Derselbe Fehlertext zum selben Datensatz wird in cordivo höchstens einmal innerhalb von 24 Stunden eingetragen. Ein fehlender neuer Eintrag beweist deshalb keinen erfolgreichen Wiederholungsversuch. Beachten Sie auch den gewählten Verlaufszeitraum.
+
+**Trennen** beendet die SCIM-Provisionierung und entfernt die zugehörigen Anwendungen samt Zugang. Vorhandene Personen, Gruppen und ihre gespeicherten Daten bleiben erhalten; Trennen ist kein Rückgängigmachen der Übernahme. Stimmen Sie das Abschalten mit der Verzeichnisadministration ab und prüfen Sie danach den Zustand der Verbindung. Für einen geplanten Zugangsdatenwechsel verwenden Sie stattdessen den Nachfolger unter **Anwendungen**.
 
 ## SFTP-Verbindung einrichten
 
