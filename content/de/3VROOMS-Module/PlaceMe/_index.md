@@ -103,6 +103,8 @@ Die Suche berücksichtigt die längste zugewiesene Vorbereitungsfrist des Raums 
 
 **Zur gewünschten Zeit nicht verfügbar** bedeutet, dass kein passender buchbarer Zeitraum gefunden wurde. Das kann an einer Belegung, am Buchungsfenster, an weiteren Regeln oder an fehlenden Buchungsrechten liegen. Ein leerer Zeitstrahl allein beweist deshalb keine Buchbarkeit. Ohne Buchungsvorschlag öffnen Sie im Kalender über den Ressourcennamen die Rauminformationen, in der Liste über **Details**. Damit wird keine Buchung begonnen. Ändern Sie bei Bedarf Suchzeit oder Kriterien. Die Anzeige erweitert weder Ihre Rechte noch die Auswahl auf inaktive Ressourcen.
 
+Im **Kalender** können Sie bei einer solchen Ressource auch eine andere freie Stelle wählen oder einen Zeitraum markieren. Dafür benötigen Sie Buchungsrechte für den gewählten Zeitpunkt; ein fehlender Suchvorschlag allein sperrt die Kalenderauswahl nicht. Zeitlich begrenzte Rechte und das Recht zum Buchen in der Vergangenheit gelten weiterhin, gegebenenfalls unter Berücksichtigung des Vorlaufs. Bekannte Belegungen und Beschränkungen können die Auswahl verhindern. Sind die Kalenderdaten für den gewählten Ausschnitt noch nicht geladen, kann sich trotzdem ein Entwurf öffnen. Erst die erfolgreiche Buchungsaktion bestätigt, dass der gewählte Zeitraum gebucht wurde.
+
 Mit **Jetzt** wird das Zeitfenster anhand der aktuellen Uhrzeit neu gesetzt. Die Uhrzeit läuft während der geöffneten Seite nicht fortlaufend mit. Die Pfeile beim Zeitraum verschieben ihn um seine Länge und wählen dabei feste Daten. Zeitraum und Zeitfenster stehen auch im Seitenlink. Prüfen Sie diese nach dem Öffnen eines Links oder einer gespeicherten Ansicht.
 
 Weitere Ergebnisse werden beim Scrollen nachgeladen. Die angezeigte Ressourcenanzahl bezieht sich auf bereits geladene Ergebnisse.
@@ -118,7 +120,7 @@ Die Seite öffnet standardmässig mit **Kalender**. Sie können zu **Liste** wec
 #### Raumkombinationen im Kalender erkennen
 
 - **Verbund** kennzeichnet einen kombinierten Raum.
-- **Teilraum** steht unter dem Namen eines zugehörigen Teilraums. Jeder Raum hat eine eigene Kalenderzeile mit seiner Belegung und ist bei einem passenden Buchungsvorschlag einzeln auswählbar.
+- **Teilraum** steht unter dem Namen eines zugehörigen Teilraums. Jeder Raum hat eine eigene Kalenderzeile mit seiner Belegung. Sie können ihn über einen passenden Buchungsvorschlag oder eine erlaubte freie Stelle in seiner Kalenderzeile einzeln auswählen.
 
 Innerhalb desselben Verfügbarkeitsbereichs stehen bereits geladene Teilräume eingerückt nach ihrem Verbund. Verfügbare und unter **Zur gewünschten Zeit nicht verfügbar** aufgeführte Räume bleiben getrennt. Ist in diesem Bereich kein zugehöriger Verbund geladen, bleibt die Kennzeichnung **Teilraum** ohne Einrückung sichtbar. Das kann etwa an einem Filter liegen oder daran, dass der Verbund noch nicht geladen ist oder im anderen Verfügbarkeitsbereich steht. Beim Nachladen kann sich die Reihenfolge entsprechend ändern.
 
