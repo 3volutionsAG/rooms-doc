@@ -199,23 +199,24 @@ Für den direkt aus dem Internet erreichbaren Nginx im [Docker-Beispiel]({{< rel
 
 ### Viele SQL-Befehle pro API-Anfrage untersuchen
 
-Die RoomsPro API protokolliert eine Warnung, wenn eine HTTP-Anfrage mehr als **50 SQL-Befehle** ausführt. Die Meldung nennt HTTP-Methode, Endpunkt, Anzahl und Warnschwelle. Suchen Sie in den konfigurierten API-Logs nach dem Kontext `RoomsPro.Infrastructure.Observability.SqlCommandCountMiddleware`. Statische Dateien und Hintergrundaufträge des Workers gehören nicht zu dieser Anfragezählung.
+Die RoomsPro API protokolliert standardmässig eine Warnung, wenn eine **GET- oder HEAD-Anfrage mehr als 25 SQL-Befehle** ausführt. Für **alle anderen HTTP-Methoden** gilt eine Schwelle von **50 SQL-Befehlen**. Die Meldung nennt HTTP-Methode, Endpunkt, Anzahl und Warnschwelle. Suchen Sie in den konfigurierten API-Logs nach dem Kontext `RoomsPro.Infrastructure.Observability.SqlCommandCountMiddleware`. Statische Dateien und Hintergrundaufträge des Workers gehören nicht zu dieser Anfragezählung.
 
 Die Anzahl ist ein Diagnosehinweis, kein Zeitlimit und keine Buchungssperre. Eine Warnung allein bedeutet weder, dass die Anfrage fehlgeschlagen ist, noch dass eine Buchung fehlt. Prüfen Sie Antwort, gespeicherten Buchungsstand und Häufigkeit der Meldung. Geben Sie bei wiederholten Verzögerungen Endpunkt, Anzahl und Zeitpunkt an den Support weiter; wiederholen Sie eine Buchung nicht allein wegen dieser Warnung.
 
-Die Schwelle konfigurieren Sie mit `Observability:SqlClient:WarnAboveCommandsPerRequest`. Dieses Beispiel zeigt den Standardwert. Ergänzen Sie den Abschnitt in der vorhandenen `appsettings.operator.json`, ohne andere Einstellungen zu ersetzen:
+Die Schwellen konfigurieren Sie getrennt mit `Observability:SqlClient:WarnAboveCommandsPerReadRequest` für GET/HEAD und `Observability:SqlClient:WarnAboveCommandsPerWriteRequest` für alle anderen Methoden. Die HTTP-Methode entscheidet über die Schwelle, nicht der Inhalt der Anfrage. Dieses Beispiel zeigt die Standardwerte. Ergänzen Sie den Abschnitt in der vorhandenen `appsettings.operator.json`, ohne andere Einstellungen zu ersetzen:
 
 ```json
 {
   "Observability": {
     "SqlClient": {
-      "WarnAboveCommandsPerRequest": 50
+      "WarnAboveCommandsPerReadRequest": 25,
+      "WarnAboveCommandsPerWriteRequest": 50
     }
   }
 }
 ```
 
-Nur eine **höhere** Anzahl löst die Warnung aus; `0` oder ein negativer Wert schaltet diese Warnung aus, nicht die Zählung. Als Umgebungsvariable lautet der Schlüssel `Observability__SqlClient__WarnAboveCommandsPerRequest`. Verteilen Sie die Änderung wie unter [Konfiguration verteilen und prüfen](#konfiguration-verteilen-und-prüfen) beschrieben und starten Sie die betroffenen API-Instanzen im abgestimmten Wartungsfenster neu. Erhöhen oder deaktivieren Sie die Schwelle nicht als erste Massnahme gegen Verzögerungen: Das beschleunigt die Anfrage nicht.
+Nur eine **höhere** Anzahl löst die Warnung aus; `0` oder ein negativer Wert schaltet die Warnung für die jeweilige Methodengruppe aus, nicht die Zählung oder die Warnung für die andere Gruppe. Als Umgebungsvariablen lauten die Schlüssel `Observability__SqlClient__WarnAboveCommandsPerReadRequest` und `Observability__SqlClient__WarnAboveCommandsPerWriteRequest`. Verteilen Sie die Änderung wie unter [Konfiguration verteilen und prüfen](#konfiguration-verteilen-und-prüfen) beschrieben und starten Sie die betroffenen API-Instanzen im abgestimmten Wartungsfenster neu. Erhöhen oder deaktivieren Sie die Schwellen nicht als erste Massnahme gegen Verzögerungen: Das beschleunigt die Anfrage nicht.
 
 Bei eingerichteter OpenTelemetry-Ausgabe steht die Anzahl zusätzlich als Span-Attribut `rooms.sql_commands` und als Histogramm `rooms.http.server.request.sql_commands` nach Route und HTTP-Methode zur Verfügung. Die Warnung benötigt keinen Telemetrieexport; ihre Sichtbarkeit hängt von den konfigurierten Logstufen und Logzielen ab. Für die Anzahl müssen Sie weder SQL-Anweisungstexte noch Abfrageparameter aufzeichnen.
 
