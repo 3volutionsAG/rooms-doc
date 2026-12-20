@@ -34,6 +34,7 @@ Bei **Für dich ist noch nichts freigeschaltet.** prüfen Sie das angezeigte Kon
 
 - **Buchen**, um Ressourcen und passende freie Zeitfenster zu suchen.
 - **Übersichten**, um vorhandene Buchungen zu filtern, zu öffnen und im erlaubten Umfang zu bearbeiten oder zu annullieren.
+- **Aufgaben**, um Buchungen zu bestätigen, Bestellungen zu entscheiden oder [Aufträge Ihrer Teams vor Ort zu erledigen]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/_index.md" >}}). Die Register erscheinen nach Ihren jeweiligen Rechten. Für Aufträge sind keine Buchungsrechte erforderlich.
 
 Unter **Start** finden Sie **Heute**, **Kommende**, **Wartet auf andere**, **Vergangene** und **Serien**. Unter **Serien** öffnen Sie Ihre organisierten ROOMS-Serien mit kommenden Terminen; siehe [Serien buchen und verwalten]({{< relref "3VROOMS-Module/PlaceMe/Serien/_index.md" >}}). Auf dem Telefon öffnen Sie **Start** in der unteren Navigation und **Übersichten** über **Mehr → Übersichten**. Auch die Buchungskarte auf **Heute** öffnet die jeweilige Buchung.
 
@@ -374,7 +375,7 @@ Annullieren und No-show annullieren auch die Bestellung; es können Gebühren en
 
 Entscheiden darf die unter **Genehmigung durch** genannte Person oder ihre in ROOMS eingetragene direkte Stellvertretung. Ein Recht zum Bestätigen oder Bearbeiten der Raumbuchung ist dafür nicht erforderlich; die Aufgabe erlaubt keine allgemeine Buchungsbearbeitung. Die Bestellung muss noch ausstehen, Positionen enthalten und die Buchung darf nicht gesperrt sein. Die Entscheidung gilt für die ganze Bestellung, nicht für einzelne frei wählbare Positionen.
 
-Unter **Aufgaben → Bestellungen** finden Sie Ihre ausstehenden Bestellgenehmigungen. Wer keine Buchungen bestätigen darf, sieht dort nur **Bestellungen** statt zusätzlich **Zu bestätigen**. Die Zahl bei **Aufgaben** zählt beide Aufgabenarten zusammen. Auf **Start → Heute → Zu erledigen** erscheinen bis zu drei Buchungsbestätigungen und **Catering freigeben** gemischt nach Dringlichkeit: zuerst die früheste Frist, sonst der früheste Beginn. **Ansehen** öffnet die betreffende Bestellung unter **Aufgaben → Bestellungen**.
+Unter **Aufgaben → Bestellungen** finden Sie Ihre ausstehenden Bestellgenehmigungen. **Zu bestätigen** erscheint zusätzlich mit dem Buchungsbestätigungsrecht, **Aufträge** mit dem entsprechenden Teamzugang. Die Zahl bei **Aufgaben** fasst die verfügbaren Aufgabenarten zusammen. Auf **Start → Heute → Zu erledigen** erscheinen bis zu drei Buchungsbestätigungen und **Catering freigeben** gemischt nach Dringlichkeit: zuerst die früheste Frist, sonst der früheste Beginn. **Ansehen** öffnet die betreffende Bestellung unter **Aufgaben → Bestellungen**.
 
 1. Öffnen Sie bei der Bestellung **Ansehen**. Prüfen Sie Buchung, Raum, Zeitraum, bestellende Person und die Positionen. Das Panel zeigt **Summe nach dem Freigeben** sowie vorhandene **Kostenträger**. **Nach Verbrauch** kennzeichnet noch nicht abschliessend bezifferte Positionen.
 2. Prüfen Sie durchgestrichene Positionen und **Bestellbar bis …**. Diese Positionen fallen beim Freigeben weg. Prüfen Sie deshalb vor der Entscheidung, welche Positionen und welche Summe danach bleiben.
