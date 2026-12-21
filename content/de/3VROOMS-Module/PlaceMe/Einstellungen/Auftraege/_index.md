@@ -81,6 +81,8 @@ Die Probe ist keine Zusicherung, dass bereits von Hand geplante Arbeit erkannt o
 
 Die Nachplanung gehört zum Einschalten. Das blosse Bearbeiten einer bereits eingeschalteten Regel löst keine solche Nachplanung aus.
 
+Buchungsänderungen werden zeitversetzt in die Aufträge übernommen. Dabei gilt der zu diesem Zeitpunkt gespeicherte Regelstand, auch wenn die Buchungsänderung vor der Regeländerung gespeichert wurde. Stimmen Sie Änderungen an aktiven Regeln deshalb mit der Disposition ab und prüfen Sie die anschliessend nachgeführten Aufträge. Dies gilt für Buchungen aus cordivo und der klassischen Oberfläche.
+
 ## Mehrere Regeln, Ausschalten und vorhandene Arbeit
 
 Passende übereinstimmende Regeln erzeugen für denselben Termin, dasselbe Gerät und denselben Arbeitsgang nicht mehrfach denselben automatischen Auftrag. Widersprüchliche Vorgaben und mehrere mögliche Räume werden der Disposition zur Klärung vorgelegt. Die Reihenfolge der Karten ist deshalb kein Ersatz für eine eindeutige Regelgestaltung.

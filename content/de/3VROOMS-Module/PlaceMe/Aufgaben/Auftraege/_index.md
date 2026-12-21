@@ -45,6 +45,8 @@ Ein manueller Auftrag ist unabhängig von einer Buchung, Bestellung und Preisber
 
 Über **Zuweisen** beziehungsweise die Zuständigkeitsauswahl im Auftrag ändern Sie die verantwortliche Person. Zur Auswahl stehen aktive Teammitglieder mit den passenden Ausführungsrechten. Die Disposition darf auch dann zuweisen, wenn das Team keine Selbstübernahme erlaubt. Während ein Gerät im Auftrag unterwegs ist, sind Neuzuweisung und **Auftrag abgeben** gesperrt; klären Sie zuerst den Geräteverbleib und den regulären Abschluss oder die zulässige Lagerfreigabe.
 
+Personen ohne Vor- und Nachnamen erscheinen mit ihrer E-Mail-Adresse, ersatzweise mit dem Anmeldenamen oder **Person ohne Namen**. Der Verlauf hält die Personenbezeichnung zum Zeitpunkt der jeweiligen Aktion fest; spätere Namensänderungen ändern vorhandene Einträge nicht.
+
 Wer einen freien Auftrag unter **Zum Übernehmen** auswählt, verwendet **Übernehmen**, bei einer Abholung **Abholung übernehmen**. Bei gleichzeitigen Zuweisungen oder Übernahmen gilt die erste erfolgreiche Zuordnung. Meldet cordivo eine zwischenzeitliche Änderung, prüfen Sie den neu geladenen Auftrag, bevor Sie nochmals handeln.
 
 Nach erledigter manueller Arbeit bestätigt die zuständige Person **Erledigt**. Die Disposition kann einen manuellen Auftrag über **… → Auftrag aufheben** mit einer Begründung abschliessen. Das annulliert keine Buchung.
@@ -88,6 +90,10 @@ Ein Einrichtungsauftrag zeigt unter **Aufbau** die gewünschte Bestuhlung und de
 4. Prüfen Sie den Aufbau und bestätigen Sie **Raum bereit**. Das ist erst möglich, wenn alle erforderlichen Schritte erledigt sind und keine Buchungsänderung mehr übernommen werden muss.
 
 Bei geänderter Personenzahl bleibt bereits bestätigtes Material berücksichtigt. Die offenen Zeilen verlangen die Differenz, beispielsweise **2 weitere Stühle stellen** oder das Wegräumen überzähliger Stücke. Materialänderungen öffnen die Prüfungen erneut. Eine andere Bestuhlungsform zeigt, was bereits steht und was neu gebraucht wird.
+
+Für den Bedarf zählt die letzte definitive Fassung der Buchung. Wird die Buchung danach provisorisch, bleibt dieser Bedarf im Auftrag erhalten; der Verlauf zeigt **Buchung nicht mehr definitiv**. Stimmen Sie die weitere Ausführung mit der Disposition ab. Die provisorische Fassung ist keine Absage und ersetzt den zuletzt definitiven Aufbau nicht.
+
+Bei **Die Buchung wurde inzwischen geändert. Bitte kurz aktualisieren.** aktualisieren Sie den Auftrag und prüfen die nachgeführten Mengen und offenen Schritte. Bestätigen Sie **Raum bereit** erst gegen diesen Stand, auch wenn bereits eine spätere provisorische Fassung der Buchung angezeigt wird.
 
 Nach **Raum bereit** führen weitere Änderungen an Raum, Form oder Material zu einem verknüpften Folgeauftrag. Die Fertigmeldung im ursprünglichen Auftrag bleibt im Verlauf. Ein automatischer Rückbau nach Ende der Buchung ist nicht Teil dieses Ablaufs; planen Sie nötige Rückbauarbeit separat.
 

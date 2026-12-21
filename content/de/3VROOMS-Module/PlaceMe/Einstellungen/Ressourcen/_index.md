@@ -45,6 +45,8 @@ Bei fixem Equipment und Teilräumen stammen Standort und Aktivstatus vom überge
 
 Änderungen an unterschiedlichen Feldern kann cordivo zusammenführen und speichern. Bei abweichenden Änderungen desselben Feldes erscheint **Inzwischen von jemand anderem gespeichert** mit dem gespeicherten Wert. **Übernehmen** setzt diesen Wert in Ihren Entwurf. Möchten Sie Ihren eigenen Wert behalten, prüfen Sie ihn und speichern Sie erneut bewusst. Prüfen Sie bei Listen wie Fotos, Bestuhlungen oder Sperrzeiten die ganze betroffene Liste, nicht nur den zuletzt bearbeiteten Eintrag.
 
+Eine zwischenzeitliche Buchung ist keine Änderung der Ressourcenangaben. Sie können den geöffneten Ressourcenentwurf auch dann speichern, wenn inzwischen jemand den Raum gebucht hat. Die Prüfung tatsächlicher Änderungen an der Ressource bleibt bestehen.
+
 Für Türen gilt eine eigene Konfliktbehandlung; siehe [Türzuordnungen speichern]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md#türen-zuordnen" >}}).
 
 ### Lange Ressourcenlisten öffnen
@@ -101,7 +103,7 @@ Die angezeigte Anzahl nennt die Ressourcen, die den Workflow verwenden. Den Work
 
 Bei **Workflow lässt sich noch nicht wechseln** könnten offene Buchungen im neuen Workflow nicht mehr bestätigt werden. Lassen Sie diese mit den nötigen Buchungsrechten zuerst bestätigen oder annullieren, oder wählen Sie einen passenden Workflow. **Buchungen ansehen** erscheint nur, wenn Sie die betroffenen Buchungen in der Liste sehen dürfen; die gefilterte Liste kann zusätzlich mitbelegte Buchungen eines zusammengelegten Raums enthalten. Fehlt der Link, wenden Sie sich an die zuständige Buchungsadministration.
 
-Die Prüfung erfolgt auch beim Speichern. Eine abgebrochene Rückfrage oder ein abgelehnter Wechsel lässt Ihre ungespeicherten Eingaben offen. Verlassen Sie sich bei gleichzeitig neu angelegten Buchungen nicht auf eine vollständig abgeschlossene Bestandsprüfung; prüfen Sie wartende Buchungen nach dem Wechsel nochmals.
+Die Prüfung erfolgt auch beim Speichern und berücksichtigt dabei zwischenzeitlich gespeicherte Buchungen. Eine abgebrochene Rückfrage oder ein abgelehnter Wechsel lässt Ihre ungespeicherten Eingaben offen. Prüfen Sie wartende Buchungen nach einem erfolgreichen Wechsel separat; ihr Status bleibt erhalten.
 
 ### Erinnerungen und Verfall einstellen
 
