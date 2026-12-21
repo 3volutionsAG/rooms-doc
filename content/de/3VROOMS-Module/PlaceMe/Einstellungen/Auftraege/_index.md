@@ -40,7 +40,7 @@ Warten Sie auch vor einem Bereichswechsel, Neuladen oder Schliessen des Browsers
 | **Vor Ort** | Anweisung für den jeweiligen Arbeitsgang. |
 | **Abhaken** beim Bringen | Optionaler Prüfpunkt, beispielsweise **Bild und Ton geprüft**. |
 
-Die Zeitabstände erlauben höchstens sieben Tage. Planen Sie eine realistische Rückgabe: Ein ausgegebenes Gerät bleibt bis zur bestätigten Rücknahme oder zulässigen Lagerfreigabe gesperrt, nicht bloss bis zum Buchungsende.
+Die Zeitabstände erlauben höchstens sieben Tage. Die Rückgabefrist plant die Arbeit, nicht die Buchbarkeit: Ein Gerät bleibt bei freien Buchungszeiten auch dann buchbar, wenn seine Rückgabe noch nicht gemeldet ist. Der nächste Bringauftrag nennt gegebenenfalls den Raum, in dem es noch steht. Stimmen Sie Rückgabe und direkte Weitergabe mit dem Team ab.
 
 ### Raum einrichten
 
@@ -87,4 +87,4 @@ Buchungsänderungen werden zeitversetzt in die Aufträge übernommen. Dabei gilt
 
 Passende übereinstimmende Regeln erzeugen für denselben Termin, dasselbe Gerät und denselben Arbeitsgang nicht mehrfach denselben automatischen Auftrag. Widersprüchliche Vorgaben und mehrere mögliche Räume werden der Disposition zur Klärung vorgelegt. Die Reihenfolge der Karten ist deshalb kein Ersatz für eine eindeutige Regelgestaltung.
 
-Das Ausschalten stoppt die Regel für weitere Auswertungen; es annulliert nicht unmittelbar bereits geplante Aufträge. Verwenden Sie es nicht zum Rückrufen laufender Arbeit oder zum Freigeben ausgegebener Geräte. Stimmen Sie Änderungen mit der Disposition ab und prüfen Sie bei späteren Buchungsänderungen auch die aktualisierten Aufträge. Dasselbe gilt, bevor Sie eine Regel entfernen.
+Das Ausschalten stoppt die Regel für weitere Auswertungen; es annulliert nicht unmittelbar bereits geplante Aufträge und bestätigt keine Geräterückgabe. Stimmen Sie Änderungen und den Geräteverbleib mit der Disposition ab und prüfen Sie bei späteren Buchungsänderungen auch die aktualisierten Aufträge. Dasselbe gilt, bevor Sie eine Regel entfernen.
