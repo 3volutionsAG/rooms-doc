@@ -11,4 +11,4 @@ Unter **Aufgaben** sehen Sie die für Sie freigeschalteten Register:
 - **Bestellungen** für Ihre Bestellgenehmigungen; siehe [Catering und Services]({{< relref "3VROOMS-Module/PlaceMe/_index.md#cateringbestellung-freigeben-oder-ablehnen" >}}).
 - **Aufträge** für die [Arbeit Ihrer Teams vor Ort]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/Auftraege/_index.md" >}}), etwa Geräte bringen, zurücknehmen oder Räume einrichten.
 
-Jeder Bereich hat eigene Rechte und Entscheidungen. Die Erledigung eines Auftrags bestätigt weder eine Buchung noch eine Bestellung.
+Buchungsbestätigungen und Bestellgenehmigungen haben eigene Rechte und Entscheidungen. Für Aufträge benötigen Sie die Mitgliedschaft im zuständigen [Serviceteam]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md" >}}); dort wird auch festgelegt, wer zuweisen darf. Die Erledigung eines Auftrags bestätigt weder eine Buchung noch eine Bestellung.

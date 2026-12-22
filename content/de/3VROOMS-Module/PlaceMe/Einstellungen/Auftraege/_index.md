@@ -10,7 +10,7 @@ Unter **Einstellungen → Regeln → Aufträge** legen Sie fest, wann aus Buchun
 ## Voraussetzung
 
 - Sie benötigen **Einstellungen** (105; klassisch **Darf Sektion 'Einstellungen' nutzen**) und **Systemeinstellungen** (26; klassisch **Darf Konfiguration System verwalten**).
-- Das zuständige Team ist als [Gruppe]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md" >}}) mit seinen Mitgliedern eingerichtet. Zum Ausführen und Disponieren benötigen diese die [passenden örtlichen Auftragsrechte]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/Auftraege/_index.md#voraussetzung" >}}). Das Auswählen einer Gruppe in der Regel erteilt diese Rechte nicht.
+- Das zuständige [**Serviceteam**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md" >}}) ist mit seinen Mitgliedern eingerichtet. Die Mitgliedschaft erlaubt die Arbeit am Auftrag; **Wer zuweisen darf** legt die Disposition fest. Gewöhnliche Gruppen stehen als Team nicht zur Wahl. Das Auswählen des Teams in der Regel fügt keine Mitglieder hinzu und erteilt keine Dispositionsfreigabe.
 - Für **Geräte bringen** sind die mobilen Geräte und ihre Standorte eingerichtet.
 - Für **Raum einrichten** hat der Raum unter **Bestuhlungen** einen bestimmbaren Standard und die gewünschte abweichende Bestuhlung. Ohne Bestuhlung oder Raumstandard entsteht daraus kein Einrichtungsauftrag.
 

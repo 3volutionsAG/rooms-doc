@@ -9,15 +9,15 @@ Unter **Aufgaben → Aufträge** bearbeiten Technik und Hausdienst ihre Arbeit v
 
 ## Voraussetzung
 
-Sie sind in cordivo angemeldet und Mitglied der Gruppe, die im Auftrag als **Team** steht. Zusätzlich benötigen Sie die passenden örtlichen Rechte für den Standort beziehungsweise die Ressource:
+Sie sind in cordivo angemeldet und Mitglied des **Serviceteams**, das im Auftrag als **Team** steht. Die Administration richtet Mitglieder und Arbeitsverteilung unter [**Einstellungen → Serviceteams**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md" >}}) ein. Für die Arbeit am Auftrag sind keine zusätzlichen örtlichen Auftragsrechte erforderlich.
 
-| Recht im Bereich **Aufträge** | Wozu dient es? |
+| Zugang im Serviceteam | Was ist möglich? |
 | --- | --- |
-| **Aufträge sehen** (1019) | Aufträge der eigenen Teams lesen. |
-| **Aufträge ausführen** (1020) | Zugewiesene Arbeit erledigen, Schritte bestätigen und Probleme melden. Freie Aufträge selbst übernehmen, wenn das Team dies erlaubt. |
-| **Aufträge disponieren** (1021) | Aufträge erstellen, zuweisen, neu zuteilen und Klärungsfälle entscheiden. |
+| Mitglied | Aufträge des Teams lesen. Eigene zugewiesene Arbeit erledigen, Schritte bestätigen und Probleme melden. |
+| Mitglied, Selbstübernahme im Team eingeschaltet | Freie Aufträge des Teams selbst übernehmen. |
+| Mitglied unter **Wer zuweisen darf** | Zusätzlich Aufträge für dieses Team erstellen, zuweisen, neu zuteilen und Klärungsfälle entscheiden. |
 
-Ausführen und Disponieren erlauben auch das Lesen im jeweiligen Geltungsbereich. **Disponieren allein erlaubt nicht, eine Bereitstellung oder Rückgabe zu bestätigen.** Bei Gerätewegen müssen die Ausführungsrechte zu den benötigten Orten passen, etwa zum Lager und zum Zielraum. Die Administration richtet [Rollen und Zuweisungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Berechtigungen/_index.md" >}}) entsprechend ein.
+**Zuweisen ist keine Fertigmeldung.** Eine Bereitstellung oder Rückgabe bestätigt die zuständige Person. Ohne Mitgliedschaft in einem Serviceteam steht der Auftragsbereich nicht zur Verfügung; eine gewöhnliche Gruppe genügt dafür nicht.
 
 Ein Buchungsrecht ist für die Arbeit am Auftrag nicht erforderlich. Der Auftrag erteilt aber keine zusätzlichen Rechte auf die verknüpfte Buchung; Buchungsdetails und der Link dorthin bleiben von deren Sichtbarkeit abhängig.
 
@@ -25,8 +25,8 @@ Ein Buchungsrecht ist für die Arbeit am Auftrag nicht erforderlich. Der Auftrag
 
 Öffnen Sie **Aufgaben → Aufträge**. Wenn Sie ausschliesslich Zugriff auf Aufträge haben, öffnet sich dieser Bereich direkt. **Zu bestätigen** und **Bestellungen** bleiben separate Register, soweit Sie dafür berechtigt sind.
 
-- **Meine Arbeit** zeigt Ihre zugewiesenen Aufträge. In der Agenda stehen unter **Zum Übernehmen** auch freie Aufträge, die Sie selbst übernehmen dürfen. Dies erlaubt die Administration je Team unter [**Freie Aufträge**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#freie-aufträge-selbst-übernehmen" >}}).
-- **Disposition** zeigt im erlaubten Umfang auch freie und anderen Personen zugewiesene Aufträge sowie Klärungsfälle. Wer ausführen und disponieren darf, kann zwischen **Meine Arbeit** und **Disposition** wechseln. Ohne Ausführungsrecht öffnet direkt die Teamansicht; ohne Dispositionsrecht heisst diese **Alle Aufträge**.
+- **Meine Arbeit** zeigt Ihre zugewiesenen Aufträge. In der Agenda stehen unter **Zum Übernehmen** auch freie Aufträge, die Sie selbst übernehmen dürfen. Dies erlaubt die Administration je Serviceteam unter [**Wer verteilt die Arbeit**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md#wer-verteilt-die-arbeit" >}}).
+- **Disposition** zeigt freie und anderen Personen zugewiesene Aufträge sowie Klärungsfälle ausschliesslich der Teams, für die Sie zuweisen dürfen. Mit dieser Freigabe können Sie zwischen **Meine Arbeit** und **Disposition** wechseln. Ohne sie arbeiten Sie in **Meine Arbeit**.
 
 ### Die passende Ansicht wählen
 
@@ -36,7 +36,7 @@ Der Ansichtsumschalter steht neben der Überschrift; am Telefon sind es Symbole.
 | --- | --- |
 | **Meine Arbeit**, am Computer und Telefon | Einstieg als **Agenda**; alternativ **Kalender** mit einer Spalte **Meine Aufträge**. |
 | **Disposition**, am Computer | Einstieg als Tageskalender; alternativ **Zeitplan** oder **Agenda**. |
-| **Disposition**, am Telefon; **Alle Aufträge** | **Agenda**. |
+| **Disposition**, am Telefon | **Agenda**. |
 
 cordivo merkt sich die gewählte Ansicht und Filter pro angemeldeter Person und Gerät, für **Meine Arbeit** und **Disposition** getrennt. Der gespeicherte Tag beziehungsweise Zeitraum wird nur am selben Kalendertag wiederhergestellt; an einem späteren Tag beginnt die Ansicht bei **Heute**. Prüfen Sie auf gemeinsam genutzten Telefonen auch das angezeigte angemeldete Konto.
 
@@ -48,21 +48,23 @@ Für den Tag eines Auftrags sind dessen Frist, frühester Beginn oder vereinbart
 
 - In der **Agenda** durchsucht die Textsuche die Aufträge unabhängig vom gewählten Tag. Ort, Team und gegebenenfalls Person bleiben als Filter wirksam.
 - Im **Kalender** und **Zeitplan** bleibt die Textsuche auf den gewählten Tag beziehungsweise Zeitraum begrenzt.
-- Unter **Meine Arbeit → Kalender** am Telefon ist die Suche ausgeblendet, solange kein Suchtext übernommen wurde. Beginnen Sie eine Textsuche dort in der **Agenda** und wechseln Sie bei Bedarf zurück zum Kalender.
+- Am Telefon öffnen Sie **Ort**, **Team** und in der Disposition **Person** über **Filter**. Gesetzte Filter bleiben sichtbar; ihr **×** entfernt sie direkt. Die Lupe **Suche** öffnet das Suchfeld auch im eigenen Kalender. Erneutes Schliessen über die Lupe leert die Suche.
 - **… noch frei** grenzt die Teamansicht auf unzugewiesene offene Aufträge ein. **… überfällig** ist in der Agenda ein Filter; in Kalender und Zeitplan öffnet der Hinweis die betreffenden Aufträge.
 - Mit **… erledigte Aufträge anzeigen** blenden Sie abgeschlossene Einträge ein. Deren Zuordnung zum Tag folgt der geplanten Zeit, nicht dem Zeitpunkt der Erledigung. Bei aktiver Eingrenzung auf freie oder überfällige Arbeit werden erledigte Aufträge nicht eingeblendet.
 
-Die Zeiten richten sich nach Ihrer Profilzeitzone, ersatzweise nach der Browserzeitzone. **bis** bezeichnet eine Frist, **ab** einen frühesten Beginn, **um** eine vereinbarte Zeit und **Ab sofort** einen bereits erreichten frühesten Beginn. Das ist keine automatische Erledigung. Bei Geräteabholungen mit Rückgabefrist beachten Sie zusätzlich **zurück bis …**; öffnen Sie den Auftrag, falls die Zeitangabe auf einem kleinen Bildschirm abgeschnitten ist.
+Die Suche berücksichtigt unter anderem Tätigkeit, Team, zuständige Person sowie Ziel- und Abholort einschliesslich deren Stockwerk. Die Zeiten richten sich nach Ihrer Profilzeitzone, ersatzweise nach der Browserzeitzone. **bis** bezeichnet eine Frist, **ab** einen frühesten Beginn, **um** eine vereinbarte Zeit und **Ab sofort** einen bereits erreichten frühesten Beginn. Das ist keine automatische Erledigung. Bei Geräteabholungen mit Rückgabefrist beachten Sie zusätzlich **zurück bis …**; öffnen Sie den Auftrag, falls die Zeitangabe auf einem kleinen Bildschirm abgeschnitten ist.
 
 ### In der Agenda arbeiten
 
 Die Agenda ordnet die offene Arbeit nach Zeit und stellt Überfälliges innerhalb der Tagesgruppe voran. Die Linie **Jetzt** trennt in der heutigen Zeitansicht Überfälliges von der übrigen Arbeit. In der Disposition können Sie zusätzlich **Nach Team** oder **Nach Ort** gruppieren.
 
-Mit Dispositionsrecht lassen sich freie Aufträge direkt in der Zeile **Zuweisen**. Unter **Zum Übernehmen** weist **Übernehmen** den Auftrag Ihnen zu. Öffnen Sie die Zeile, um Ort, Team, Hinweise, Schritte und **Verlauf** zu prüfen.
+Wenn Sie für das Team zuweisen dürfen, lassen sich freie Aufträge direkt in der Zeile **Zuweisen**. Unter **Zum Übernehmen** weist **Übernehmen** den Auftrag Ihnen zu. Nach einer Zuweisung oder Übernahme direkt aus der Liste bleibt die Zeile mit dem aktuellen Stand stehen, bis Sie Ansicht, Liste, Suche oder Filter wechseln. Das gilt nicht für eine Zuweisung im geöffneten Auftrag: Unter **noch frei** kann dessen Zeile dann verschwinden. Öffnen Sie die Zeile, um Ort, Team, Hinweise, Schritte und **Verlauf** zu prüfen.
 
 ### Den Tag im Kalender überblicken
 
-In der Disposition hat jedes Team eine Spalte; unter **Meine Arbeit** stehen nur Ihre zugewiesenen Aufträge in einer gemeinsamen Spalte. Eine Frist oder vereinbarte Zeit erscheint als Punkt an der betreffenden Minute. Nur ein tatsächliches Zeitfenster wird als Spanne angezeigt. Im eigenen Kalender am Telefon steht auch eine Abholung als Punkt beim Beginn, bei einem vom Vortag laufenden Zeitfenster am Tagesanfang.
+In der Disposition hat jedes dargestellte Team eine Spalte; unter **Meine Arbeit** stehen nur Ihre zugewiesenen Aufträge in einer gemeinsamen Spalte. Teams ohne für Sie sichtbare Aufträge werden ohne ausdrückliche Teamauswahl nicht als leere Spalten oder Zeilen dargestellt. Eine Frist oder vereinbarte Zeit erscheint als Punkt an der betreffenden Minute. Nur ein tatsächliches Zeitfenster wird als Spanne angezeigt. Im eigenen Kalender am Telefon erscheint ein einzelnes Abholfenster als Spanne. Überschneidet es sich mit einem anderen Auftrag, wird es als Punkt beim Beginn dargestellt, bei einem vom Vortag laufenden Fenster am Tagesanfang.
+
+Am Telefon zeigt der eigene Kalender einen Ausschnitt von sechs Stunden. Öffnen Sie einen anderen einzelnen Tag, richtet sich der Kalender zeitlich am ersten offenen Auftrag aus; das gilt auch für Tageskalender und eintägigen Zeitplan in der Disposition. **Heute** beginnt bei der aktuellen Uhrzeit. Bei vielen Teams oder Personen kann zusätzliches Scrollen zur betreffenden Spalte oder Zeile nötig sein.
 
 Mehrere Punktaufträge derselben Minute in einer Spalte bilden einen gemeinsamen Eintrag, etwa **50 Aufträge · 7 frei**. Öffnen Sie den Eintrag für die Liste oder dessen Angabe **… frei** nur für die freien Aufträge. Die Gruppenliste bietet eine eigene Suche und **Zuweisen**. Am Telefon öffnet die Liste von unten.
 
@@ -77,10 +79,10 @@ Der **Zeitplan** zeigt die Zeit von links nach rechts. Er ist in der Disposition
 1. Wählen Sie **Zeitplan** und über die Datumsauswahl den ersten und letzten Tag, höchstens 31 Tage einschliesslich beider Randtage.
 2. Wählen Sie **Nach Team**, **Nach Person**, **Nach Ort**, **Nach Tag und Team** oder **Nach Team und Person**, je nach Planungsfrage.
 3. Zum Zuteilen wählen Sie **Nach Person** oder **Nach Team und Person**. Klappen Sie bei Bedarf das Team und **Weitere Personen** auf. **Noch frei** enthält die unzugewiesene Arbeit.
-4. Ziehen Sie einen einzeln dargestellten Auftrag auf die Zeile der vorgesehenen Person. Das weist ihn direkt zu. Ein Ziehen auf **Noch frei** gibt ihn ans Team zurück. Team und Auftragszeit bleiben unverändert; der Zeitplan verschiebt keine Frist.
+4. Ziehen Sie einen einzeln dargestellten Auftrag auf die Zeile der vorgesehenen Person. Das weist ihn direkt zu. Nicht zulässige Personenzeilen sind beim Ziehen grau und nennen den Grund; Ablegen dort ändert nichts. Ein Ziehen auf **Noch frei** gibt ihn ans Team zurück. Team und Auftragszeit bleiben unverändert; der Zeitplan verschiebt keine Frist.
 5. Prüfen Sie die gespeicherte Zuständigkeit. Wird das Ziel abgelehnt oder hat jemand den Auftrag inzwischen geändert, lesen Sie die Meldung und den aktuellen Stand, bevor Sie nochmals zuweisen.
 
-Die Zuteilung ist auch über **Zuweisen** im geöffneten Auftrag möglich; bei einer Gruppe öffnen Sie zuerst deren Liste. Für einen fokussierten verschiebbaren Auftrag bietet **Alt + Pfeil nach oben/unten** die Zuteilung zur nächsten Personenzeile. Auch dabei gelten die Team- und Ausführungsrechte; eine sichtbare Person ist nicht automatisch für jeden Ort berechtigt.
+Die Zuteilung ist auch über **Zuweisen** im geöffneten Auftrag möglich; bei einer Gruppe öffnen Sie zuerst deren Liste. Für einen fokussierten verschiebbaren Auftrag bietet **Alt + Pfeil nach oben/unten** die Zuteilung zur nächsten zulässigen Personenzeile. Eine sichtbare Person ist nicht automatisch Mitglied des zuständigen Serviceteams. **Escape** oder ein Fensterwechsel bricht ein laufendes Ziehen ohne Zuweisung ab. Prüfen Sie nach einer Zuteilung die zuständige Person, bevor Sie weiterplanen.
 
 ### Zur Arbeit zurückkehren
 
@@ -95,10 +97,10 @@ Ein manueller Auftrag ist unabhängig von einer Buchung, Bestellung und Preisber
 1. Wechseln Sie zu **Disposition** und wählen Sie **Auftrag erstellen**.
 2. Geben Sie die **Tätigkeit** ein und wählen Sie **Team** sowie **Ort**. Ergänzen Sie bei Bedarf eine **Ortsangabe**, beispielsweise den Empfang, und **Hinweise**.
 3. Wählen Sie unter **Zeitpunkt oder Frist** den Tag und eine Frist, einen frühesten Beginn oder ein Zeitfenster. Prüfen Sie **Ab** und **Bis**, soweit angeboten.
-4. Wählen Sie unter **Zuständig** eine angebotene Person oder lassen Sie den Auftrag **Noch frei**. Nach einem Ortswechsel kann eine zuvor gewählte Person entfallen, wenn sie dort nicht ausführen darf.
+4. Wählen Sie unter **Zuständig** ein angebotenes aktives Teammitglied oder lassen Sie den Auftrag **Noch frei**. Bei einem anderen Team prüfen Sie die Person erneut; die Zuständigkeit richtet sich nach dem Team, nicht nach örtlichen Ausführungsrechten.
 5. Wählen Sie **Erstellen** und prüfen Sie den geöffneten Auftrag.
 
-Über **Zuweisen** beziehungsweise die Zuständigkeitsauswahl im Auftrag ändern Sie die verantwortliche Person. Suchen Sie in der Personenauswahl ein aktives Teammitglied mit den passenden Ausführungsrechten. Die Auswahl weist direkt zu; Escape schliesst nur die Personenauswahl. **Ans Team zurückgeben** entfernt die Zuständigkeit. Die Disposition darf auch dann zuweisen, wenn das Team keine Selbstübernahme erlaubt. Stimmen Sie einen Wechsel während der Ausführung direkt mit den Beteiligten ab: Die neue Zuständigkeit bestätigt weder eine Gerätebewegung noch den tatsächlichen Standort.
+Über **Zuweisen** beziehungsweise die Zuständigkeitsauswahl im Auftrag ändern Sie die verantwortliche Person. Suchen Sie in der Personenauswahl ein aktives Mitglied des zuständigen Serviceteams. Die Auswahl weist direkt zu; Escape schliesst nur die Personenauswahl. **Ans Team zurückgeben** entfernt die Zuständigkeit. Die Disposition darf auch dann zuweisen, wenn das Team keine Selbstübernahme erlaubt. Stimmen Sie einen Wechsel während der Ausführung direkt mit den Beteiligten ab: Die neue Zuständigkeit bestätigt weder eine Gerätebewegung noch den tatsächlichen Standort.
 
 Personen ohne Vor- und Nachnamen erscheinen mit ihrer E-Mail-Adresse, ersatzweise mit dem Anmeldenamen oder **Person ohne Namen**. Der Verlauf hält die Personenbezeichnung zum Zeitpunkt der jeweiligen Aktion fest; spätere Namensänderungen ändern vorhandene Einträge nicht.
 

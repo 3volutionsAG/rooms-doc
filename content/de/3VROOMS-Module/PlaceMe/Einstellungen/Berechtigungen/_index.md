@@ -11,6 +11,8 @@ Unter **Einstellungen → Berechtigungen** in der Rubrik **Menschen** finden Sie
 - Eine **Berechtigung** gibt einer Gruppe eine Rolle für die ganze Organisation, einen Standort oder eine Ressource. Die Personen erhalten die Rechte über ihre Gruppenmitgliedschaften.
 - **Prüfen** erklärt die Rechte einer Person und ihre Herkunft, ohne etwas zu ändern.
 
+Die Arbeit an Aufträgen richtet sich dagegen nach den [Serviceteams]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md" >}}): Mitgliedschaft erlaubt Lesen und Ausführen, **Wer zuweisen darf** bestimmt die Disposition. Dafür vergeben Sie keine örtlichen Auftragsrechte in einer Rolle.
+
 Die [klassische Rollenverwaltung]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Rollen/_index.md" >}}) verwendet dieselben Rollen und Berechtigungen, hat aber andere Bedienelemente. Vermeiden Sie gleichzeitige Änderungen am selben Gegenstand in beiden Oberflächen.
 
 ## Voraussetzung
@@ -35,7 +37,7 @@ Zum Arbeiten mit der zentralen Berechtigungsliste benötigen Sie das Leserecht *
 Öffnen Sie **Rollen** und suchen Sie nach dem Rollennamen. Die Liste zeigt die Anzahl der Rechte sowie die zugeordneten Gruppen und Personen. **Nur ganze Organisation** kennzeichnet eine Rolle mit mindestens einem Recht ohne Ort.
 
 1. Öffnen Sie eine Rolle über ihren Namen oder ihre Zeile.
-2. Wählen Sie einen der elf Bereiche oder suchen Sie mit **Rechte suchen** über die Bereiche hinweg. Die Bereichszahlen zeigen die enthaltenen Rechte. Auf schmalen Bildschirmen wählen Sie den Bereich über eine Auswahlliste.
+2. Wählen Sie einen Bereich oder suchen Sie mit **Rechte suchen** über die Bereiche hinweg. Die Bereichszahlen zeigen die enthaltenen Rechte. Auf schmalen Bildschirmen wählen Sie den Bereich über eine Auswahlliste.
 3. Aktivieren oder deaktivieren Sie die benötigten Rechte. Ohne Änderungsrecht lesen Sie dieselbe Seite, können die Auswahl aber nicht ändern. Weitere Rechte stehen zugeklappt am Bereichsende unter **… Rechte wirken nur im alten Rooms**.
 4. Lesen Sie den Hinweis vor dem Speichern: Er nennt die betroffenen Gruppen und Personen. Auf breiten Bildschirmen prüfen Sie zusätzlich unter **Auf einen Blick**, wo die Rolle vergeben ist.
 5. Wählen Sie **Speichern** am Seitenende und warten Sie auf **Gespeichert**. **Verwerfen** setzt nur ungespeicherte Rechteänderungen zurück.

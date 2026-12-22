@@ -5,7 +5,7 @@ weight: 15
 description: 'Gruppen finden, Mitglieder zuordnen, Buchungsgrenzen einstellen und die Folgen einer Löschung prüfen'
 ---
 
-Gruppen fassen Personen für Berechtigungen, das Buchen füreinander, Mitteilungen und Buchungsgrenzen zusammen. In cordivo pflegen Sie Name, Mitglieder, Verwendungszwecke und Grenzen auf einer Gruppenseite. Die [Benutzergruppenverwaltung der klassischen ROOMS-Oberfläche]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Benutzergruppen/_index.md" >}}) verwendet dieselben Gruppen, hat aber andere Bedienelemente und Löschregeln.
+Gruppen fassen Personen für Berechtigungen, das Buchen füreinander, Mitteilungen und Buchungsgrenzen zusammen. In cordivo pflegen Sie Name, Mitglieder, Verwendungszwecke und Grenzen auf einer Gruppenseite. Teams für Aufträge verwalten Sie getrennt unter [**Serviceteams**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md" >}}); sie erscheinen nicht in dieser Gruppenliste. Eine gewöhnliche Gruppe lässt sich nicht in ein Serviceteam umwandeln. Die [Benutzergruppenverwaltung der klassischen ROOMS-Oberfläche]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Benutzergruppen/_index.md" >}}) hat andere Bedienelemente und Löschregeln.
 
 ## Voraussetzung
 
@@ -28,7 +28,7 @@ Eigene Auswahl und Spalten können Sie mit dem [Ansichtskonzept von cordivo]({{<
 
 Mit **Neue Gruppe** geben Sie einen **Namen** ein und wählen **Anlegen**. Die Gruppe ist damit angelegt und ihre Seite öffnet sich; Mitglieder und weitere Einstellungen ergänzen Sie dort. Beim Anlegen und Umbenennen ist ein noch nicht verwendeter Name mit höchstens 200 Zeichen erforderlich.
 
-Die Seite gliedert sich in **Allgemein**, **Mitglieder**, **Wofür**, **Freie Aufträge**, **Grenzen beim Buchen** und **Wo sie vorkommt**. Mit dem zusätzlichen globalen Recht **Bericht Berechtigungen** (59; klassisch **Darf Report 'Berechtigungen' sehen**) erscheint auch **Was sie darf**. Auf breiten Bildschirmen fasst **Auf einen Blick** den gespeicherten Stand zusammen, nicht Ihre noch offenen Eingaben.
+Die Seite gliedert sich in **Allgemein**, **Mitglieder**, **Wofür**, **Grenzen beim Buchen** und **Wo sie vorkommt**. Mit dem zusätzlichen globalen Recht **Bericht Berechtigungen** (59; klassisch **Darf Report 'Berechtigungen' sehen**) erscheint auch **Was sie darf**. Auf breiten Bildschirmen fasst **Auf einen Blick** den gespeicherten Stand zusammen, nicht Ihre noch offenen Eingaben.
 
 ### Mitglieder hinzufügen und entfernen
 
@@ -59,9 +59,7 @@ Notifikationsvorlagen und weitere hier nicht angebotene Gruppeneinstellungen ver
 
 ### Freie Aufträge selbst übernehmen
 
-Im Abschnitt **Freie Aufträge** schalten Sie **Mitarbeitende dürfen freie Aufträge selbst übernehmen** für diese Gruppe als Team ein oder aus. Speichern Sie die Änderung mit **Speichern** am Seitenende. Bei neuen Gruppen ist der Schalter ausgeschaltet.
-
-Ist die Selbstübernahme erlaubt, sehen Mitglieder mit den passenden örtlichen Rechten **Aufträge ausführen** freie Arbeit unter **Meine Arbeit → Zum Übernehmen**. Der Schalter allein erteilt keine Ausführungsrechte. Die Disposition kann unabhängig davon zuweisen. Das Ausschalten entzieht bereits verteilte Aufträge nicht der zuständigen Person. Den Ablauf erklärt [Aufträge planen und erledigen]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/Auftraege/_index.md" >}}).
+Diese Einstellung gehört zu den [**Serviceteams → Wer verteilt die Arbeit**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md#wer-verteilt-die-arbeit" >}}), nicht zur gewöhnlichen Gruppe. Dort legen Sie Selbstübernahme und die Personen fest, die Aufträge erstellen und zuweisen dürfen.
 
 ### Grenzen beim Buchen
 
