@@ -34,7 +34,7 @@ cordivo erzeugt die technische Kennung beim Speichern aus der deutschen Beschrif
 {{< bootstrap-table "table table-striped" >}}
 | Typ | Verwendung und Vorgaben |
 | --- | --- |
-| **Text**, **Langer Text** | Eine oder mehrere Zeilen. **Höchstens** begrenzt die Zeichenzahl. Ein **Muster** ist ein regulärer Ausdruck; erfassen Sie eine verständliche **Meldung, wenn es nicht passt** und prüfen Sie passende und unpassende Beispiele unter **Ausprobieren**. |
+| **Text**, **Langer Text** | Eine oder mehrere Zeilen mit höchstens **4000 Zeichen**. Unter **Höchstens** können Sie eine kleinere Grenze setzen. Bleibt die Angabe leer, gelten weiterhin 4000 Zeichen. Ein **Muster** ist ein regulärer Ausdruck; erfassen Sie eine verständliche **Meldung, wenn es nicht passt** und prüfen Sie passende und unpassende Beispiele unter **Ausprobieren**. |
 | **Ganze Zahl**, **Dezimalzahl** | Numerischer Wert mit optionalem Bereich **Von** / **Bis**. Die untere Grenze darf nicht grösser sein als die obere. |
 | **Datum** | Ein Kalendertag ohne Uhrzeit. |
 | **Datum und Zeit** | Ein Zeitpunkt; beachten Sie beim Erfassen und Anzeigen die Zeitzone der Buchungsmaske. |
@@ -81,7 +81,7 @@ Für **Bearbeitbar für** wählen Sie **Alle, die die Buchung bearbeiten dürfen
 
 ## Was sehen Buchende?
 
-Im Formular erscheinen die freigegebenen Felder unter **Weitere Angaben**. Pflichtangaben und Formatfehler müssen vor dem Abschluss korrigiert werden. Falls die kompakte Buchung nicht alle benötigten Angaben anbietet, öffnen Sie **Mehr Angaben** in der Kalenderzeile beziehungsweise **Alle Angaben** im Panel. Im Detailpanel und auf der Buchungsseite werden ausgefüllte, für Sie sichtbare Angaben angezeigt; längere Texte lassen sich mit **Mehr zeigen** ausklappen.
+Im Formular erscheinen die freigegebenen Felder unter **Weitere Angaben**. Pflichtangaben und Formatfehler müssen vor dem Abschluss korrigiert werden. Bei **Höchstens … Zeichen.** kürzen Sie den Text auf die angezeigte Grenze, bevor Sie erneut speichern. Falls die kompakte Buchung nicht alle benötigten Angaben anbietet, öffnen Sie **Mehr Angaben** in der Kalenderzeile beziehungsweise **Alle Angaben** im Panel. Im Detailpanel und auf der Buchungsseite werden ausgefüllte, für Sie sichtbare Angaben angezeigt; längere Texte lassen sich mit **Mehr zeigen** ausklappen.
 
 Für **Liste und Spalten** freigegebene Felder können in **Übersichten** als Spalten gewählt, sortiert und im CSV-Export ausgegeben werden. Für **Filter** freigegebene Felder bieten ihrem Typ entsprechende Vergleiche, auch für leere Werte und Zahlen- oder Datumsbereiche. Die Feldsichtbarkeit gilt auch dort. Eine fehlende Spalte oder ein fehlender Filter kann daher an Platzierung oder Rechten liegen.
 
@@ -148,7 +148,7 @@ Unter **Einstellungen → System → Felder → Personen** verwalten Sie die Def
 3. Wählen Sie **Speichern** und warten Sie auf **Feld angelegt.** Die Definition ist damit gespeichert, aber noch kein Wert auf einer Person erfasst.
 4. Prüfen Sie die Felder in **Neue Person** und auf einer Personenseite mit den vorgesehenen Berechtigungen. **Anlegen** erstellt tatsächlich eine Person; stimmen Sie einen solchen Test vorher ab.
 
-Für Personenfelder gelten eigene Grenzen:
+Für Personenfelder gelten dieselben [Typen und Eingabevorgaben](#typen-und-eingabevorgaben), insbesondere die Obergrenze von **4000 Zeichen** für **Text** und **Langer Text**. Eine kleinere Grenze unter **Höchstens** gilt auch hier. Zusätzlich beachten Sie:
 
 - **Sichtbar für** bietet **Alle, die die Person sehen** oder **Nur mit einem bestimmten Recht**. **Bearbeitbar für** bietet **Alle, die die Person bearbeiten dürfen** oder ein bestimmtes Recht. Ein Feldrecht ersetzt weder den Zugriff auf die Person noch deren Bearbeitungsberechtigung.
 - Personenfelder haben weder **Gilt für die ganze Serie** noch ein Register **Regeln**.

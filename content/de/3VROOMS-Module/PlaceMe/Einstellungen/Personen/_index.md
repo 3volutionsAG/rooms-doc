@@ -89,7 +89,7 @@ Unter **Weitere Angaben** erscheinen die für Sie sichtbaren eigenen Personenfel
 
 Ausgefüllte Felder mit dem Anzeigeort **Details** bleiben auch nach dem Zurückziehen sichtbar, soweit Ihre Leserechte dies erlauben. Reine Detailfelder sind schreibgeschützt. Ohne Änderungsrecht zeigt die Seite die sichtbaren ausgefüllten Werte als Text. Fehlt eine erwartete Angabe, lassen Sie Anzeigeort und **Sichtbar für** durch die Administration prüfen.
 
-Ändern Sie die zugänglichen Werte und wählen Sie **Speichern**. Pflichtangaben und Formatfehler stehen am Feld; bei einem **Ja/Nein**-Pflichtfeld zählt auch **Nein** als Antwort. Bei gleichzeitigen Änderungen gilt die oben beschriebene Konfliktbehandlung je Feld. Die Definitionen verwaltet die berechtigte Administration unter [**Einstellungen → System → Felder → Personen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#personenfelder-einrichten" >}}).
+Ändern Sie die zugänglichen Werte und wählen Sie **Speichern**. **Text** und **Langer Text** erlauben höchstens **4000 Zeichen**, bei einer engeren Feldvorgabe entsprechend weniger. Pflichtangaben und Formatfehler stehen am Feld; kürzen Sie einen zu langen Text vor dem erneuten Speichern. Bei einem **Ja/Nein**-Pflichtfeld zählt auch **Nein** als Antwort. Bei gleichzeitigen Änderungen gilt die oben beschriebene Konfliktbehandlung je Feld. Die Definitionen verwaltet die berechtigte Administration unter [**Einstellungen → System → Felder → Personen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md#personenfelder-einrichten" >}}).
 
 ### Buchen
 
