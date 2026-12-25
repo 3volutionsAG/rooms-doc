@@ -5,7 +5,7 @@ weight: 8
 description: 'Tarife, Rabatte und Annullierungsbedingungen als Regeln pflegen und an einer Beispielbuchung prüfen'
 ---
 
-Preisregeln bestimmen die Kosten für Ressourcen, zusätzliche Ressourcen, Bestuhlung, Catering und Services sowie Zonenpauschalen. Pro Position gilt jeweils die **erste passende aktive Regel** für Tarif, Rabatt und Annullierung. Die drei Regelarten haben getrennte Reihenfolgen. Dieselben Preisregeln gelten auch für Buchungen in der klassischen ROOMS-Oberfläche.
+Preisregeln bestimmen die Kosten für Ressourcen, zusätzliche Ressourcen, Bestuhlung, Catering und Services sowie Lieferpauschalen. Pro Position gilt jeweils die **erste passende aktive Regel** für Tarif, Rabatt und Annullierung. Die drei Regelarten haben getrennte Reihenfolgen. Dieselben Preisregeln gelten auch für Buchungen in der klassischen ROOMS-Oberfläche.
 
 ## Voraussetzung
 
@@ -66,7 +66,7 @@ Die Auswahl hängt von der Position ab:
 | Ressource oder zusätzliche Ressource | **Pro Stunde, minutengenau**, **Pro angefangene Stunde**, **Pauschal**, **Nach Dauerstufe**, **Zeitblöcke kombinieren**, **Nach Zeitfenster**, **Pro Person**, **Kostenlos** |
 | Bestuhlung | **Pro Buchung**, **Pro Person**, **Pro Stunde, minutengenau**, **Kostenlos** |
 | Catering und Services | **Pro Stück**, **Pauschal**, **Pro Person**, **Kostenlos** |
-| Zonenpauschale | **Pro Bestellung**, **Kostenlos** |
+| Lieferpauschale | **Pro Bestellung**, **Kostenlos** |
 
 Bei Dauerstufen, Zeitblöcken und Zeitfenstern erfassen Sie die angebotenen Zeilen mit ihren Grenzen und Beträgen. Prüfen Sie insbesondere angebrochene Einheiten, Übergänge zwischen Stufen, Mitternacht und kürzere gegenüber längeren Buchungen. Eine fehlende Abdeckung wird nicht als kostenlose Restzeit behandelt.
 
@@ -89,9 +89,11 @@ Fehlt ein Preis, korrigieren Sie die genannte Zeit, Auswahl, Bedingung oder Tari
 
 ## Den Artikelgrundpreis pflegen
 
-Unter **Einstellungen → Ressourcen → Catering und Services** suchen und öffnen Sie den Artikel. Dafür benötigen Sie zusätzlich zum Einstellungszugang **Darf Angebote verwalten** (35). Auf der Artikelseite bearbeiten Sie **Grundpreis → Preis in [Währung] pro Stück** und wählen **Speichern**. **Verwerfen** nimmt den offenen Grundpreisentwurf zurück. Bei **Inzwischen von jemand anderem gespeichert** prüfen Sie den gespeicherten Wert vor einer erneuten Speicherung.
+Unter **Einstellungen → Ressourcen → Catering und Services** öffnen Sie den Dienstleister und suchen das Angebot. Dafür benötigen Sie zusätzlich zum Einstellungszugang **Catering und Services verwalten** (35). Auf der Artikelseite bearbeiten Sie **Grundpreis → Preis in [Währung] pro Stück** und wählen **Speichern**. **Verwerfen** nimmt den offenen Grundpreisentwurf zurück. Bei **Inzwischen von jemand anderem gespeichert** prüfen Sie den gespeicherten Wert vor einer erneuten Speicherung.
 
-Preisregeln und **Preis prüfen** auf dieser Seite benötigen zusätzlich Recht **26**. Sie speichern unabhängig vom Grundpreis. Wollen Sie den neuen Grundpreis prüfen, speichern Sie ihn zuerst. Das Erfassen weiterer Artikelangaben und Angebotszonen bleibt von dieser Grundpreispflege getrennt.
+Preisregeln und **Preis prüfen** auf dieser Seite benötigen zusätzlich Recht **26**. Sie speichern unabhängig von den Angebotsangaben. Wollen Sie den neuen Grundpreis prüfen, speichern Sie ihn zuerst. Die [Kataloganleitung]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md" >}}) beschreibt weitere Angaben, Pakete und Verfügbarkeitsregeln.
+
+Eine **Lieferpauschale** zählt je Buchung und Dienstleister einmal. Ein Rabatt auf diese Pauschale senkt nicht den Bestellwert, der für Mindestwertbedingungen des Dienstleisters geprüft wird. Prüfen Sie Pauschale und Artikelpositionen getrennt.
 
 ## Was passiert mit bestehenden Buchungen?
 

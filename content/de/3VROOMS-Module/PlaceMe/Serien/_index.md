@@ -43,6 +43,12 @@ Die Kostenvorschau zeigt die Positionen und Annullierungsbedingungen je Termin s
 
 Bestehende Termine behalten ihre vereinbarten Preise bei späteren Regeländerungen. Preisrelevante Buchungsänderungen können neue Preise und Bedingungen auslösen. Verlangt cordivo vor dem Speichern eine erneute Preisbestätigung, prüfen und bestätigen Sie das aktualisierte Angebot; ohne Bestätigung wird die Aktion nicht abgeschlossen. Siehe [Kosten beim Buchen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#pflichtangaben-kosten-und-kostenträger" >}}).
 
+### Catering und Equipment je Termin prüfen
+
+Die Vorschau nennt je Termin Bestellungen und Paketbestandteile, die am gewählten Ort oder zur Lieferzeit nicht verfügbar sind. Prüfen Sie die betroffenen Daten, Mengen und verbleibenden Preise vor der Buchungsaktion. Ein Paket kann ohne einzelne Teile mitgehen. Ist ein Angebot an keinem Termin bestellbar, muss die Auswahl korrigiert werden.
+
+Neue oder ergänzte Termine erhalten Bestellungen und Equipment des als Vorlage verwendeten Termins. Nicht lieferbare Bestellungen beziehungsweise Teile und nicht verfügbares Equipment können entfallen, ohne dass deshalb die Raumbuchung entfällt. Die Vorschau und die Rückmeldung nach dem Speichern nennen diese Einschränkungen. Kontrollieren Sie danach den Inhalt der betroffenen Termine; eine gespeicherte Serie garantiert nicht alle Zusatzleistungen. Eine abgelaufene Bestellfrist allein entfernt eine vorhandene Position beim Verschieben nicht.
+
 ### Ablehnung durch konfigurierte Prüfungen
 
 [Prüfregeln Ihrer Organisation]({{< relref "3VROOMS-Module/PlaceMe/Pruefungen/_index.md" >}}) können Termine unabhängig von einer freien Raumbelegung ablehnen, beispielsweise aufgrund des Titels. Die Vorschau nennt den Grund und zählt die **buchbaren** Termine. Prüfen Sie bei einer neuen Serie auch ausgelassene Termine; diese werden nicht gebucht.
@@ -111,6 +117,6 @@ Termine mit Zahlungen sind von **Dieser und alle folgenden** ausgeschlossen. Die
 
 1. Prüfen oder ändern Sie **Tag**, **Zeit** und **Raum**. Titel, Personen und weitere Angaben werden aus der Serie übernommen.
 2. Warten Sie die Verfügbarkeitsprüfung ab. Wählen Sie bei Belegung einen anderen Raum oder Zeitpunkt. Ein Termin vor dem ersten aktiven Serientermin oder ein zweiter aktiver Termin am selben Tag wird abgewiesen.
-3. Wählen Sie **Ergänzen** und prüfen Sie die Erfolgsmeldung. **Öffnen** zeigt den ergänzten Termin.
+3. Prüfen Sie vor **Ergänzen** die Hinweise auf entfallende Bestellungen, Paketbestandteile und fehlendes Equipment. Wählen Sie erst danach **Ergänzen** und kontrollieren Sie die Erfolgsmeldung und verbleibenden Leistungen. **Öffnen** zeigt den ergänzten Termin.
 
 Bei einer Outlook-Verknüpfung, einer extern verwalteten Serienkennung oder ausstehendem Kalenderabgleich kann Ergänzen gesperrt sein. Beginnt der Outlook-Abgleich während der Eingabe, schliessen Sie den Dialog; **Ergänzen** ist dann nicht verfügbar. Die Aktion fügt einen Termin zur vorhandenen Serie hinzu und ist keine allgemeine Verlängerung aller Wiederholungen.

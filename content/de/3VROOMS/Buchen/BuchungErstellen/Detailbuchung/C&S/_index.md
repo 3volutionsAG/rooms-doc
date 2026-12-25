@@ -7,7 +7,7 @@ description: ''
 
 Im Bereich `Catering & Services` können Angebote der Reservation hinzugefügt werden. Die Angebote können durch verschiedene Dienstleister zur Verfügung gestellt werden und können sehr unterschiedlich sein. Ein häufiges Beispiel ist das Catering, bei dem Essen und Getränke bereitgestellt werden.
 
-Der Dienstleister legt fest, zu welchen Zeiten das Angebot verfügbar ist. Derjenige, der bestellt, die Möglichkeit festzulegen, wann ein Angebot geliefert und wieder abgeholt werden soll. Falls diese Zeiten nicht explizit festgelegt werden, erfolgt die Lieferung zu Beginn der Reservation und die Abholung zum Ende der Reservation.
+Die [Verfügbarkeitsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#verfügbarkeit-mit-regeln-festlegen" >}}) bestimmen Angebot, Ort, Personengruppen, Lieferzeit und Bestellfrist. Ohne passende Regel lässt sich nichts bestellen. Sie benötigen die üblichen Buchungs- beziehungsweise Bearbeitungsrechte; die Bestellbarkeit wird durch die Regeln festgelegt. Ohne abweichende Liefer- oder Abholzeit gelten Buchungsbeginn beziehungsweise Buchungsende.
 
 {{< imgproc Detailbuchung_Catering_Service Resize "960x" >}}
 Bestellung im Reiter Catering & Services
@@ -19,7 +19,7 @@ Mit einem Klick auf den Button `+` öffnet sich das Fenster zur Auswahl der verf
 
 Die gewählte Dienstleistung erscheint nun in der Liste und die Kosten werden aufgerechnet. Wie in den meisten Listen in ROOMS ist es nun möglich, mittels Auswahl der Dienstleistung mit der Checkbox und anschliessendem Klick auf den Button `Bestellung entfernen` die gewählte Dienstleistung zu entfernen. Zusätzlich können die Mengen direkt in der Liste aktualisiert werden. Zum Aktualisieren der Kosten kann auf den Button `Menge aktualisieren` geklickt werden. Die Gesamtkosten der gewählten Dienstleistungen werden unterhalb der Liste dargestellt.
 
-Im Angebotspicker können von berechtigter Stelle auch frei definierbare Dienstleistungen für Benutzer mit dem Funktionsrecht `Darf Angebot im Bestellprozess verändern` zur Verfügung gestellt werden. Sobald die Auswahl hinzugefügt wird, kann der Preis und die Bezeichnung individuell angepasst werden.
+Bei überschreibbaren Angeboten dürfen Sie Bezeichnung und Preis nur mit **Angebot beim Bestellen ändern** (113) und innerhalb der geltenden Änderungsfrist beziehungsweise mit zusätzlichem Recht **Ohne Bestellfrist** (96) anpassen. Nach Ablauf der Frist zählt das Recht **Ohne Bestellfrist** (96) der Person, die tatsächlich ändert, nicht das der vertretenen Person. Beachten Sie die angebotenen Aktionen; ein Sonderrecht ersetzt keine passende Orts- oder Personenregel und erlaubt keine Onlinebestellung **Nur auf Anfrage**.
 
 ### Paketbestellung
 
@@ -27,4 +27,12 @@ Mit derselben Funktionalität, welche oben im Bereich der Einzelbestellungen def
 
 Die Pakete können entweder vollständig gebucht werden, es besteht jedoch auch die Möglichkeit einzelne Produkte / Positionen aus dem Paket zu entfernen. Dazu muss lediglich die entsprechende Checkbox deaktiviert werden.
 
-**Hinweis**: Die Pakete können durch den Dienstleister entweder mit einem Pauschalpreis für das Gesamtpaket oder mit Preisen auf den einzelnen Produkten hinterlegt werden. Im zweiten Fall wird der Paketpreis aufgrund der Zusammenstellung berechnet.
+**Hinweis:** Prüfen Sie Paketgrundpreis, gewählte Bestandteile und resultierendes Total. Entfernte Teile werden nicht mitbestellt oder verrechnet. Ein Paket verwendet einen gemeinsamen Mehrwertsteuersatz.
+
+### Änderungen und Freigabe prüfen
+
+Beim Verschieben, Kopieren oder Übertragen einer Änderung auf eine Serie können Bestellungen oder einzelne Paketbestandteile am neuen Ort beziehungsweise zur neuen Zeit entfallen. Prüfen Sie die angekündigten Folgen vor dem Abschluss und die verbleibenden Positionen danach. Eine abgelaufene Bestellfrist allein entfernt eine vorhandene Bestellung beim Verschieben oder Freigeben nicht.
+
+Für die Kostenfreigabe zählen noch ausstehende Entscheidung und zulässige genehmigende Person beziehungsweise Stellvertretung. Eine annullierte oder gesperrte Buchung lässt keine Bestellentscheidung zu. Beim Freigeben entfallen nicht zugesagte Positionen mit vergangener Lieferzeit; der übrige Teil bleibt freigegeben. Bei einer erhöhten, bereits zugesagten Position entfällt nach vergangener Lieferzeit nur die zusätzliche Menge, nicht die zugesagte Menge. Wird eine spätere Änderung abgelehnt, bleiben bereits zugesagte Mengen mit ihrem Preis bestellt.
+
+Eine Lieferpauschale zählt je Buchung und Dienstleister einmal. Dienstleistermails werden je Dienstleister und Buchung auf den Bestellstand abgestimmt; eine gespeicherte Bestellung oder Freigabe ist kein Zustellnachweis. Bei eingerichteten [Lieferteams]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/Auftraege/_index.md#cateringlieferungen-vorbereiten-und-übergeben" >}}) entstehen aus definitiven, kostenfreigegebenen Bestellungen getrennte Lieferaufträge.

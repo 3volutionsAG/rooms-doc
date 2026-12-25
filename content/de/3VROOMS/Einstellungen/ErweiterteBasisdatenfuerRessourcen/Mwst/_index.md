@@ -59,12 +59,13 @@ Sie finden die Administration unter:
 
 Öffnen Sie in cordivo **Einstellungen → Regeln → Preise → Tarife**. Ergänzen Sie im Tarifsatz die Mehrwertsteuerzuordnung und warten Sie auf **Gespeichert**. Dafür benötigen Sie zusätzlich zum Einstellungszugang **Darf Konfiguration System verwalten** (26). Prüfen Sie den berechneten Betrag mit **Preis prüfen**; siehe [Preisregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}).
 
-### 4) Mehrwertsteuer in Angebotszonen-Angeboten verwenden
+### 4) Mehrwertsteuer einem Angebot zuweisen {#4-mehrwertsteuer-in-angebotszonen-angeboten-verwenden}
 
-1. Öffnen Sie die `Angebotszonen` (unter Menüpunkt `Catering & Services`).
-2. Wählen Sie die Angebotszone, der Sie ein Angebot mit Steuersatz zuordnen möchte.
-3. In der Liste der **Angebote** können Sie Angebote hinzufügen und für jedes Angebot eine Mehrwertsteuer-Kategorie auswählen.
-4. Speichern Sie.
+1. Öffnen Sie in cordivo **Einstellungen → Ressourcen → Catering und Services** mit Einstellungszugang 105 und **Catering und Services verwalten** (35).
+2. Öffnen Sie beim Dienstleister das betreffende Angebot oder Paket.
+3. Wählen Sie dessen **MwSt.-Satz**. Ohne Zuordnung lässt sich das Angebot nicht bestellen. Für ein Paket gilt ein gemeinsamer Satz, nicht ein eigener Satz je Bestandteil.
+4. Wählen Sie **Speichern** und prüfen Sie den Preis. Eine vorhandene Zuordnung ersetzt keine passende Verfügbarkeitsregel.
+
 ### 5) Mehrwertsteuer für Bestuhlungspreise zuweisen {#5-mehrwertsteuer-in-ressourcen-bestuhlung-zuweisen}
 
 Die Mehrwertsteuerzuordnung gehört zum Tarif der Bestuhlung unter **Preise → Tarife** in cordivo. Eine Bestuhlung ist eine eigene Preisposition zusätzlich zum Raumpreis. Prüfen Sie in der Preisprobe Raum und Bestuhlung zusammen. Die [Zuordnung der Bestuhlung zum Raum]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Ressourcen/_index.md#bestuhlungen-und-sperrzeiten-pflegen" >}}) bleibt davon getrennt.
@@ -103,7 +104,7 @@ Das System prüft diese Regel beim Speichern und verhindert doppelte Codes.
 
 **Lösung:**
 
-1. Prüfen Sie, in welchen **Preisregeln** und **Angebotszonen-Angeboten** die Mehrwertsteuer noch verwendet wird. Beachten Sie auch bereits vereinbarte Preise bestehender Buchungen.
+1. Prüfen Sie, in welchen **Preisregeln** und **Angeboten** die Mehrwertsteuer noch verwendet wird. Beachten Sie auch bereits vereinbarte Preise bestehender Buchungen.
 2. Klären Sie mit der zuständigen Administration, welche Zuordnungen weiterhin benötigt werden. Entfernen Sie keine Preisvereinbarungen oder benötigten Einträge nur zum Erzwingen der Löschung.
 3. Versuchen Sie das Löschen nur erneut, wenn keine benötigten Referenzen verbleiben. Eine Änderung der Preisregel entfernt keine Vereinbarung bestehender Buchungen.
 
@@ -119,5 +120,5 @@ Das System prüft diese Regel beim Speichern und verhindert doppelte Codes.
 ## Hilfreiche Links
 
 - [Preisregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Preise/_index.md" >}}) – Tarife und deren Mehrwertsteuerzuordnung prüfen.
-- [`Angebotszone`](/3vrooms/einstellungen/cateringservices/angebotszonen/) – Wie Sie Angebotszonen-Angebote mit Mehrwertsteuerkategorien versehen.
+- [Catering und Services einrichten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md" >}}) – Angebote, Pakete und deren Mehrwertsteuerzuordnung pflegen.
 - [`Rechte verwalten`](/3vrooms/einstellungen/sicherheitsdaten/rollen/rechteverwalten/) – Wie Sie die Berechtigung „Mehrwertsteuer verwalten" vergeben.

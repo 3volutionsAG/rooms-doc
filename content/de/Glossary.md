@@ -15,9 +15,8 @@ description: 'Hier finden Sie applikationsspezifische Begriffe und Fachbegriffe 
 |Administrator:in|Person, die alle Rechte in ROOMS hat und diese auch vergeben kann.|
 |aktiv (Person)|Eine Person, die in ROOMS registriert ist und einen freigeschalteten Zugang hat.|
 |aktiv (Ressource)| Eine Ressource ist grundsätzlich nutzbar, der Status sagt aber nichts über die zeitliche Verfügbarkeit aus. |
-|Angebot|Ware oder Dienstleistung, die bei einem Lieferanten oder Dienstleister für einen Anlass gebucht werden kann.|
+|Angebot|Ware oder Dienstleistung eines Dienstleisters, die nach den geltenden Verfügbarkeitsregeln zu einer Buchung bestellt werden kann.|
 |Angebotskategorie|Gruppierung von Waren oder Dienstleistungen eines Lieferanten oder Dienstleisters unter einem Hauptbegriff, z.B. enthält die Kategorie Getränke, die Angebote Wasser, Kaffee, Softdrinks.|
-|Angebotszone|Bündelung mehrerer Angebote eines Lieferanten oder Dienstleisters.|
 |Anlass| Ein Anlass ist der Grund einer oder mehrerer Buchungen. Einem Anlass können verschiedene Buchungen zugeordnet sein.   _Eine Konferenz, für die mehrere Räume reserviert werden oder eine Besprechung, für die neben einem Raum auch Parkplätze für die Teilnehmer gebucht werden_ |
 |Annullieren| Absagen einer Buchung. Diese wird nicht mehr im Kalender oder Plan angezeigt, kann jedoch in den Suchen unter Listen gefunden werden. |
 |Anzeigenbereich| Im Anzeigenbereich ist der grösste Abschnitt im Fenster, in dem Listen, Pläne, Kalender, Ansichten und Eingabemasken dargestellt werden. |

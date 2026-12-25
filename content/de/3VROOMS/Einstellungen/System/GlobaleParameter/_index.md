@@ -87,8 +87,6 @@ Diese Vorgabe gilt für die entsprechenden Datei-Uploads in cordivo und der klas
 | 111 | Bulk print to single document | If set to true bulk printing creates a single merged document. If set to false bulk print creates a zip containing all documents. | true |
 | 86 | Calendar Block Times Color | The color for block times to be used in Calendar Integration calendar. | 88878A |
 | 156 | Calendar DatePicker Year Range | The year range of the calendar datepicker. Example: c-10:c+10 | c-10:c+10 |
-| 75 | Cateringblockzeit: Beginn der Blockzeit | Start der Blockzeit für Bestellungen [hh:mm]. | |
-| 74 | Cateringblockzeit: Gruppen ohne Blockzeiten | Semikolonseparierte Liste der Gruppen für welche die Blockzeiten nicht gelten. | |
 | 16 | CleanUpTimeout | Hält die Zeit in Minuten, nach deren Ablauf temporäre Daten ("UnitOfWork"-Kontext, Locking, System-Reservationen) gelöscht werden. | 15 |
 | 38 | Darf Forms-Benutzer erstellen | Konfiguriert, ob bei einem Anonymous-Web neue Benutzer angelegt werden dürfen. | false |
 | 62 | Darf ICS-Dateien erstellen | Aktiviert oder deaktiviert alle Felder, welche mit der Erstellung von ICS-Dateien zu tun haben. | false |

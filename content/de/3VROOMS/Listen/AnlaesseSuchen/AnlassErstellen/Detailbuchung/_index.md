@@ -43,21 +43,7 @@ _* Ist ein Name ausgewählt, können Sie über das Portraitsymbol an der rechten
 
 ### Catering & Service
 
-Im Reiter Catering & Service haben Sie die Möglichkeit dem Anlass unabhängig von einer Buchung Dienstleistungen hinzuzufügen oder diese zu bearbeiten.
-
-Um eine Dienstleistung hinzuzufügen geben Sie die Bezeichnung im Eingabefeld ein oder wählen diese über die Schnellauswahl. Das Datum sollte dem Zeitpunkt einer Buchung entsprechen.
-In der Spalte _Notiz an Dienstleister_ können Sie eine Notiz, z.B. für spezielle Wünsche, eintragen.
-
-{{< imgproc BG_ANL_ANLerst_Eing_CSsuche Resize "960x" >}}
-Schnellauswahl der gewünschten Dienstleistung über das Plus
-{{< /imgproc >}}
-
-Hat sich die Anzahl der Teilnehmenden geändert, können Sie die Menge z.B. des bestellten Caterings aktualisieren. Markieren Sie hierzu die Checkbox der Dienstleistung klicken Sie unten auf die Schaltfläche _Menge aktualisieren_.
-Um eine Dienstleistung zu löschen, markieren Sie die Checkbox der zu löschenden Dienstleistung und klicken Sie auf die Schaltfläche _Entfernen_.
-
-{{< imgproc BG_ANL_ANLerst_Eing_CSbearb Resize "960x" >}}
-Menge aktualisieren und Dienstleistung aus dem Anlass entfernen
-{{< /imgproc >}}
+Im Reiter **Catering & Service** können Sie bestehende Anlassbestellungen ansehen und mit den angebotenen Aktionen entfernen. Prüfen Sie Position, Menge, Lieferzeit und Kosten vor dem Entfernen. Dieser Reiter bietet keine Erfassung neuer Bestellungen und keine Mengenbearbeitung. Für Bestellungen zu einer Raumbuchung öffnen Sie die betreffende [Buchung → Catering & Services]({{< relref "3VROOMS/Buchen/BuchungErstellen/Detailbuchung/C&S/_index.md" >}}).
 
 ### Teilnehmende
 

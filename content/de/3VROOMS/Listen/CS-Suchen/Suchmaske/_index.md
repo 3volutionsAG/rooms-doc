@@ -18,7 +18,7 @@ Folgende Tabelle erläutert die Eingabefelder:
 |Datum/Zeit| Datum/Uhrzeit der bestellten Dienstleistung |
 |Standort| Standort, an dem die Dienstleistung ausgeführt wird </p|
 |Dienstleistende|Bezeichnung der Dienstleistenden|
-|Angebotszone|Angebote eines Dienstleisters|
+|Angebotszone|Gespeicherte Zonenbezeichnung einer bestehenden Bestellung; keine Auswahl der aktuellen Verfügbarkeitsregel. Für aktuelle Angebote suchen Sie nach Dienstleister und Angebot.|
 |Angebotskategorie|Gruppierung von Angeboten aller Dienstleister, z.B. Getränke, Snacks,...|
 |Angebot|spezifisches Angebot eines Dienstleisters|
 |Status|Status über die Schnellauswahl wählen|

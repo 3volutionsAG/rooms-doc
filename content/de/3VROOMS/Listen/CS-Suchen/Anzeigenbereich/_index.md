@@ -56,12 +56,12 @@ Die Auswahl wird automatisch gespeichert und bei der nächsten Suche übernommen
 |---|---|
 |Angebot Bezeichnung ; (erweitertet)|Angabe des Hauptangebots und aller Unterpunkte|
 |Angebotskategorie Bezeichnung|eindeutige Bezeichnung der Angebotskategorie|
-|Angebotszone Bezeichnung|eindeutige Benennung der Angebotszone|
+|Angebotszone Bezeichnung|Gespeicherte Zonenbezeichnung einer bestehenden Bestellung, nicht die aktuell entscheidende Verfügbarkeitsregel.|
 |Bezeichnung|Hauptangebots|
 |Standort Name|Name des Standorts, ist nicht zwingend eindeutig|
 |Standort Bezeichnung|eindeutige Kennzeichnung des Standorts|
 |Standort Hierarchiebezeichnung|Aufschlüsselung der Zugehörigkeit des Standorts, z.B. Europa/Schweiz/Zürich/|
-|Vorlaufzeit|Startdatum und -uhrzeit der Vorbereitungszeit zur Buchung|
+|Bestellfrist|Gespeicherte Frist für das Hinzufügen oder Erhöhen; Reduzieren und Entfernen können danach weiterhin angeboten werden. Nicht mit der Vorbereitung des Lieferteams oder der Raumbelegung verwechseln.|
 |Ende|Enddatum und -uhrzeit der Dienstleistung ; _Kann von Buchungsende abweichen_|
 |Wochentag-Von|Startdatum und -uhrzeit der Dienstleistung mit Angabe des Wochentages ; _Kann von Buchungsbeginn abweichen_|
 |Wochentag-Bis|Enddatum und -uhrzeit der Dienstleistung mit Angabe des Wochentages ; _Kann von Buchungsende abweichen_|

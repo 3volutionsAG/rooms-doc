@@ -123,11 +123,11 @@ Bei Bedarf kann eine Serie angepasst werden. Sollen bei einer Serie mit 5 Iterat
 6.	Seite mit Zusammenfassung wird ausgegeben, darauf ist die Änderung der Zeiten für die beiden letzten Termine ersichtlich.
 7.	Klick auf **Buchung bestätigen**. Die Teilnehmer der Serie erhalten für die bearbeiteten Termine zuerst einzelne Absagen und danach für den bearbeiteten Teil der Serie eine einzelne neue Einladung.
 
-Die Checkbox _Auf nachfolgende Serieneinträge übernehmen_ ist nur im Bearbeitungsmodus vorhanden und übernimmt mit ihrer Aktivierung alle Änderungen der aktuellen Reservation auf alle künftigen Reservationen dieser Serie.
+Die Checkbox _Auf nachfolgende Serieneinträge übernehmen_ ist nur im Bearbeitungsmodus vorhanden. Die Änderung beginnt beim geöffneten Termin; davor liegende Termine bleiben mit ihren Angaben, Bestellungen und Preisen unverändert. Prüfen Sie in der Zusammenfassung, welche folgenden Termine tatsächlich mitgehen, unverändert bleiben oder annulliert werden. Ein Konflikt am neuen Tag kann die Annullierung eines betroffenen Termins auslösen. Frühere Termine einer geteilten Serie behalten ihr eigenes Muster.
 
 ### Catering & Service bei Serienbearbeitung
 
-Beim Hinzufügen eines neuen Datums zu einer bestehenden Serie oder beim Bearbeiten mit aktivierter Checkbox _Auf nachfolgende Serieneinträge übernehmen_ werden die Catering & Service Bestellungen auf die neuen bzw. betroffenen Serientermine übertragen.
+Beim Hinzufügen eines neuen Datums zu einer bestehenden Serie oder beim Bearbeiten mit aktivierter Checkbox _Auf nachfolgende Serieneinträge übernehmen_ werden die Catering-&-Service-Bestellungen auf die neuen beziehungsweise betroffenen Serientermine übertragen, soweit sie dort lieferbar sind. Die Zusammenfassung nennt entfallende Positionen und Paketbestandteile. Prüfen Sie diese vor dem Bestätigen sowie die verbleibenden Mengen, Rabatte und Preise danach. Das Entfernen eines Paketbestandteils überträgt nur die tatsächlich entfernte Auswahl; ein abweichend bestelltes Paket an einem anderen Termin ist nicht automatisch dieselbe Bestellung.
 
 {{% alert color="info" %}}
 Die Quelle der Catering & Service Artikel ist immer der Termin, über den die Serie geöffnet bzw. bearbeitet wird — nicht zwingend der erste Termin der Serie. Hat der geöffnete Termin keine Catering & Service Artikel, werden auch die neuen Termine ohne Artikel erstellt.

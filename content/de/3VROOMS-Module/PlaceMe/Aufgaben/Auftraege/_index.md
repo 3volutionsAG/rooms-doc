@@ -2,10 +2,10 @@
 title: "Aufträge in cordivo planen und vor Ort erledigen"
 linkTitle: "Aufträge"
 weight: 20
-description: 'Arbeit im Team zuweisen, Geräte bringen und zurücknehmen sowie Räume einrichten'
+description: 'Arbeit im Team zuweisen, Geräte bewegen, Räume einrichten und Catering vorbereiten und übergeben'
 ---
 
-Unter **Aufgaben → Aufträge** bearbeiten Technik und Hausdienst ihre Arbeit vor Ort. Die Disposition erstellt und verteilt Aufträge. [Auftragsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Auftraege/_index.md" >}}) können aus definitiven Buchungen Gerätebereitstellungen und Raumeinrichtungen planen. Ein Auftrag ist keine Bestellung und keine Buchungsbestätigung.
+Unter **Aufgaben → Aufträge** bearbeiten Technik, Hausdienst und Catering ihre Arbeit vor Ort. Die Disposition erstellt und verteilt Aufträge. [Auftragsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Auftraege/_index.md" >}}) können aus definitiven Buchungen Gerätebereitstellungen und Raumeinrichtungen planen. Für definitiv gebuchte und kostenfreigegebene Servicebestellungen erhält das zuständige Lieferteam Lieferaufträge. Ein Auftrag ist keine Bestellung und keine Buchungsbestätigung.
 
 ## Voraussetzung
 
@@ -13,11 +13,11 @@ Sie sind in cordivo angemeldet und Mitglied des **Serviceteams**, das im Auftrag
 
 | Zugang im Serviceteam | Was ist möglich? |
 | --- | --- |
-| Mitglied | Aufträge des Teams lesen. Eigene zugewiesene Arbeit erledigen, Schritte bestätigen und Probleme melden. |
+| Mitglied | Aufträge des Teams lesen. Eigene zugewiesene Arbeit erledigen, Schritte bestätigen und Probleme melden. Cateringvorbereitung darf jedes Teammitglied bestätigen, auch ohne persönliche Auftragszuweisung. |
 | Mitglied, Selbstübernahme im Team eingeschaltet | Freie Aufträge des Teams selbst übernehmen. |
 | Mitglied unter **Wer zuweisen darf** | Zusätzlich Aufträge für dieses Team erstellen, zuweisen, neu zuteilen und Klärungsfälle entscheiden. |
 
-**Zuweisen ist keine Fertigmeldung.** Eine Bereitstellung oder Rückgabe bestätigt die zuständige Person. Ohne Mitgliedschaft in einem Serviceteam steht der Auftragsbereich nicht zur Verfügung; eine gewöhnliche Gruppe genügt dafür nicht.
+**Zuweisen ist keine Fertigmeldung.** Eine Bereitstellung, Rückgabe oder Cateringübergabe bestätigt die zuständige Person. Die gemeinsame Vorbereitung ist davon getrennt. Ohne Mitgliedschaft in einem Serviceteam steht der Auftragsbereich nicht zur Verfügung; eine gewöhnliche Gruppe genügt dafür nicht.
 
 Ein Buchungsrecht ist für die Arbeit am Auftrag nicht erforderlich. Der Auftrag erteilt aber keine zusätzlichen Rechte auf die verknüpfte Buchung; Buchungsdetails und der Link dorthin bleiben von deren Sichtbarkeit abhängig.
 
@@ -34,8 +34,8 @@ Der Ansichtsumschalter steht neben der Überschrift; am Telefon sind es Symbole.
 
 | Bereich | Ansichten und Einstieg |
 | --- | --- |
-| **Meine Arbeit**, am Computer und Telefon | Einstieg als **Agenda**; alternativ **Kalender** mit einer Spalte **Meine Aufträge**. |
-| **Disposition**, am Computer | Einstieg als Tageskalender; alternativ **Zeitplan** oder **Agenda**. |
+| **Meine Arbeit**, am Computer und Telefon | Einstieg als **Agenda**; alternativ **Kalender** mit einer Spalte **Meine Aufträge** und bei zugänglichen Lieferteams **Vorschau**. |
+| **Disposition**, am Computer | Einstieg als Tageskalender; alternativ **Zeitplan**, **Agenda** und bei zugänglichen Lieferteams **Vorschau**. |
 | **Disposition**, am Telefon | **Agenda**. |
 
 cordivo merkt sich die gewählte Ansicht und Filter pro angemeldeter Person und Gerät, für **Meine Arbeit** und **Disposition** getrennt. Der gespeicherte Tag beziehungsweise Zeitraum wird nur am selben Kalendertag wiederhergestellt; an einem späteren Tag beginnt die Ansicht bei **Heute**. Prüfen Sie auf gemeinsam genutzten Telefonen auch das angezeigte angemeldete Konto.
@@ -136,7 +136,7 @@ Mit **Im Raum bereitgestellt** im nächsten Auftrag wird auch die frühere offen
 Wird ein bereits bereitgestelltes Gerät für eine frühere Sitzung verwendet, bevor die ursprüngliche Sitzung begonnen hat, bleibt deren Bedarf bestehen. cordivo erstellt dafür einen neuen Bringauftrag mit derselben Frist; die zugehörige Abholung bleibt offen. Prüfen Sie diese zusätzliche Arbeit in der Disposition.
 
 {{% alert title="Fehlende Bestätigung prüfen" color="warning" %}}
-Steht **Bestätigung noch ausstehend**, ist die Antwort auf die Geräteaktion nicht angekommen. Verwenden Sie **Erneut prüfen** und prüfen Sie den gespeicherten Schritt. Eine fehlende Antwort ist weder eine bestätigte Bereitstellung noch eine bestätigte Rückgabe. Bewegen Sie das Gerät nicht ein zweites Mal nur wegen der fehlenden Antwort.
+Steht **Bestätigung noch ausstehend**, ist die Antwort auf die Aktion nicht angekommen. Verwenden Sie **Erneut prüfen** und prüfen Sie den gespeicherten Schritt. Eine fehlende Antwort bestätigt weder Gerätebewegung noch Cateringvorbereitung oder Übergabe. Wiederholen Sie die physische Arbeit nicht allein wegen der fehlenden Antwort.
 {{% /alert %}}
 
 ## Einen Raum einrichten
@@ -155,6 +155,37 @@ Für den Bedarf zählt die letzte definitive Fassung der Buchung. Wird die Buchu
 Bei **Die Buchung wurde inzwischen geändert. Bitte kurz aktualisieren.** aktualisieren Sie den Auftrag und prüfen die nachgeführten Mengen und offenen Schritte. Bestätigen Sie **Raum bereit** erst gegen diesen Stand, auch wenn bereits eine spätere provisorische Fassung der Buchung angezeigt wird.
 
 Nach **Raum bereit** führen weitere Änderungen an Raum, Form oder Material zu einem verknüpften Folgeauftrag. Die Fertigmeldung im ursprünglichen Auftrag bleibt im Verlauf. Ein automatischer Rückbau nach Ende der Buchung ist nicht Teil dieses Ablaufs; planen Sie nötige Rückbauarbeit separat.
+
+## Cateringlieferungen vorbereiten und übergeben
+
+Das Lieferteam wird beim [Dienstleister oder durch eine Ortsregel]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#lieferteam-und-benachrichtigungen-einrichten" >}}) festgelegt. Ohne wirksames Team bleibt es bei der eingerichteten Dienstleistermail. Bei definitiver Buchung und freigegebenen Kosten entsteht je Dienstleister und Lieferzeit ein Auftrag mit Artikeln, Mengen und Ziel. Das Nachführen kann kurz dauern; eine gespeicherte Bestellung muss noch nicht sofort in der Auftragsliste stehen.
+
+### Erwartet und Vorschau
+
+**Erwartet · noch kein Auftrag** bezeichnet Bestellungen mit **Buchung provisorisch** oder **Kostenfreigabe offen**. **Bitte noch nichts vorbereiten.** Sie zählen nicht als ausführbare Arbeit. Erwartete Zusatzmengen können neben bereits definitiv zugesagten Mengen stehen; eine offene Änderungsfreigabe macht nicht automatisch die ganze bestehende Lieferung unverbindlich. Mit definitiver Buchung und Freigabe wird der erwartete Bedarf zum Auftrag.
+
+**Vorschau** zeigt Artikelmengen für sieben Tage ab dem gewählten Datum: die grosse Zahl für definitive Bestellungen, **Erwartet** gesondert für mögliche Zusatzmengen. Öffnen Sie eine Zahl, um die dahinterliegenden definitiven Lieferungen und erwarteten Bestellungen zu prüfen. Eine Vorschau ist keine persönliche Zuweisung. Bei einem Ladefehler erwarteter Bestellungen verwenden Sie **Aktualisieren**; eine fehlende Antwort ist kein leerer Bestellbestand.
+
+Über **Alle Lieferungen** öffnen Sie die Übersicht des Teams mit **Lieferungen** und **Vorbereitung**. Diese Übersicht zeigt Teamarbeit, nicht nur Ihre persönlich zugewiesenen Lieferungen, auch beim Einstieg aus **Meine Arbeit**. Grenzen Sie mit **Liefern bis**, **Vorbereiten bis**, **Ganzer Tag** oder **… noch frei** ein. Beachten Sie Hinweise auf Überfälliges auch bei aktiven Filtern.
+
+### Gemeinsam vorbereiten
+
+Die Vorbereitungsfrist ergibt sich aus der Lieferzeit und den beim Artikel eingestellten Minuten. Vorbereitung ist eine Teamaktion; jedes Mitglied des zuständigen Teams kann sie bestätigen.
+
+1. Öffnen Sie **Vorbereitung** und prüfen Sie Artikel, offene Menge, nächste Frist und Ziele. Überfälliges steht vorn. Positionen **Nach Verbrauch** beziehungsweise ohne feste Menge sind keine gezählte Produktionsmenge.
+2. Bereiten Sie die tatsächlich benötigte Menge vor. **… für [Zeit] vorbereitet** bestätigt die nächste fällige Artikelmenge über die betreffenden Ziele. Für nur ein Ziel öffnen Sie dieses zuerst. Im Auftrag bestätigt **… vorbereitet** die dortige offene Artikelmenge.
+3. Prüfen Sie den gespeicherten Stand. Bei **Geändert. Bitte den neuen Stand prüfen.**, **Inzwischen schon bereit.** oder **Wird nicht mehr gebraucht.** lesen Sie den aktuellen Bedarf, statt die Menge nochmals zu produzieren oder blind zu bestätigen.
+
+**Vorbereitet ist nicht übergeben.** Eine fehlende Vorbereitungsmarkierung ist umgekehrt nur ein Hinweis und keine Übergabesperre. Die Bestätigung einer tatsächlichen Übergabe zählt die übergebene Menge auch als vorbereitet. Bestätigen Sie deshalb nur, was wirklich bereit beziehungsweise am Ziel übergeben ist.
+
+### Ganz oder teilweise übergeben
+
+1. Übernehmen Sie den Lieferauftrag oder lassen Sie ihn sich zuweisen. Nur die zuständige Person darf die Übergabe bestätigen. Prüfen und übernehmen Sie offene Änderungen; lassen Sie Klärungen vorher entscheiden.
+2. Prüfen Sie Ziel, Lieferzeit, Artikel und Mengen und übergeben Sie die Ware am angegebenen Ort.
+3. Bestätigen Sie für die ganze offene Menge **Lieferung übergeben**. Fehlt etwas, wählen Sie **Teilmenge übergeben**, wählen unter **Was übergibst du?** die tatsächlich übergebenen Artikel und Mengen und bestätigen **Teilmenge bestätigen**.
+4. Prüfen Sie Rückmeldung, **Verlauf** und Restmenge. Nach einer Teilübergabe bleibt der Rest im selben Auftrag offen; die persönliche Zuweisung wird entfernt. Für den Rest muss der Auftrag erneut übernommen oder zugewiesen werden. Erst die letzte Übergabe schliesst ihn ab.
+
+Änderungen an Zeit, Ziel und Mengen werden im Auftrag nachgeführt. Eine Erhöhung vor der letzten Übergabe vergrössert die offene Menge desselben Auftrags; eine Nachbestellung nach dessen Abschluss erhält einen eigenen Auftrag. Bereits übergebene Mengen bleiben im Verlauf, auch wenn die Bestellung nachträglich reduziert oder annulliert wird. Sobald nichts mehr offen ist, ist der Auftrag erledigt. Eine Absage holt keine Ware zurück; stimmen Sie den tatsächlichen Stand mit dem Team ab.
 
 ## Mit Änderungen, Absagen und Problemen umgehen
 

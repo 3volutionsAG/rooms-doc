@@ -91,9 +91,9 @@ Mit den passenden Änderungsrechten führt **Auf «Berechtigungen» ändern** be
 
 ## Wo wird die Gruppe verwendet?
 
-**Wo sie vorkommt** zeigt Verwendungen in **Regeln**, **Workflows**, **Mails**, **Erinnerungen**, **Angebotszonen**, **Anlassarten**, **Gliederungen** und **Klassifikationen**. Jeder Eintrag erklärt den Zweck der Zuordnung, etwa als Empfängerin oder als Ausnahme für Gruppenmitglieder. Buchungserinnerungen erscheinen zusammengefasst als Anzahl, ohne Buchungsdetails. Auch inaktive Regeln bleiben mit **(inaktiv)** sichtbar und können die Löschung verhindern.
+**Wo sie vorkommt** zeigt Verwendungen in **Regeln**, **Workflows**, **Mails**, **Erinnerungen**, **Dienstleistern**, **Anlassarten**, **Gliederungen** und **Klassifikationen**. Jeder Eintrag erklärt den Zweck der Zuordnung, etwa als Empfängerin oder als Ausnahme für Gruppenmitglieder. Buchungserinnerungen erscheinen zusammengefasst als Anzahl, ohne Buchungsdetails. Auch inaktive Regeln bleiben mit **(inaktiv)** sichtbar und können die Löschung verhindern.
 
-Die Übersicht ist schreibgeschützt. Bei Regeln nennt **Ändern unter «…»** die zuständige Einstellungsseite; mit dem nötigen Zugang ist die Angabe ein Link. Die übrigen Verwendungen ändern Sie in der klassischen ROOMS-Oberfläche. Lesen Sie Hinweise zu fehlenden Mailvorlagen: Eine Empfängerzuordnung allein bestätigt keinen Versand. Solange eine Verwendung besteht, lässt sich die Gruppe nicht löschen.
+Die Übersicht ist schreibgeschützt. Bei Regeln nennt **Ändern unter «…»** die zuständige Einstellungsseite; mit dem nötigen Zugang ist die Angabe ein Link. Die Zuordnung als Empfängergruppe eines Dienstleisters ändern Sie in cordivo unter **Catering und Services → Dienstleister → Mail an**. Weitere klassische Verwendungen ändern Sie in der klassischen ROOMS-Oberfläche. Lesen Sie Hinweise zu fehlenden Mailvorlagen: Eine Empfängerzuordnung allein bestätigt keinen Versand. Solange eine Verwendung besteht, lässt sich die Gruppe nicht löschen.
 
 ## Speichern und gleichzeitige Änderungen
 
@@ -112,7 +112,7 @@ Das Löschen entfernt die Gruppe und ihre Mitgliedschaften, nicht die Personen. 
 {{% /alert %}}
 
 1. Speichern oder verwerfen Sie offene Eingaben und prüfen Sie die Mitglieder, Einstellungen und Verwendungen der Gruppe.
-2. Öffnen Sie **Mehr → Löschen**. Hat die Gruppe Berechtigungen oder wird sie in Regeln, Workflows, Mails, Erinnerungen, Angebotszonen, Anlassarten, Gliederungen oder Klassifikationen verwendet, ist das Löschen gesperrt. Der Menühinweis nennt erkannte Gründe. Klären Sie die betroffenen Zuordnungen, statt sie nur zur Freigabe der Löschung zu entfernen.
+2. Öffnen Sie **Mehr → Löschen**. Hat die Gruppe Berechtigungen oder wird sie in Regeln, Workflows, Mails, Erinnerungen, Dienstleistern, Anlassarten, Gliederungen oder Klassifikationen verwendet, ist das Löschen gesperrt. Der Menühinweis nennt erkannte Gründe. Klären Sie die betroffenen Zuordnungen, statt sie nur zur Freigabe der Löschung zu entfernen.
 3. Lesen Sie im Bestätigungsdialog die Folgen und wählen Sie nur bei beabsichtigter Löschung **Löschen**. Nach erfolgreichem Löschen gelangen Sie zur Gruppenliste zurück.
 
 Wird die Löschung inzwischen verweigert oder bleibt ein Grund unklar, prüfen Sie den aktuellen Stand mit der Administration. Verwenden Sie die klassische Gruppenlöschung nicht, um eine Sperre in cordivo zu umgehen: Dort können verknüpfte Daten mitgelöscht werden.
