@@ -58,16 +58,18 @@ Ein Rückbau nach Buchungsende wird nicht automatisch geplant. Organisieren Sie 
 
 ## Lieferungen zuteilen
 
-Das Standardteam pflegen Sie beim [Dienstleister unter **Team für Lieferungen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#lieferteam-und-benachrichtigungen-einrichten" >}}). Eine Lieferregel bestimmt für ausgewählte Orte ein anderes Team oder ausdrücklich kein Team.
+Das Standardteam pflegen Sie beim [Dienstleister unter **Team für Lieferungen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#lieferteam-und-benachrichtigungen-einrichten" >}}). Eine Lieferregel bestimmt für ausgewählte Orte ein anderes Team oder ausdrücklich kein Team. Sie kann auch den beim Dienstleister festgelegten [Abräumzeitpunkt]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#abräumen-einrichten" >}}) ersetzen.
 
 1. Öffnen Sie **Einstellungen → Regeln → Aufträge → Lieferungen zuteilen** und fügen Sie eine Regel hinzu.
-2. Vervollständigen Sie den Satz **Lieferungen von [Dienstleister] in [Orte] übernimmt [Team].** Prüfen Sie Ortsumfang und Ausnahmen. Wählen Sie das gewünschte Serviceteam oder ausdrücklich kein Team für eine Ausnahme ohne Lieferauftrag.
+2. Vervollständigen Sie den Satz **Lieferungen von [Dienstleister] in [Orte] übernimmt [Team]** und bei gewähltem Team **abgeräumt wird [Vorgabe]**. Prüfen Sie Ortsumfang und Ausnahmen. Wählen Sie das gewünschte Serviceteam oder ausdrücklich kein Team für eine Ausnahme ohne Lieferauftrag. Für das Abräumen wählen Sie **wie beim Dienstleister**, **nach der Buchung**, **am selben Tag**, **am nächsten Arbeitstag** oder **nicht**.
 3. Warten Sie auf **Gespeichert** und schalten Sie die Regel bewusst ein. Lesen Sie den angebotenen Übernahmedialog und die Anzahl bereits bestellter kommender Lieferungen, bevor Sie zusätzliche Aufträge erstellen.
 4. Prüfen Sie die entstandene Arbeit und mögliche Klärungsfälle in der Disposition. Nach einer Änderung einer aktiven Regel kann **Regel gespeichert** mit **Aufträge erstellen** angeboten werden. Dies ist eine ausdrücklich bestätigte Nachplanung, keine automatische Neuverteilung aller vorhandenen Arbeit.
 
 Die Lieferregel bietet keine Tagesprobe **Regel prüfen**. Stimmen Sie Änderungen mit den Teams ab und gleichen Sie bereits vorbereitete Ware ab: Ein tatsächlicher Teamwechsel kann Vorbereitungsmarkierungen für noch nicht übergebene Mengen zurücksetzen.
 
 Ohne passende aktive Lieferregel gilt das Standardteam des Dienstleisters. Bei mehreren Regeln entscheidet der nächstgelegene Ortsbezug: Ressource vor ihrem Standort, näherer Standort vor übergeordnetem Standort. Gleiche Teams auf derselben Nähe werden zusammengefasst; verschiedene Teams dort benötigen Klärung. Ohne wirksames Team entsteht kein Lieferauftrag. Eingerichtete Dienstleistermails bleiben davon unabhängig.
+
+Für das Abräumen zählt ebenfalls die nächste passende aktive Ortsregel. Stimmen gleich nahe Abräumvorgaben nicht überein, gilt die Vorgabe des Dienstleisters. **kein Team** schliesst auch das Abräumen aus. Das Kennzeichen **Muss abgeräumt werden** am Angebot bleibt erforderlich; die Ortsregel kennzeichnet keine Artikel und erzeugt ohne bestätigte Übergabe keinen Abräumauftrag.
 
 ## Eine Geräte- oder Einrichtungsregel an einem Tag prüfen {#die-regel-an-einem-tag-prüfen}
 

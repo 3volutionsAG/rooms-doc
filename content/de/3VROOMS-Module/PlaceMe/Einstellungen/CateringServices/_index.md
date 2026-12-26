@@ -57,6 +57,7 @@ Unter **Catering und Services → Lieferorte ohne Buchung** legen Sie fest, wohi
 | **Auch einzeln bestellbar** | Erlaubt, einen Paketbestandteil unabhängig vom Paket anzubieten. Ausschalten entfernt beim Speichern seine eigenen Verfügbarkeitsregeln; für die Bestellung im Paket gelten die Paketregeln. |
 | **Beim Buchen automatisch dazu** | **Nein**, **Als Vorschlag** oder **Als fester Teil**. Feste Teile sind in der Buchung nicht frei entfernbar. Bei Bestellungen ohne Buchung werden diese Leistungen nicht automatisch hinzugefügt. |
 | **Bereit** | Bei einem Einzelangebot die benötigte Vorbereitungszeit: leer oder 1 bis 1440 Minuten vor der Lieferung. Pakete haben keine eigene Vorbereitungszeit. Diese Frist ist nicht die Bestellfrist. |
+| **Muss abgeräumt werden** | Kennzeichnet ein Einzelangebot für einen Abräumauftrag nach der Übergabe. Bei Paketen zählen die gekennzeichneten Bestandteile; das Paket hat keinen eigenen Schalter. Zusätzlich muss beim Dienstleister oder in einer Ortsregel ein Abräumzeitpunkt gelten. |
 | **Fotos / Dokumente** | Titelbild für Listen und Bestellauswahl sowie Unterlagen für Bestellende. Beachten Sie die angezeigten Dateitypen und Grössengrenzen Ihrer Installation. |
 
 Ein Paket besteht aus bestehenden Angeboten desselben Dienstleisters, nicht aus weiteren Paketen. Ein Bestandteil darf nur einmal vorkommen. Wählen Sie die Bestandteile, ordnen Sie diese und pflegen Sie deren Preise im Paket. Ein eigener Paketgrundpreis kommt zum gewählten Inhalt hinzu. Beim Bestellen können einzelne Teile weggelassen werden; prüfen Sie deshalb den resultierenden Preis und Inhalt statt nur den Paketnamen.
@@ -129,6 +130,22 @@ Beim Dienstleister wählen Sie **Team für Lieferungen** und **Speichern**. **Ke
 Erscheint **Auch bestehende Lieferungen übernehmen?**, prüfen Sie die genannte Anzahl und entscheiden Sie bewusst, ob Sie für schon bestellte kommende Lieferungen Aufträge erstellen. Stimmen Sie die Übernahme mit dem Team ab. Die Wahl eines Teams fügt keine Mitglieder hinzu und weist die Arbeit nicht persönlich zu. Ein tatsächlicher Teamwechsel kann Vorbereitungsmarkierungen offener Mengen zurücksetzen; gleichen Sie bereits vorbereitete Ware ab, statt nochmals zu produzieren.
 
 **Mail an** wählt die Empfängergruppe, **Erinnerung** den Vorlauf für die Dienstleisterbenachrichtigung. Zusätzlich sind passende Mailvorlagen erforderlich. Die Vorgabe **Lieferanten bei provisorischen Buchungen informieren** liegt unter **System → Allgemein → Catering & Bestellungen**. Sie ist keine Freigabe zur Vorbereitung erwarteter Mengen. Siehe [Bestellstand und Mails]({{< relref "3VROOMS-Module/PlaceMe/_index.md#dienstleister-über-den-bestellstand-informieren" >}}) und [Lieferungen vorbereiten und übergeben]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/Auftraege/_index.md#cateringlieferungen-vorbereiten-und-übergeben" >}}).
+
+## Abräumen einrichten
+
+1. Öffnen Sie das Einzelangebot und schalten Sie unter **Allgemein** **Muss abgeräumt werden** ein. Wählen Sie **Speichern**. Kennzeichnen Sie nur die Positionen, die das Team tatsächlich abräumen soll, bei einem Paket dessen betreffende Bestandteile.
+2. Öffnen Sie beim Dienstleister **Allgemein**, wählen Sie **Team für Lieferungen** und unter **Abräumen** eine der folgenden Vorgaben. Wählen Sie **Speichern**.
+3. Prüfen Sie ortsabhängige Ausnahmen unter [**Regeln → Aufträge → Lieferungen zuteilen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Auftraege/_index.md#lieferungen-zuteilen" >}}). Ohne wirksames Lieferteam entsteht kein Abräumauftrag.
+4. Stimmen Sie den Ablauf mit dem Team ab und prüfen Sie nach einer bestätigten Übergabe den Auftrag [**Abräumen**]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/Auftraege/_index.md#nach-einer-lieferung-abräumen" >}}). Das blosse Ändern der Einstellungen erzeugt keine Abräumaufträge für bereits übergebene Lieferungen.
+
+| Vorgabe **Abräumen** | Geplante Arbeit |
+| --- | --- |
+| **Nach der Buchung** | Ab dem Abholzeitpunkt der betroffenen Bestellpositionen, ersatzweise dem Buchungsende, mit einem Zeitfenster von einer Stunde. Bei Bestellungen ohne Raumbuchung gilt stattdessen **Am selben Tag** ab Lieferzeit. |
+| **Am selben Tag** | Ab Buchungsende beziehungsweise bei Bestellungen ohne Raumbuchung ab Lieferzeit bis zum Ende des örtlichen Kalendertags, nicht bis Betriebsschluss. |
+| **Am nächsten Arbeitstag** | Am nächsten Arbeitstag gemäss örtlichen Öffnungszeiten und Feiertagen. Ohne Öffnungszeitenregel gilt grundsätzlich Montag bis Freitag ab 08:00 Uhr. Das Fenster reicht bis zum Tagesende. |
+| **Nicht** | Kein Abräumauftrag für diese Lieferung. Das Kennzeichen am Angebot allein genügt nicht. |
+
+Eine verspätete Übergabe plant Abräumen nicht vor der tatsächlichen Übergabe; bei **Am nächsten Arbeitstag** zählt dann der nächste Arbeitstag nach diesem Zeitpunkt. Die Zeiten planen die Ausführung und bestätigen keine erledigte Arbeit. Bereits bestehende Abräumaufträge werden durch das blosse Ändern dieser Vorgaben nicht pauschal neu geplant.
 
 ## Löschen oder Angebot beenden
 

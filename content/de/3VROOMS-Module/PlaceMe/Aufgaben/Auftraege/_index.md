@@ -2,7 +2,7 @@
 title: "Aufträge in cordivo planen und vor Ort erledigen"
 linkTitle: "Aufträge"
 weight: 20
-description: 'Arbeit im Team zuweisen, Geräte bewegen, Räume einrichten und Catering vorbereiten und übergeben'
+description: 'Arbeit im Team zuweisen, Geräte bewegen, Räume einrichten sowie Catering liefern und abräumen'
 ---
 
 Unter **Aufgaben → Aufträge** bearbeiten Technik, Hausdienst und Catering ihre Arbeit vor Ort. Die Disposition erstellt und verteilt Aufträge. [Auftragsregeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Auftraege/_index.md" >}}) können aus definitiven Buchungen Gerätebereitstellungen und Raumeinrichtungen planen. Für definitiv gebuchte und kostenfreigegebene Servicebestellungen erhält das zuständige Lieferteam Lieferaufträge. Ein Auftrag ist keine Bestellung und keine Buchungsbestätigung.
@@ -52,7 +52,7 @@ Für den Tag eines Auftrags sind dessen Frist, frühester Beginn oder vereinbart
 - **… noch frei** grenzt die Teamansicht auf unzugewiesene offene Aufträge ein. **… überfällig** ist in der Agenda ein Filter; in Kalender und Zeitplan öffnet der Hinweis die betreffenden Aufträge.
 - Mit **… erledigte Aufträge anzeigen** blenden Sie abgeschlossene Einträge ein. Deren Zuordnung zum Tag folgt der geplanten Zeit, nicht dem Zeitpunkt der Erledigung. Bei aktiver Eingrenzung auf freie oder überfällige Arbeit werden erledigte Aufträge nicht eingeblendet.
 
-Die Suche berücksichtigt unter anderem Tätigkeit, Team, zuständige Person sowie Ziel- und Abholort einschliesslich deren Stockwerk. Die Zeiten richten sich nach Ihrer Profilzeitzone, ersatzweise nach der Browserzeitzone. **bis** bezeichnet eine Frist, **ab** einen frühesten Beginn, **um** eine vereinbarte Zeit und **Ab sofort** einen bereits erreichten frühesten Beginn. Das ist keine automatische Erledigung. Bei Geräteabholungen mit Rückgabefrist beachten Sie zusätzlich **zurück bis …**; öffnen Sie den Auftrag, falls die Zeitangabe auf einem kleinen Bildschirm abgeschnitten ist.
+Die Suche berücksichtigt unter anderem Tätigkeit, Team, zuständige Person sowie Ziel- und Abholort einschliesslich deren Stockwerk. Die Zeiten richten sich nach Ihrer Profilzeitzone, ersatzweise nach der Browserzeitzone. **bis** bezeichnet eine Frist, **ab** einen frühesten Beginn, **um** eine vereinbarte Zeit und **Ab sofort** einen bereits erreichten frühesten Beginn. Das ist keine automatische Erledigung. Bei Geräteabholungen mit Rückgabefrist beachten Sie zusätzlich **zurück bis …**; öffnen Sie den Auftrag, falls die Zeitangabe in einem schmalen Kalendereintrag abgeschnitten ist.
 
 ### In der Agenda arbeiten
 
@@ -121,6 +121,8 @@ Ein Gerät bleibt auch dann buchbar, wenn es noch in einem Raum steht oder seine
 3. Erledigen Sie die angezeigten Prüfungen unter **Vor Ort**, beispielsweise **Bild und Ton geprüft**.
 4. Bestätigen Sie **Im Raum bereitgestellt**, wenn das Gerät tatsächlich im Zielraum steht, alle erforderlichen Prüfungen erledigt sind und keine Änderung oder Klärung offen ist. Damit ist das Bringen abgeschlossen und der Standort gemeldet.
 
+Beim Abholhinweis des nächsten Bringauftrags kann die letzte Problemmeldung der noch offenen Abholung mit Person und Zeitpunkt stehen. Lesen Sie diese vor dem Geräteweg und stimmen Sie die Abholung bei Bedarf mit dem Team ab. Der Hinweis entfällt, wenn die zugehörige Abholung abgeschlossen oder aufgehoben ist; er ist keine neue Problemmeldung am Bringauftrag.
+
 ### Abholen
 
 1. Öffnen Sie den zugehörigen Abholauftrag und übernehmen Sie ihn oder lassen Sie ihn sich zuweisen. Prüfen Sie den Abholort und den frühesten Beginn. Übernehmen Sie offene Änderungen und lassen Sie Klärungen vor dem Geräteweg entscheiden.
@@ -187,6 +189,23 @@ Die Vorbereitungsfrist ergibt sich aus der Lieferzeit und den beim Artikel einge
 
 Änderungen an Zeit, Ziel und Mengen werden im Auftrag nachgeführt. Eine Erhöhung vor der letzten Übergabe vergrössert die offene Menge desselben Auftrags; eine Nachbestellung nach dessen Abschluss erhält einen eigenen Auftrag. Bereits übergebene Mengen bleiben im Verlauf, auch wenn die Bestellung nachträglich reduziert oder annulliert wird. Sobald nichts mehr offen ist, ist der Auftrag erledigt. Eine Absage holt keine Ware zurück; stimmen Sie den tatsächlichen Stand mit dem Team ab.
 
+## Nach einer Lieferung abräumen
+
+Ist [Abräumen eingerichtet]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#abräumen-einrichten" >}}), entsteht mit der bestätigten ganzen oder teilweisen Übergabe ein eigener Auftrag **Abräumen** beim selben Team. Bestellung, Kostenfreigabe und Vorbereitung allein erzeugen ihn nicht. Unter **Abzuräumen** stehen nur die tatsächlich übergebenen Positionen, die dafür gekennzeichnet sind.
+
+1. Öffnen Sie den Auftrag unter **Aufgaben → Aufträge**. Er ist zunächst **Noch frei**; übernehmen Sie ihn oder lassen Sie ihn sich zuweisen.
+2. Prüfen Sie Ort, genaue Ortsangabe, Zeitfenster und **Abzuräumen**. Übernehmen Sie offene Änderungen, bevor Sie weiterarbeiten.
+3. Räumen Sie die aufgeführten Gegenstände am angegebenen Ort ab.
+4. Bestätigen Sie als zuständige Person **Erledigt**, wenn die Arbeit vollständig ausgeführt ist. Das schliesst den ganzen Abräumauftrag ab, nicht einzelne Positionen.
+
+Bei **Am selben Tag** und **Am nächsten Arbeitstag** zeigt die Planung **Im Laufe des Tages** statt einer festen Uhrzeit. Prüfen Sie im Auftrag den Tag und das Zeitfenster; die Anzeige ist keine Erledigungsbestätigung.
+
+Weitere Übergaben für denselben Buchungstermin, Raum und dasselbe Team ergänzen einen noch offenen Abräumauftrag, auch bei verschiedenen Dienstleistern. Bei unterschiedlichen Abräumvorgaben gilt die frühere Wahl; eine Restlieferung verschiebt bestehendes Abräumen nicht einfach nach hinten. Ist der Auftrag bereits erledigt, erhält eine spätere Übergabe einen neuen Auftrag.
+
+Offenes Abräumen folgt Änderungen des definitiven Buchungsendes. Bei einer Annullierung oder einem Raumwechsel bleibt bereits Geliefertes **am bisherigen Ort** abzuräumen; der Auftrag wird nicht allein deshalb aufgehoben. Prüfen Sie die aktualisierte Zeit und stimmen Sie einen früheren Zutritt mit den Beteiligten ab.
+
+Bei einer **Bestellung ohne Raumbuchung** werden Übergaben derselben Bestellung, desselben Lieferstandorts und Teams zusammengefasst. **Nach der Buchung** bedeutet hier **Am selben Tag**, ab Lieferzeit beziehungsweise einer späteren Übergabe. **Am nächsten Arbeitstag** bleibt eine eigene Vorgabe. Nachträgliches Ändern oder Annullieren der Bestellung beseitigt die Arbeit für bereits Übergebenes nicht. Fehlt der hinterlegte Lieferstandort, etwa nach dessen Löschung, entsteht kein Abräumauftrag; stimmen Sie das Abräumen direkt mit dem Team ab.
+
 ## Mit Änderungen, Absagen und Problemen umgehen
 
 | Anzeige oder Situation | Was tun? |
@@ -200,7 +219,7 @@ Die Vorbereitungsfrist ergibt sich aus der Lieferzeit und den beim Artikel einge
 | Annullierte Buchung provisorisch wieder geöffnet | Bereits aufgehobene Aufträge bleiben aufgehoben. Neue Bereitstellungs- oder Einrichtungsaufträge entstehen erst mit einer erneuten definitiven Buchung. Eine weiterhin nötige Abholung bleibt davon unabhängig. |
 | Einrichtungsauftrag fällt weg, Material steht bereits | Lassen Sie stehen, was bereits steht. Stimmen Sie nötiges Wegräumen mit der Disposition ab und planen Sie einen eigenen Auftrag. |
 
-Mit **Problem melden** erfassen Sie **Grund**, **Bisheriger Stand** und **Nächste Handlung**. Das Team behält diese Angaben. **… → Auftrag abgeben** gibt die Zuständigkeit zurück, nicht die bereits bestätigte Arbeit. Es meldet auch keine Geräterückgabe. Stimmen Sie die Weiterarbeit und den tatsächlichen Geräteverbleib mit der Disposition ab.
+Mit **Problem melden** erfassen Sie den **Grund**. Das Team sieht die Meldung mit Person und Zeitpunkt am Auftrag. Eine weitere Meldung ersetzt den angezeigten Problemtext; die bisherigen Meldungen bleiben im **Verlauf**. **… → Auftrag abgeben** gibt die Zuständigkeit zurück, nicht die bereits bestätigte Arbeit. Es meldet auch keine Geräterückgabe. Stimmen Sie die Weiterarbeit und den tatsächlichen Geräteverbleib mit der Disposition ab.
 
 Die Disposition kann fremd zugewiesene Schritte lesen, ohne sie anstelle der zuständigen Person abzuhaken. Der **Verlauf** zeigt Arbeitsschritte, Änderungen und bei automatisch erstellten Aufträgen die auslösende Regel. Eine Problemmeldung ist keine Erledigungsbestätigung.
 
