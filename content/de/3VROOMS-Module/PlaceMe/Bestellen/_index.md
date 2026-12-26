@@ -26,7 +26,7 @@ Mit **Etwas bestellen** bestellen Sie beispielsweise Kaffee an den Empfang oder 
 
 ### Kosten und Kostenträger
 
-Mit **Darf Kosten sehen** (154) sehen Sie die Beträge. Zusätzliche Lieferkosten stehen als eigene Zeilen bei der Summe. **Nach Verbrauch** bedeutet, dass der tatsächliche Verbrauch und damit die abschliessenden Kosten noch nicht feststehen. Ändert sich der angezeigte Betrag während des Bestellens, prüfen Sie den neuen Betrag und bestätigen erneut.
+Mit **Darf Kosten sehen** (154) sehen Sie die Beträge. Zusätzliche Lieferkosten stehen als eigene Zeilen bei der Summe. **Nach Verbrauch** bedeutet, dass der tatsächliche Verbrauch und damit die abschliessenden Kosten noch nicht feststehen. Ein daneben angezeigter Betrag ist bereits in der Summe enthalten, aber kein abschliessender Verbrauchsbetrag. Bei offenen Mengen ergänzt die Summe **und Verbrauch**. Ändert sich der angezeigte Betrag während des Bestellens, prüfen Sie den neuen Betrag und bestätigen erneut.
 
 Der **Kostenträger** ist freiwillig. Mit **Darf Kostenträger anpassen** (82) wählen oder entfernen Sie ihn; eine Aufteilung auf mehrere Kostenträger ist hier nicht vorgesehen. Eine persönliche Vorgabe kann bereits eingesetzt sein. Zusätzliche installationsspezifische Prüfungen für Raumbuchungen, etwa eine Kostenträgerpflicht, gelten nicht automatisch für diese Bestellung.
 

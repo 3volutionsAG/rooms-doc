@@ -54,7 +54,7 @@ Die Auswahl wird automatisch gespeichert und bei der nächsten Suche übernommen
 {{< bootstrap-table "table table-striped" >}}
 |Spalte|Anmerkungen|
 |---|---|
-|Angebot Bezeichnung ; (erweitertet)|Angabe des Hauptangebots und aller Unterpunkte|
+|Angebot Bezeichnung (erweitert)|Angabe des Hauptangebots und aller Unterpunkte|
 |Angebotskategorie Bezeichnung|eindeutige Bezeichnung der Angebotskategorie|
 |Angebotszone Bezeichnung|Gespeicherte Zonenbezeichnung einer bestehenden Bestellung, nicht die aktuell entscheidende Verfügbarkeitsregel.|
 |Bezeichnung|Hauptangebots|

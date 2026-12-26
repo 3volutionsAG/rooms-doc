@@ -111,13 +111,13 @@ Das Ausschalten einer so gekennzeichneten Regel kann die im Hinweis genannten Bu
 
 ## Allgemeine Vorgaben für Beenden und Bestellungen
 
-Öffnen Sie **Einstellungen → System → Allgemein**. Die Vorgabe zum **Beenden** liegt in der Kategorie **Buchungen**, **Lieferanten bei provisorischen Buchungen informieren** unter **Catering & Bestellungen**. Diese Vorgaben gelten unabhängig von einzelnen Regeln. Wählen Sie nach einer Änderung ausdrücklich **Speichern** und prüfen Sie **Keine ungespeicherten Änderungen**. Bei einem Konflikt vergleichen Sie den gespeicherten Stand, bevor Sie Ihre Änderung erneut erfassen und speichern.
+Öffnen Sie **Einstellungen → System → Allgemein**. Die Vorgabe zum **Beenden** liegt in der Kategorie **Buchungen**, **Dienstleister bei provisorischen Buchungen informieren** unter **Catering & Bestellungen**. Diese Vorgaben gelten unabhängig von einzelnen Regeln. Wählen Sie nach einer Änderung ausdrücklich **Speichern** und prüfen Sie **Keine ungespeicherten Änderungen**. Bei einem Konflikt vergleichen Sie den gespeicherten Stand, bevor Sie Ihre Änderung erneut erfassen und speichern.
 
 {{< bootstrap-table "table table-striped" >}}
 | Einstellung | Wirkung |
 | --- | --- |
 | **Beenden** | **Zwischen Beginn und Ende** begrenzt das Terminieren auf die Buchungszeit. **Auch in Vor- und Nachlauf** erweitert es auf die belegte Vor- und Nachlaufzeit. Die erforderlichen Terminierungsrechte bleiben nötig; die Einstellung erweitert nicht das Freigeben. |
-| **Lieferanten bei provisorischen Buchungen informieren** | Aktiviert Bestellinformationen bereits bei provisorischen Buchungen, auch bei noch ausstehender Genehmigung. Beim Rückwechsel von definitiv zu provisorisch wird eine Änderung statt einer Absage vorgesehen. Ohne diese Einstellung werden Bestellungen grundsätzlich erst für definitive Buchungen gemeldet. Ablehnungen, passende Gruppenvorlagen, Vorankündigungsfristen und bereits ausstehende Nachrichten bleiben relevant. |
+| **Dienstleister bei provisorischen Buchungen informieren** | Aktiviert Bestellinformationen bereits bei provisorischen Buchungen, auch bei noch ausstehender Genehmigung. Beim Rückwechsel von definitiv zu provisorisch wird eine Änderung statt einer Absage vorgesehen. Ohne diese Einstellung werden Bestellungen grundsätzlich erst für definitive Buchungen gemeldet. Ablehnungen, passende Gruppenvorlagen, Vorankündigungsfristen und bereits ausstehende Nachrichten bleiben relevant. |
 {{< /bootstrap-table >}}
 
 Stimmen Sie die Lieferanteneinstellung mit den betroffenen Dienstleistern ab. Sie ist keine Zusage, dass jede einzelne Änderung einer provisorischen Buchung sofort eine eigene Mail erzeugt. Die [Hinweise zu Bestellgenehmigung und Versand]({{< relref "3VROOMS-Module/PlaceMe/_index.md#dienstleister-über-den-bestellstand-informieren" >}}) gelten weiterhin.
