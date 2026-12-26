@@ -36,7 +36,7 @@ Weiterführend: [`Fragenkatalog`](/3vrooms/einstellungen/erweitertebasisdatenfue
 | Checkbox | Ja/Nein | einfache Entscheidung (z.B. „Publikumsfragen zulassen?“) | schnell ausfüllbar |
 | Radio | Auswahl **1** Option (Liste) | klare Auswahl (z.B. Präsentationsformat) | Optionen sichtbar, gut verständlich |
 | Dropdown | Auswahl **1** Option (Dropdown) | längere Listen (z.B. Hintergrund/Branding-Auswahl) | spart Platz, Optionen müssen gepflegt sein |
-| TimePicker | Zeitbereich von/bis | Zeitfenster ohne Datum (z.B. Soundcheck-Fenster) | Benutzer gibt 2 Werte an |
+| Zeitauswahl | Zeitbereich von/bis | Zeitfenster ohne Datum (z.B. Soundcheck-Fenster) | Benutzer gibt 2 Werte an |
 | DateTimePicker | Datum+Zeit von/bis | Zeitfenster mit Datum (z.B. Aufbauzeit inkl. Datum) | Benutzer gibt 2 Werte an |
 | Label | Informationstext | Hinweise/Anleitung | keine Antwort, keine Validierung |
 {{< /bootstrap-table >}}
@@ -52,7 +52,7 @@ Bei **Radio** und **Dropdown** müssen Sie die **Optionen** (Werte) pflegen, dam
    - **Bezeichnung** (klar und eindeutig)
    - **Fragetyp**
 3. Optional (empfohlen):
-   - **Hilfetext** (kurz: „Wofür brauchen wir diese Angabe?“)
+   - **Infotext** (kurz: „Wofür brauchen wir diese Angabe?“)
    - **Sortierung** (Reihenfolge)
    - **Pflicht** (wenn wirklich nötig)
    - **Klassifikations-Einschränkung** (nur anzeigen, wenn relevant)
@@ -108,18 +108,18 @@ Mehr zu Klassifikationen: [`Klassifikationen`](/3vrooms/einstellungen/erweiterte
 ### Textfeld
 
 - **Was sieht der Benutzer?** Ein einzeiliges Eingabefeld.
-- **So konfigurieren Sie es**: Fragetyp **Textfeld**, ggf. Hilfetext, Pflicht/Regeln.
+- **So konfigurieren Sie es**: Fragetyp **Textfeld**, ggf. Infotext, Pflicht/Regeln.
 - **Beispiel**
   - Bezeichnung: „Technischer Ansprechpartner (Telefon)“
-  - Hilfetext: „Telefonnummer für Rückfragen am Eventtag.“
+  - Infotext: „Telefonnummer für Rückfragen am Eventtag.“
 
 ### Textarea
 
 - **Was sieht der Benutzer?** Ein mehrzeiliges Eingabefeld.
-- **So konfigurieren Sie es**: Fragetyp **Textarea**, ggf. Hilfetext.
+- **So konfigurieren Sie es**: Fragetyp **Textarea**, ggf. Infotext.
 - **Beispiel**
   - Bezeichnung: „Agenda / Rednerreihenfolge“
-  - Hilfetext: „Bitte Namen und Reihenfolge der Programmpunkte kurz angeben.“
+  - Infotext: „Bitte Namen und Reihenfolge der Programmpunkte kurz angeben.“
 
 ### Checkbox
 
@@ -127,7 +127,7 @@ Mehr zu Klassifikationen: [`Klassifikationen`](/3vrooms/einstellungen/erweiterte
 - **So konfigurieren Sie es**: Fragetyp **Checkbox**.
 - **Beispiel**
   - Bezeichnung: „Live-Webcast: Publikumsfragen zulassen?“
-  - Hilfetext: "Aktivieren, wenn Zuschauer schriftliche Fragen einsenden dürfen."
+  - Infotext: "Aktivieren, wenn Zuschauer schriftliche Fragen einsenden dürfen."
 
 ### Radio
 
@@ -160,16 +160,16 @@ Radio eignet sich besonders, wenn Sie nur wenige Optionen haben und diese **sofo
     - „Raum-PC“
     - „Beides“
 
-### TimePicker - Zeitbereich von/bis
+### Zeitauswahl - Zeitbereich von/bis {#timepicker---zeitbereich-vonbis}
 
 - **Was sieht der Benutzer?** Zwei Zeitfelder: **von** und **bis**.
-- **So konfigurieren Sie es**: Fragetyp **TimePicker**.
+- **So konfigurieren Sie es**: Fragetyp **Zeitauswahl**.
 - **Beispiel**
   - Bezeichnung: „Soundcheck-Zeitfenster (von/bis)“
-  - Hilfetext: „Bitte Zeitfenster angeben, in dem ein Soundcheck möglich ist.“
+  - Infotext: „Bitte Zeitfenster angeben, in dem ein Soundcheck möglich ist.“
 
 {{% alert title="Hinweis" color="secondary" %}}
-Beim TimePicker werden zwei Werte erfasst (von/bis). Formulieren Sie die Bezeichnung/Hilfe so, dass Benutzer das sofort verstehen.
+Bei der Zeitauswahl werden zwei Werte erfasst (von/bis). Formulieren Sie die Bezeichnung/Hilfe so, dass Benutzer das sofort verstehen.
 {{% /alert %}}
 
 ### DateTimePicker - Datum+Zeitbereich von/bis
@@ -178,7 +178,7 @@ Beim TimePicker werden zwei Werte erfasst (von/bis). Formulieren Sie die Bezeich
 - **So konfigurieren Sie es**: Fragetyp **DateTimePicker**.
 - **Beispiel**
   - Bezeichnung: „Aufbauzeit (von/bis)“
-  - Hilfetext: „Zeitraum für Aufbau inkl. Datum angeben.“
+  - Infotext: „Zeitraum für Aufbau inkl. Datum angeben.“
 
 ### Label - Hinweistext
 

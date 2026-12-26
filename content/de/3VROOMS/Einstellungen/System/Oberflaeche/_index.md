@@ -42,7 +42,7 @@ Folgende Daten bearbeiten Sie in den Stammdaten:
 | Feld         | Funktion         |
 | ------------- |-------------  |
 | File Pfad    |  File Pfad eintragen. Exakter Ablagepfad der zu übersteuernden CSS oder Bilddatei. Pfad ab (nach)  _Content_ erfassen. Ohne Slash (/) starten. Gross-Kleinschreibung irrelevant |
-| Datei/Verzeichnis-Browser    | Wählen Sie eine Datei mit maximal 5MB aus. File Daten. Über Browse Button wird die zu ersetzende Datei selektiert. Über Upload Button wird die Datei auf den Server geladen. Der Upload ist begrenzt. Begrenzung wird global festgelegt. Der Upload wird visualisiert. Die Upload Datei wird nicht überprüft, ob es sich um eine gültige Datei handelt. |
+| Datei/Verzeichnis-Browser    | Wählen Sie eine Datei mit maximal 5MB aus. File Daten. Über den Button **Durchsuchen** wird die zu ersetzende Datei selektiert. Über Upload Button wird die Datei auf den Server geladen. Der Upload ist begrenzt. Begrenzung wird global festgelegt. Der Upload wird visualisiert. Die Upload Datei wird nicht überprüft, ob es sich um eine gültige Datei handelt. |
 {{< /bootstrap-table >}}
 
 Unterstützte Formate:
