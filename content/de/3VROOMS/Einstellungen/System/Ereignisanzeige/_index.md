@@ -23,7 +23,7 @@ Im linken Sidepanel grenzen Sie die Suche mit folgenden Kriterien ein:
 | Feld | Funktion |
 |---|---|
 | Quelle | Sucht über einen bestimmten Bereich. Die Service-Sessions des Workers verwenden die Quelle `RoomsPro.Worker`. |
-| Ereignistyp | Filtert nach den gewählten Typen: Critical, Error, Information, Verbose oder Warning. Mehrfachselektion ist möglich. Die Auswahl schliesst andere Typen nicht automatisch ein. Mit **Alle** schränken Sie den Typ nicht ein. Für Debug-Einträge gibt es keine eigene Auswahl; verwenden Sie **Alle**. |
+| Ereignistyp | Filtert nach den gewählten Typen: **Kritisch**, **Fehler**, **Information**, **Ausführlich** oder **Warnung**. Mehrfachselektion ist möglich. Die Auswahl schliesst andere Typen nicht automatisch ein. Mit **Alle** schränken Sie den Typ nicht ein. Für Debug-Einträge gibt es keine eigene Auswahl; verwenden Sie **Alle**. |
 | Zeitstempel | Grenzt den Zeitraum ein. Ohne Zeitfilter werden alle gespeicherten Zeitpunkte berücksichtigt. |
 | Applikationskontext | Sucht im technischen Kontext einer Meldung, beispielsweise `PersonController.RequestPayload`. |
 | Meldungen | Sucht im Meldungstext. |

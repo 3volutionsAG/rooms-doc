@@ -28,7 +28,7 @@ Fahren Sie mit dem Mauszeiger auf den Namen des globalen Parameters aus der Konf
 
 Einen globalen Parameter aus der Konfigurationsliste bearbeiten Sie, indem Sie auf das Sift Icon neben dem Parameter klicken. In dem Feld, welches sich öffnet, bearbeiten Sie die Konfigurationsdaten.
 
-Die geänderten Daten speichern Sie über den untenstehenden Button `Speichern`.
+Die geänderten Daten speichern Sie über den untenstehenden Button `Speichern`. Wird eine Eingabe abgelehnt, bleibt der gespeicherte Wert unverändert. Die eingegebene Angabe bleibt im Feld zur Korrektur stehen; beachten Sie die Meldung und speichern Sie den korrigierten Wert erneut.
 
 
 Folgende Daten können Sie ändern:
@@ -68,7 +68,7 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 {{< bootstrap-table "table table-striped" >}}
 | Id | Bezeichnung | Beschreibung | Standard |
 | --- | --- | --- | --- |
-| 154 | Active reservation refresh time | Refresh time in seconds, a value of 0 disables the active reservation view | 120 |
+| 154 | Active reservation refresh time | Aktualisierungsintervall in Sekunden, ganzzahliger Wert ab 0. Bei 0 ist die Ansicht der laufenden Buchung ausgeschaltet. | 120 |
 | 112 | Anlassersteller anhand der Buchungsanfrage gesetzt | Wenn selektiert, dann wird der Anlassersteller anhand der Buchungsanfrage gesetzt sonst wird der aktuell angemeldete Benutzer verwendet. | true |
 | 95 | Anzahl Personen Detailansicht kein Initialwert | Falls aktiviert wird bei der Detailansicht keinen Initialwert bei Anzahl Personen gesetzt | false |
 | 18 | Applikation Root-Url | Hauptpfad der Applikation inkl. Mandantangabe (wird benötigt z.B. bei Notifikationen) | |
@@ -129,7 +129,7 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 | 85 | Portal Block Times Color | The color for block times to be used in Portal Integration calendar. | 806245 |
 | 42 | Regex für Benutzernamen im Anmeldeformular | Ein regulärer Ausdruck der verwendet wird um die Gültigkeit des Benutzernamens bei der Erstellung über das Anmeldeformular zu prüfen. | ^\w{2,64}$ |
 | 43 | Regex für Passwörter im Anmeldeformular | Ein regulärer Ausdruck der verwendet wird um die Gültigkeit des Passwortes bei der Erstellung über das Anmeldeformular zu prüfen. | ^\w{6,20}$ |
-| 102 | Reservation Detailansicht, Anzahl der angezeigten Buchungen | Anzahl Buchungen welche Angezeigt werden, bei 2 werden zwei vorherige und zwei zukünftige Buchungen angezeigt. | 2 |
+| 102 | Reservation Detailansicht, Anzahl der angezeigten Buchungen | Ganzzahliger Wert ab 0. Bei 2 werden zwei vorherige und zwei zukünftige Buchungen angezeigt; bei 0 keine benachbarten Buchungen. | 2 |
 | 101 | Reservation Detailansicht, Vorherige/Kommende Buchungen Suchzeitraum | Anzahl Tage in welcher in der Vergangenheit und der Zukunft, nach Buchungen gesucht welche im der Detailansicht angezeigt werden. | 1 |
 | 45 | Reservationen für zugewiesene Ressourcen | Anzahl Tage für automatische Reservationen von zugewiesenen Ressourcen. | 365 |
 | 106 | Scheduling-View aktiviert | Gibt an ob die Scheduling-View im Addin aktiviert ist oder nicht | true |
