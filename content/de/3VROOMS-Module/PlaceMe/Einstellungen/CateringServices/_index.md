@@ -36,6 +36,16 @@ Dienstleister- und Angebotsangaben speichern Sie mit **Speichern**; **Verwerfen*
 
 Vollständige **Verfügbarkeitsregeln** und **Preisregeln** speichern dagegen automatisch und unabhängig vom Stammdatenentwurf. In Worteingaben bestätigen Sie zuerst **Übernehmen** und warten anschliessend auf **Gespeichert**. Das Verwerfen der Dienstleister- oder Angebotsseite macht bereits gespeicherte Regeln nicht rückgängig. Warten Sie vor Browser-Neuladen oder Schliessen auf den Speicherabschluss. Bei einer zwischenzeitlichen Änderung prüfen Sie den neu geladenen Stand, bevor Sie nochmals speichern.
 
+## Lieferorte ohne Buchung einrichten
+
+Unter **Catering und Services → Lieferorte ohne Buchung** legen Sie fest, wohin Personen [ohne Raumbuchung bestellen]({{< relref "3VROOMS-Module/PlaceMe/Bestellen/_index.md" >}}) können. Dafür benötigen Sie **Catering und Services verwalten** (35) und den Zugang zu den Einstellungen. Solange die Liste leer ist, erscheint **Etwas bestellen** für niemanden.
+
+1. Prüfen Sie die Verfügbarkeitsregeln der Dienstleister für den gewünschten Standort. Eine Regel nur für einen Raum macht dessen Standort nicht automatisch bestellbar.
+2. Wählen Sie **Lieferort hinzufügen**, markieren Sie die gewünschten Standorte und bestätigen Sie das Hinzufügen. Jeder gewählte Standort gilt einzeln; Unterstandorte werden nicht automatisch mit eingetragen. Die Aktion speichert sofort, unabhängig von anderen Stammdatenentwürfen.
+3. Prüfen Sie die Liste und eine Bestellung als betroffene Person. **Dienstleister mit einer Regel für diesen Ort** nennt passende aktive Regeln, bestätigt aber weder deren Eignung für jede Person und Zeit noch einen vollständigen Artikelpreis. Ohne einen für die Person verfügbaren Lieferort bleibt **Etwas bestellen** ausgeblendet.
+
+Über **… → Entfernen** nehmen Sie einen Lieferort nach Bestätigung aus der Auswahl für neue Bestellungen. Bestehende Bestellungen bleiben erhalten und dürfen ihren bisherigen Lieferort behalten; ihre übrigen Änderungsfristen und Regeln gelten weiter. Das Entfernen ist keine Absage und löscht den Standort nicht. Das [Löschen eines Standorts]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md#einen-standort-löschen" >}}) ist ein anderer Vorgang und kann durch kommende Bestellungen gesperrt sein.
+
 ## Angebote und Pakete pflegen
 
 | Angabe | Bedeutung |
@@ -45,7 +55,7 @@ Vollständige **Verfügbarkeitsregeln** und **Preisregeln** speichern dagegen au
 | **Im Angebot ab / Im Angebot bis** | Zeitliche Gültigkeit des Angebots. Sie ersetzt die Verfügbarkeitsregel nicht. |
 | **Nach Verbrauch verrechnen** | Bestellmenge steht noch nicht als verbrauchte Menge fest. Kennzeichnen Sie solche Artikel nicht als bereits gezählte Produktionsmenge. |
 | **Auch einzeln bestellbar** | Erlaubt, einen Paketbestandteil unabhängig vom Paket anzubieten. Ausschalten entfernt beim Speichern seine eigenen Verfügbarkeitsregeln; für die Bestellung im Paket gelten die Paketregeln. |
-| **Beim Buchen automatisch dazu** | **Nein**, **Als Vorschlag** oder **Als fester Teil**. Feste Teile sind in der Buchung nicht frei entfernbar. |
+| **Beim Buchen automatisch dazu** | **Nein**, **Als Vorschlag** oder **Als fester Teil**. Feste Teile sind in der Buchung nicht frei entfernbar. Bei Bestellungen ohne Buchung werden diese Leistungen nicht automatisch hinzugefügt. |
 | **Bereit** | Bei einem Einzelangebot die benötigte Vorbereitungszeit: leer oder 1 bis 1440 Minuten vor der Lieferung. Pakete haben keine eigene Vorbereitungszeit. Diese Frist ist nicht die Bestellfrist. |
 | **Fotos / Dokumente** | Titelbild für Listen und Bestellauswahl sowie Unterlagen für Bestellende. Beachten Sie die angezeigten Dateitypen und Grössengrenzen Ihrer Installation. |
 
@@ -58,7 +68,7 @@ Beim Dienstleister öffnen Sie **Verfügbarkeit**, bei einer Kategorie oder eine
 - **Angebote:** alle Angebote des Dienstleisters, ausgewählte Kategorien oder einzelne Angebote;
 - **Orte:** Ressourcen oder Standorte mit dem gewählten Geltungsbereich und Ausnahmen;
 - **Personen:** **Alle**, **Bestimmte Gruppen** oder **Alle ausser**;
-- **Lieferzeiten:** wöchentliche Tage und Zeitfenster in der Zeitzone des Raums;
+- **Lieferzeiten:** wöchentliche Tage und Zeitfenster in der Zeitzone des Raums beziehungsweise des Lieferorts ohne Buchung;
 - **Bestellfrist:** bis wann online bestellt werden darf;
 - optional **Menge** und **Bestellwert** als Mindest- oder Höchstbedingungen.
 
@@ -88,7 +98,7 @@ Die Lieferzeit muss in ein Wochenfenster passen. Ein Fenster darf bis zum Folget
 | --- | --- |
 | **Zur Lieferung** | Onlinebestellung bis zur Lieferzeit. |
 | **Stunden vorher** | Zeitabstand vor der Lieferung; Wochenenden laufen mit. |
-| **Arbeitstage vorher** | Anzahl vorheriger Liefertage der Regel mit Uhrzeit. Feiertage am Raum werden ausgelassen; persönliche Feiertagsausnahmen machen daraus keinen Arbeitstag. Der Liefertag selbst zählt nicht mit. |
+| **Arbeitstage vorher** | Anzahl vorheriger Liefertage der Regel mit Uhrzeit. Feiertage am Raum beziehungsweise am Lieferort ohne Buchung werden ausgelassen; persönliche Feiertagsausnahmen machen daraus keinen Arbeitstag. Der Liefertag selbst zählt nicht mit. |
 | **Nur auf Anfrage** | Keine Onlinebestellung. Das Angebot kann mit dem **Hinweis für Anfragen** des Dienstleisters sichtbar bleiben. Klären Sie die Bestellung direkt mit ihm. |
 
 Eine zeitlich abgelaufene Onlinebestellmöglichkeit kann ebenfalls mit dem Anfragehinweis sichtbar bleiben. Ein sichtbares Angebot ist deshalb keine Bestellzusage.

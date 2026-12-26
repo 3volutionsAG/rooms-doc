@@ -29,6 +29,8 @@ Toolleiste neben Standort
 
 Mit der Toolleiste können Sie einen bereits bestehenden Standort bearbeiten, die Daten einsehen oder löschen.
 
+Kommende, nicht annullierte [Bestellungen ohne Raumbuchung]({{< relref "3VROOMS-Module/PlaceMe/Bestellen/_index.md" >}}) am Standort oder in einem Unterstandort verhindern die Standortlöschung, auch wenn die Bestellung abgelehnt ist. Das gilt auch für das klassische erzwungene Löschen. Das Entfernen eines Lieferorts aus der Bestellauswahl ist keine Annullierung und umgeht diese Sperre nicht.
+
 {{< bootstrap-table "table table-striped" >}}
 | Feld         | Funktion         | Icon |
 | ------------- |-------------  | -------------  |

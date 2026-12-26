@@ -78,7 +78,9 @@ Bei **Jemand hat … inzwischen geändert** wird der Wechsel abgelehnt und die V
 
 ## Einen Standort löschen
 
-In cordivo ist **Löschen** gesperrt, solange dem Standort oder einem Unterstandort noch Ressourcen, Anlässe, Buchungsanfragen oder Raumeinheiten zugeordnet sind. Das Menü nennt den Grund. Auch inaktive Ressourcen sind Ressourcen. Standort-Deaktivierung und ein erzwungenes **Endgültig löschen** werden hier nicht angeboten.
+In cordivo ist **Löschen** gesperrt, solange dem Standort oder einem Unterstandort noch Ressourcen, Anlässe, Buchungsanfragen oder Raumeinheiten zugeordnet sind. Auch kommende, nicht annullierte Bestellungen ohne Raumbuchung sperren die Löschung, einschliesslich abgelehnter Bestellungen. Das Menü nennt den Grund. Auch inaktive Ressourcen sind Ressourcen. Standort-Deaktivierung und ein erzwungenes **Endgültig löschen** werden hier nicht angeboten.
+
+Das blosse [Entfernen als Lieferort]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#lieferorte-ohne-buchung-einrichten" >}}) löst diese Sperre nicht und annulliert keine Bestellung. Nach einer zulässigen Standortlöschung entfallen dessen Lieferorteinträge; historische Bestellungen behalten die gespeicherte Ortsbezeichnung.
 
 {{% alert title="Der ganze Zweig und seine Pläne gehen verloren" color="warning" %}}
 Das bestätigte Löschen entfernt den Standort mit seinen Unterstandorten und deren eigenen Vorgaben, darunter Berechtigungen und Mailvorlagen. Die gelöschten Orte werden aus den Ortsauswahlen und Ausnahmen von Regeln entfernt. Gemeinsame Sperrzeiten und Feiertage bleiben für ihre übrigen Orte erhalten; Öffnungszeiten werden mit ihrem einzigen Ort gelöscht. Auch die zugehörigen Pläne sowie verweisende Flächen in anderen Plänen werden gelöscht. Prüfen Sie den gesamten Zweig; das Schliessen des Dialogs macht ein bereits erfolgreiches Löschen nicht rückgängig. Wechseln Sie nicht zum klassischen erzwungenen Löschen, um einen Sperrgrund zu umgehen.
