@@ -4,9 +4,9 @@ linkTitle: "Regeln für den Plan.Upload"
 weight: 10
 description: 'Für den Upload einer Plan.Datei gelten folgende Regeln.'
 ---
-Browse/Upload
+Durchsuchen/Upload
 
-* Über den Browser Button wird ein Plan im Filesystem selektiert.
+* Über den Button **Durchsuchen** wird ein Plan im Filesystem selektiert.
 * Das Dateiformat muss webtauglich sein (gif, jpg, png)
 * Über den Upload Button wird der Plan ins System geladen
 * Ist bereits ein Plan vorhanden, wird dieser Überschrieben – die Hotspots bleiben bestehen.
@@ -17,7 +17,7 @@ Maximale Dateigrösse
 * Während des Uploads wird in diesem Bereich der aktuelle Status in Form bereits hochgeladener Bytes angezeigt
 * Wird die maximale Dateigrösse überschritten gibt das System einen Fehler aus
 
-Clear
+Leeren
 
 * Löscht den Plan
 * Löscht die gezeichneten Hotspots und die Verknüpfungen zu weiteren Plänen, Ressourcen

@@ -77,7 +77,7 @@ Diese Methode ist nur für Philips Türschilder geeignet und wird verwendet, wen
 ### Ausgangslage
 
 Wenn ein Türschild readonly ist und neu gekoppelt werden muss, gibt es zwei Möglichkeiten:
-- Via ROOMS auf der entsprechenden Ressource die Read Only Checkbox deaktivieren
+- Via ROOMS auf der entsprechenden Ressource die Checkbox **Nur lesen** deaktivieren
 - Direkt am Türschild gemäss nachfolgender Anleitung
 
 ### Anleitung

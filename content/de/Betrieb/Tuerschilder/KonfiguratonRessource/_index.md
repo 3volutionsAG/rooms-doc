@@ -32,7 +32,7 @@ Die Türschild-Konfiguration finden Sie unter *Einstellungen* &rarr; *Ressourcen
 | Titel anzeigen | Steuert die Ausgabe des Titels am Türschild |
 | Organisator anzeigen | Steuert die Ausgabe des Organisators am Türschild |
 | Ressource Beschreibung anzeigen | Steuert die Ausgabe der Ressourcen-Beschreibung am Türschild |
-| Read only | Türschild nur zur Anzeige, keine Interaktion möglich |
+| Nur lesen | Türschild nur zur Anzeige, keine Interaktion möglich |
 | Unauthorisierte Aktionen erlauben | Aktionen werden im Namen des konfigurierten Users ausgeführt. Ermöglicht anonymes Check-in/Check-out sowie anonymes Ad-hoc-Buchen (onsiteROOMS ab v1.1.0) |
 | Nur Checkin | Nur Check-in Funktion erlauben |
 | Debug-Seite aktivieren | Debug-Informationen anzeigen |
