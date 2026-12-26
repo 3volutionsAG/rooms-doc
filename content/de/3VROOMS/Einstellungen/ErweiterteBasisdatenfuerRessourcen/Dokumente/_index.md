@@ -24,7 +24,7 @@ In der Vorlage ändern Sie die folgenden Daten:
 * Sprache
 * Typ
 * Format
-* Selektion für die Mail
+* Selektion für Mail
 * Publiziert in
 
 
@@ -49,7 +49,7 @@ Wenn Sie ein Dokument auswählen, öffnen sich Ihr Explorer und Sie können die 
 | Export-Format | Legt die Ausgabe als Word-Datei (`.docx`) oder PDF fest. Die Vorselektion für Download und E-Mail wird separat eingestellt. |
 | Selektion für Download |  Selektion für den Download festlegen mittels "drop-down". Download steht immer zur Verfügung.   |
 | Selektion für Mail   |   Selektion für die Mail mittels _drop-down_ festlegen (Keine, Vorselektiert, Pflicht). Keine => Checkbox im Reservationsprozess ist nicht selektiert. Vorselektiert => Checkbox im Reservationsprozess ist vorselektiert Pflicht => Checkbox im Reservationsprozess ist vorselektiert und nicht änderbar. Download steht immer zur Verfügung.  |
-| Publizieren in     |   Auswahl, in welchen Medien das Dokuemnt publiziert werden soll ( Alle, Reports, Reservation-Summary, Anlass)   |
+| Publizieren in     |   Auswahl, in welchen Medien das Dokument publiziert werden soll ( Alle, Reports, Reservation-Summary, Anlass)   |
 | Vorlage   |  Eine Vorlage kann über **Durchsuchen** ausgewählt werden und mittels Upload auf den Server geladen werden. Nur Word Dokumente zulässig (*.docx)   |
 {{< /bootstrap-table >}}
 
