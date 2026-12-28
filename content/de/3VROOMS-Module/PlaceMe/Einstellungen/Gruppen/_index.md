@@ -95,6 +95,8 @@ Mit den passenden Änderungsrechten führt **Auf «Berechtigungen» ändern** be
 
 Die Übersicht ist schreibgeschützt. Bei Regeln nennt **Ändern unter «…»** die zuständige Einstellungsseite; mit dem nötigen Zugang ist die Angabe ein Link. Die Zuordnung als Empfängergruppe eines Dienstleisters ändern Sie in cordivo unter **Catering und Services → Dienstleister → Mail an**. Weitere klassische Verwendungen ändern Sie in der klassischen ROOMS-Oberfläche. Lesen Sie Hinweise zu fehlenden Mailvorlagen: Eine Empfängerzuordnung allein bestätigt keinen Versand. Solange eine Verwendung besteht, lässt sich die Gruppe nicht löschen.
 
+Kostenfreigaberegeln verweisen auf **Catering und Services → Kostenfreigabe**. Die Gruppe kann auch durch offene Bestellfreigaben gebunden sein, selbst wenn deren Regel bereits entfernt ist. Prüfen Sie ausstehende Entscheidungen, bevor Sie Mitglieder entfernen oder die Gruppe löschen. Eine leere Freigabegruppe lässt offene Anfragen liegen und kann neue Bestellungen verhindern; siehe [Kostenfreigabe einrichten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#kostenfreigabe-einrichten" >}}).
+
 ## Speichern und gleichzeitige Änderungen
 
 Änderungen an Name, Mitgliedern, Schaltern und Grenzen werden nicht automatisch gespeichert. Prüfen Sie **Geändert: …**, wählen Sie **Speichern** und warten Sie auf **Gespeichert**. **Verwerfen** nimmt nur die offenen Eingaben zurück, nicht bereits gespeicherte Änderungen. Speichern Sie vor dem Neuladen oder Schliessen des Browsers.

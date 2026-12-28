@@ -20,7 +20,7 @@ Mit **Etwas bestellen** bestellen Sie beispielsweise Kaffee an den Empfang oder 
 1. Wählen Sie den **Lieferort**. Eine vorgeschlagene Auswahl ist noch keine Bestellung. Ergänzen Sie bei Bedarf **Genauer Ort**, beispielsweise das Büro oder den Empfang.
 2. Prüfen und ändern Sie unter **Lieferung** Tag und Uhrzeit. Massgebend ist die Zeitzone des Lieferorts, auch beim späteren Öffnen der Bestellung.
 3. Wählen Sie Dienstleister und Kategorie oder suchen Sie einen Artikel. Fügen Sie Angebote hinzu und prüfen Sie Mengen, Mindestanforderungen und bei Paketen die gewählten Bestandteile. Das Hinzufügen allein speichert noch nichts.
-4. Prüfen Sie Ihre ganze Bestellung, Preise und allfällige Lieferkosten. Wählen Sie einen angebotenen **Kostenträger**, soweit erforderlich und erlaubt. Benötigt die Bestellung eine **Kostenfreigabe**, wählen Sie die genehmigende Person. Ergänzen Sie bei Bedarf eine **Bemerkung** für die Küche.
+4. Prüfen Sie Ihre ganze Bestellung, Preise und allfällige Lieferkosten. Wählen Sie einen angebotenen **Kostenträger**, soweit erforderlich und erlaubt. Der Hinweis zur **Kostenfreigabe** nennt die zuständige Gruppe; Sie wählen keine genehmigende Person. Ergänzen Sie bei Bedarf eine **Bemerkung** für die Küche.
 5. Wählen Sie am Computer **Für … bestellen**. Auf dem Telefon öffnen Sie zuerst **Bestellung ansehen** und bestätigen in **Deine Bestellung** mit **Bestellen**. Erst diese Aktion gibt die Bestellung auf. Eine noch laufende oder fehlgeschlagene Preisprüfung muss zuerst abgeschlossen beziehungsweise korrigiert werden.
 6. Prüfen Sie die Erfolgsmeldung und das geöffnete Bestellpanel: Lieferort, Zeit, Positionen und Status. Fehlt eine eindeutige Rückmeldung, prüfen Sie vor einem erneuten Bestellen **Start → Kommende**.
 
@@ -37,11 +37,11 @@ Ihre Bestellungen stehen unter **Start → Kommende** neben den Buchungen. Nach 
 | Status | Bedeutung |
 | --- | --- |
 | **Bestellt** | Es ist keine Kostenentscheidung offen. Lesen Sie bei einer abgelehnten Änderung zusätzlich, welche zuvor zugesagten Mengen bestehen bleiben. |
-| **Kostenfreigabe offen** | Die gewählte Person oder ihre direkte Stellvertretung muss entscheiden. Eine neue, noch nicht freigegebene Menge ist noch kein ausführbarer Lieferauftrag. |
+| **Kostenfreigabe offen** | Die zuständige Gruppe muss entscheiden. Eine neue, noch nicht freigegebene Menge ist noch kein ausführbarer Lieferauftrag. |
 | **Abgelehnt** | Die Bestellung wurde abgelehnt. Lesen Sie die Begründung. Die Positionen bleiben sichtbar; die Ablehnung ist keine Lieferung. |
 | **Annulliert** | Die Bestellung ist abgesagt. Bereits übergebene Ware wird dadurch nicht zurückgenommen. |
 
-Die bestellende Person, die gewählte genehmigende Person und deren direkte Stellvertretung sowie Personen mit **Catering und Services verwalten** (35) können eine berechtigt geöffnete Bestellung lesen. Die Genehmigungsaufgabe allein erlaubt kein Ändern oder Annullieren. Während einer zulässigen Kostenentscheidung sieht die entscheidende Person die dafür nötigen Beträge auch ohne das allgemeine Kostenleserecht.
+Die bestellende Person, zulässige Mitglieder der Freigabegruppe und deren zulässige direkte Stellvertretungen sowie Personen mit **Catering und Services verwalten** (35) können eine berechtigt geöffnete Bestellung lesen. Die Genehmigungsaufgabe allein erlaubt kein Ändern oder Annullieren. Während einer zulässigen Kostenentscheidung sieht die entscheidende Person die dafür nötigen Beträge auch ohne das allgemeine Kostenleserecht.
 
 ## Ändern oder annullieren
 
@@ -51,7 +51,7 @@ Die bestellende Person oder eine Person mit **Catering und Services verwalten** 
 
 1. Öffnen Sie die Bestellung und wählen Sie das Stiftsymbol **Bearbeiten**.
 2. Ändern Sie Ort, Zeit, Artikel oder weitere Angaben. Prüfen Sie den vollständigen Inhalt und die Preise erneut. Sind bisherige Artikel oder Paketbestandteile am neuen Ort oder Zeitpunkt nicht zulässig, korrigieren Sie die Auswahl. Eine unzulässige Auswahl verhindert das Speichern; die betroffenen Positionen werden nicht stillschweigend entfernt.
-3. Prüfen Sie die Kostenfreigabe und wählen Sie **Speichern**. Änderungen an Artikeln, Mengen, Lieferort einschliesslich **Genauer Ort**, Lieferzeit oder genehmigender Person können eine erneute Freigabe auslösen. Eine reine Bemerkungs- oder Kostenträgeränderung tut dies nicht.
+3. Prüfen Sie die Kostenfreigabe und wählen Sie **Speichern**. Änderungen an Artikeln, Mengen, Lieferort einschliesslich **Genauer Ort**, Lieferzeit oder eine Kostenerhöhung können eine erneute Freigabe auslösen. Eine reine Bemerkungs- oder Kostenträgeränderung tut dies nicht. Sind Sie Mitglied der zuständigen Gruppe, kann eine gezielte Bestelländerung mit dem Speichern zugleich freigeben; prüfen Sie den Hinweis vorher.
 4. Prüfen Sie danach den gespeicherten Stand und Status. Bei einer zwischenzeitlichen Änderung verwenden Sie **Neuen Stand laden**, prüfen den aktuellen Inhalt und geben Ihre Änderungen erneut ein. Das Verwerfen eines offenen Entwurfs annulliert keine gespeicherte Bestellung.
 
 ### Eine Bestellung absagen
@@ -60,7 +60,9 @@ Die bestellende Person oder eine Person mit **Catering und Services verwalten** 
 
 ## Kostenfreigabe und Lieferung
 
-Die gewählte genehmigende Person oder ihre direkte Stellvertretung entscheidet unter **Aufgaben → Bestellungen** oder im berechtigt geöffneten Bestellpanel. Prüfen Sie bereits zugesagte und neu hinzukommende Mengen. **Ablehnen** verlangt eine Begründung. Nach verstrichener Lieferzeit können neue Mengen beim Freigeben entfallen; bleibt nichts freigebbar, steht nur **Ablehnen** zur Verfügung. Siehe [Bestellungen freigeben oder ablehnen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#cateringbestellung-freigeben-oder-ablehnen" >}}).
+Die [Kostenfreigaberegeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#kostenfreigabe-einrichten" >}}) bestimmen anhand des Lieferorts und der Summe einschliesslich Lieferkosten und Rabatten die zuständige Gruppe. Als aktives Mitglied geben Sie Ihre Bestellung mit dem Bestellen frei. Massgebend ist die tatsächlich speichernde Person. Ist eine benötigte Gruppe leer, lässt sich die Bestellung nicht aufgeben; wenden Sie sich an die Administration.
+
+Mitglieder der zuständigen Gruppe oder zulässige direkte Stellvertretungen entscheiden unter **Aufgaben → Bestellungen** oder im berechtigt geöffneten Bestellpanel. Wer ausschliesslich als Stellvertretung entscheidet, darf nicht selbst an der Bestellung beteiligt sein. Wer zuerst entscheidet, entscheidet für alle. Prüfen Sie bereits zugesagte und neu hinzukommende Mengen. **Ablehnen** verlangt eine Begründung. Nach verstrichener Lieferzeit können neue Mengen beim Freigeben entfallen; bleibt nichts freigebbar, steht nur **Ablehnen** zur Verfügung. Die genauen Beteiligungsgrenzen und Schritte stehen unter [Bestellungen freigeben oder ablehnen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#cateringbestellung-freigeben-oder-ablehnen" >}}).
 
 Bereits einem Lieferteam definitiv zugesagte Mengen können während einer erneuten Kostenfreigabe oder nach Ablehnung der Zusatzmenge bestehen bleiben. Eine offene Freigabe oder abgelehnte Änderung ist deshalb nicht automatisch eine vollständige Absage. Ohne solche Zusagen gilt diese Mengenerhaltung nicht.
 

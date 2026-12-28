@@ -14,7 +14,7 @@ Unter **Einstellungen → Ressourcen → Catering und Services** verwalten Sie D
 ## Voraussetzung
 
 - Zum Öffnen der Einstellungen benötigen Sie **Einstellungen** (105; klassisch **Darf Sektion 'Einstellungen' nutzen**).
-- Für Dienstleister, Kategorien, Angebote und ihre Verfügbarkeitsregeln benötigen Sie **Catering und Services verwalten** (35).
+- Für Dienstleister, Kategorien, Angebote, Verfügbarkeitsregeln und **Kostenfreigabe** benötigen Sie **Catering und Services verwalten** (35). Mit diesem Recht bestimmen Sie somit auch, wer Bestellkosten freigibt.
 - **Preisregeln** und **Preis prüfen** benötigen zusätzlich **Systemeinstellungen** (26; klassisch **Darf Konfiguration System verwalten**).
 - Zum Einrichten der [Serviceteams]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Serviceteams/_index.md" >}}) benötigen Sie zusätzlich **Darf Benutzergruppen verwalten** (2). Ortsbezogene Lieferteamregeln pflegen Sie mit Recht 26 unter [**Regeln → Aufträge → Lieferungen zuteilen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Auftraege/_index.md#lieferungen-zuteilen" >}}).
 
@@ -45,6 +45,30 @@ Unter **Catering und Services → Lieferorte ohne Buchung** legen Sie fest, wohi
 3. Prüfen Sie die Liste und eine Bestellung als betroffene Person. **Dienstleister mit einer Regel für diesen Ort** nennt passende aktive Regeln, bestätigt aber weder deren Eignung für jede Person und Zeit noch einen vollständigen Artikelpreis. Ohne einen für die Person verfügbaren Lieferort bleibt **Etwas bestellen** ausgeblendet.
 
 Über **… → Entfernen** nehmen Sie einen Lieferort nach Bestätigung aus der Auswahl für neue Bestellungen. Bestehende Bestellungen bleiben erhalten und dürfen ihren bisherigen Lieferort behalten; ihre übrigen Änderungsfristen und Regeln gelten weiter. Das Entfernen ist keine Absage und löscht den Standort nicht. Das [Löschen eines Standorts]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md#einen-standort-löschen" >}}) ist ein anderer Vorgang und kann durch kommende Bestellungen gesperrt sein.
+
+## Kostenfreigabe einrichten
+
+Unter **Catering und Services → Kostenfreigabe** legen Sie fest, welche Gruppe Bestellungen ab welchem Betrag freigibt. Die Regeln gelten für Raumbuchungen in cordivo und der klassischen Oberfläche sowie für Bestellungen ohne Raum. Ohne passende aktive Regel ist keine regelbasierte Freigabe nötig. Kostenfreigabe ersetzt weder die Buchungsbestätigung noch den Lieferauftrag.
+
+1. Prüfen Sie die aktiven Mitglieder der gewünschten [Gruppe]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md" >}}). Eine Person genügt. Jedes aktive Mitglied darf entscheiden, auch über eigene Bestellungen. Bestellende Mitglieder geben mit dem Bestellen bereits frei.
+2. Wählen Sie **Regel hinzufügen**. Der Entwurf beginnt **Inaktiv**. Ergänzen Sie den Ort, den Betrag mit Währung und die Gruppe, etwa: «Bestellungen in Bern und darunter ab CHF 500 gibt die Gruppe Finanzen frei.» Orte können Räume, Standorte mit dem gewählten Geltungsbereich und Ausnahmen oder die ganze Organisation sein.
+3. Bestätigen Sie Worteingaben mit **Übernehmen** und warten Sie auf **Gespeichert**. Vollständige Regeln speichern automatisch; sie haben keinen zusätzlichen Seiten-Speicherknopf. Unvollständige Entwürfe gelten noch nicht.
+4. Prüfen Sie die Regel und schalten Sie sie bewusst aktiv. Eine leere Gruppe verhindert das Aktivieren. Für denselben Ort, Betrag und dieselbe Währung können keine zwei Regeln gleichzeitig aktiv sein. Warten Sie erneut auf **Gespeichert**.
+5. Prüfen Sie eine Bestellung knapp unter und genau ab dem Betrag, einmal als Nichtmitglied und einmal als Mitglied der Freigabegruppe. Prüfen Sie auch Rabatte und Lieferkosten. Die Vorschau nennt die zuständige Gruppe; die Entscheidung finden Sie unter **Aufgaben → Bestellungen**.
+
+### Welche Regel gilt?
+
+Es zählt die Bestellsumme einschliesslich Lieferpauschalen und Rabatten, getrennt pro Währung und bei Serien pro Termin. Die Summe muss den Regelbetrag erreichen oder überschreiten. Von allen passenden aktiven Regeln gewinnt zuerst der höchste erreichte Betrag, erst bei gleichem Betrag der genauere Ort: Raum vor näherem Standort vor ganzer Organisation. Eine allgemeinere Regel mit höherem Betrag kann deshalb eine örtliche Regel übersteuern. Währungen werden nicht umgerechnet; bei gleichem Betrag und gleicher Ortsnähe entscheidet die alphabetische Reihenfolge des Währungscodes.
+
+Für eine Raumbuchung zählt deren Raum, ohne Raumbuchung der Lieferstandort. Eine Regel nur für einen Raum deckt eine Bestellung an dessen Standort ohne Raumbuchung nicht ab. Bedingungen für einzelne Dienstleister, Kategorien, Personen oder Zeiten sind in diesen Freigaberegeln nicht vorgesehen.
+
+### Offene Freigaben und leere Gruppen
+
+Eine offene Anfrage bleibt bei ihrer gespeicherten Gruppe, auch wenn Sie die Regel ändern, deaktivieren oder löschen. Die Mitgliedschaft wird dagegen aktuell geprüft. Neue aktive Mitglieder können offene Aufgaben übernehmen; ausgetretene Mitglieder verlieren diesen Zugang. Regeln zu ändern verteilt offene Aufgaben nicht automatisch neu. Prüfen Sie betroffene Bestellungen und deren Vorschau separat.
+
+Leert sich eine bereits verwendete Gruppe, zeigt die Regel eine Warnung. Neue freigabepflichtige Bestellungen werden abgewiesen; offene Anfragen bleiben offen. Fügen Sie aktive Mitglieder hinzu und prüfen Sie die Aufgaben. Ein automatischer Raum- oder Zeitwechsel ohne Bestellformular, etwa aus Outlook, kann die Buchung trotzdem speichern und die Bestellung auf die leere Gruppe warten lassen. Eine gespeicherte Buchungsverschiebung bestätigt deshalb keine Kostenfreigabe.
+
+Über das Aktionsmenü können Sie eine Regel löschen; prüfen Sie vor der Bestätigung, welche neuen Bestellungen dadurch ohne diese Freigabe möglich werden. **Inaktiv** setzt die Regel für neue Auswertungen ausser Kraft. Beides widerruft keine bereits getroffene Entscheidung. Für die [Freigabe und Stellvertretung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#cateringbestellung-freigeben-oder-ablehnen" >}}) gelten eigene Beteiligungsgrenzen.
 
 ## Angebote und Pakete pflegen
 

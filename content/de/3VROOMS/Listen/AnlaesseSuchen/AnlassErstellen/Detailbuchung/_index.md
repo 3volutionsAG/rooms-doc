@@ -45,6 +45,8 @@ _* Ist ein Name ausgewählt, können Sie über das Portraitsymbol an der rechten
 
 Im Reiter **Catering & Service** können Sie bestehende Anlassbestellungen ansehen und mit den angebotenen Aktionen entfernen. Prüfen Sie Position, Menge, Lieferzeit und Kosten vor dem Entfernen. Dieser Reiter bietet keine Erfassung neuer Bestellungen und keine Mengenbearbeitung. Für Bestellungen zu einer Raumbuchung öffnen Sie die betreffende [Buchung → Catering & Services]({{< relref "3VROOMS/Buchen/BuchungErstellen/Detailbuchung/C&S/_index.md" >}}).
 
+Anlässe haben keine Kostenfreigabeaufgabe in cordivo. Erreicht eine neue oder erhöhte Anlassbestellung eine [Kostenfreigaberegel]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#kostenfreigabe-einrichten" >}}), wird sie abgewiesen, sofern die tatsächlich bestellende Person nicht selbst Mitglied der zuständigen Gruppe ist. Das gilt auch für weitere Erhöhungen oberhalb der Grenze. Bestellen Sie freigabepflichtige Leistungen zu einer Raumbuchung. Bestehende Anlassbestellungen lassen sich im angebotenen Umfang weiterhin reduzieren oder entfernen; eine solche Reduktion verlangt keine neue Kostenfreigabe.
+
 ### Teilnehmende
 
 In diesem Reiter fügen Sie dem Anlass Teilnehmende unabhängig einer Buchung hinzu.

@@ -4,7 +4,7 @@ linkTitle: "Dienstleisterspezifische Kriterien"
 weight: 600
 description: 'Buchungen, zu denen Bestellungen bei einem Dienstleister noch nicht freigegeben wurden oder die Menge noch nicht spezifiziert wurde.'
 ---
-Es besteht die Möglichkeit, bestimmte Dienstleistungen zu einer Buchung hinzuzufügen, die von der verantwortlichen Person genehmigt werden müssen. Mit Hilfe der Dienstleisterspezifiscen Kriterien können Sie sich Buchungen anzeigen lassen, deren Dienstleistungen noch nicht genehmigt wurden.
+Mit den dienstleisterspezifischen Kriterien finden Sie Buchungen mit noch offener Bestellfreigabe. Die [Kostenfreigaberegeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#kostenfreigabe-einrichten" >}}) bestimmen die zuständige Gruppe. Die Entscheidung erfolgt in cordivo unter **Aufgaben → Bestellungen**, nicht durch die blosse Bestätigung der Raumbuchung.
 
 {{< imgproc Listen_Buchungen_ErweiterteSuche_DienstSpezKrit_beschriftet Resize "960x" >}}
 Übersicht Dienstleisterspezifische Kriterien
