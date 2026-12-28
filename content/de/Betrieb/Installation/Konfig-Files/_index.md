@@ -69,7 +69,7 @@ Die öffentliche ROOMS-URL enthält kein Mandantenpräfix. Beispiel: `https://ro
 
 ### Links von der klassischen Oberfläche zu cordivo
 
-Die klassische ROOMS-Oberfläche benötigt `PlaceMe:BaseUrl`, um ihre Links zur Zeitverwaltung und zu den Standort- und Ressourcenseiten in cordivo anzuzeigen. Setzen Sie eine absolute öffentliche HTTP- oder HTTPS-Adresse der cordivo-Anwendung, einschliesslich eines vorhandenen Installationspfads, beispielsweise `https://rooms.example.ch/cordivo`. Verwenden Sie nicht die Adresse der klassischen Website oder eines internen API-Diensts.
+Die klassische ROOMS-Oberfläche benötigt `PlaceMe:BaseUrl`, um ihre Links zur Zeitverwaltung, zu den Standort- und Ressourcenseiten und zur Kostenfreigabe in cordivo anzuzeigen. Auch der Worker benötigt diesen Wert für die Links in Bestellfreigabemails. Setzen Sie eine absolute öffentliche HTTP- oder HTTPS-Adresse der cordivo-Anwendung, einschliesslich eines vorhandenen Installationspfads, beispielsweise `https://rooms.example.ch/cordivo`. Verwenden Sie nicht die Adresse der klassischen Website oder eines internen API-Diensts.
 
 Ergänzen Sie den Abschnitt in der gemeinsamen `appsettings.operator.json`, ohne die übrigen Einstellungen zu ersetzen:
 
@@ -81,7 +81,7 @@ Ergänzen Sie den Abschnitt in der gemeinsamen `appsettings.operator.json`, ohne
 }
 ```
 
-Verteilen Sie die Konfiguration und starten Sie die betroffenen Hosts wie oben beschrieben neu. Bei fehlender oder ungültiger Adresse lässt die klassische Website die Links weg und protokolliert eine Warnung. Prüfen Sie nach dem Neustart einen Link mit einem dafür berechtigten Konto. Die Adresse erteilt keine Zugriffsrechte und bestätigt nicht die Erreichbarkeit oder eine erfolgreiche Anmeldung. Die Zeitverwaltung erfolgt in cordivo, nicht in einem alternativen klassischen Editor.
+Verteilen Sie die Konfiguration einschliesslich Worker und starten Sie die betroffenen Hosts wie oben beschrieben neu. Bei fehlender oder ungültiger Adresse lässt die klassische Website Verwaltungslinks weg und protokolliert eine Warnung. In Freigabemails für Raumbuchungen kann stattdessen der Link zur klassischen Buchung erscheinen; dort ist keine Kostenentscheidung möglich. Prüfen Sie nach dem Neustart einen Verwaltungslink und eine Freigabeanfrage aus dem Worker mit einem berechtigten Konto: Die Mail muss die Aufgabe in cordivo öffnen. Die Adresse erteilt keine Zugriffsrechte und bestätigt nicht die Erreichbarkeit oder eine erfolgreiche Anmeldung. Zeitverwaltung und Kostenentscheidungen erfolgen in cordivo, nicht in einem alternativen klassischen Editor.
 
 ### Bestehende Links mit Mandantenpräfix
 
