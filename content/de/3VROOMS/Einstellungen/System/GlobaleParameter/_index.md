@@ -57,6 +57,20 @@ Tragen Sie im Feld **Wert** für jeden dieser drei Parameter einen ganzzahligen 
 Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROOMS Worker nicht. Die Webanwendung bleibt verfügbar, damit Sie die Konfiguration korrigieren können. Prüfen Sie vertragliche und gesetzliche Aufbewahrungspflichten, bevor Sie einen Wert verringern: Beim nächsten Bereinigungslauf kann ROOMS dadurch weitere ältere Daten löschen.
 {{% /alert %}}
 
+### Adresse von Cordivo festlegen
+
+**Adresse von Cordivo** (ID **171**, Standard: leer) legt die öffentliche Adresse für die cordivo-Anmeldung sowie für Verwaltungs- und Maillinks nach cordivo fest. RoomsPro API, klassische Website und Worker verwenden diesen gemeinsamen Wert aus der Datenbank.
+
+1. Öffnen Sie in der klassischen ROOMS-Oberfläche **Einstellungen → System → Globale Parameter** mit **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26). Verwenden Sie diesen Weg auch dann, wenn die Anmeldung in cordivo nicht funktioniert.
+2. Bearbeiten Sie **Adresse von Cordivo** (171). Tragen Sie eine vollständige öffentliche HTTP- oder HTTPS-Adresse ein, beispielsweise `https://cordivo.example.ch`, einschliesslich eines vorhandenen Installationspfads. Eine Adresse ohne Schema, etwa `cordivo.example.ch`, wird abgewiesen. Speichern Sie den Wert mit **Speichern**.
+3. Lassen Sie das Betriebsteam die **RoomsPro API neu starten**. Die Anmeldung verwendet die geänderte Adresse erst danach. Prüfen Sie anschliessend Anmeldung und Links. Die klassische Website und der Worker können den bisherigen Wert noch bis zur nächsten Aktualisierung ihres 15-Minuten-Caches verwenden.
+
+Bei funktionierender Anmeldung finden Sie denselben Wert in cordivo unter **Einstellungen → System → Allgemein → URLs & Identität**. Speichern Sie dort ausdrücklich mit **Speichern** und stimmen Sie den API-Neustart mit dem Betriebsteam ab. Die Adresse wird nicht pro Dienst in einer Konfigurationsdatei hinterlegt und erteilt keine Zugriffsrechte.
+
+{{% alert title="Adresse nicht leeren" color="warning" %}}
+Ein leerer Wert lässt sich speichern, verhindert aber die cordivo-Anmeldung ausserhalb der lokalen Entwicklungsumgebung. Verwaltungslinks aus der klassischen Website fehlen; Freigabemails können zur klassischen Buchung führen, wo keine Kostenentscheidung möglich ist. Bei Bestellungen ohne Raum fehlt der Link. Korrigieren Sie den Wert über die klassische ROOMS-Oberfläche und lassen Sie danach die API neu starten.
+{{% /alert %}}
+
 ### Maximale Dateigrösse für Uploads
 
 **KonfigurationIdMaxUploadFileSize** (ID 3) legt die maximale Grösse je hochgeladener Datei in Bytes fest. Ein positiver ganzzahliger Wert gilt als Grenze; eine Datei genau an der Grenze ist zulässig. Fehlt der Wert, ist er ungültig oder nicht positiv, verwendet ROOMS **10 MB (10485760 Bytes)**. **0** sperrt Uploads deshalb nicht. Ein vorhandener positiver Grenzwert bleibt massgebend.
@@ -68,6 +82,7 @@ Diese Vorgabe gilt für die entsprechenden Datei-Uploads in cordivo und der klas
 {{< bootstrap-table "table table-striped" >}}
 | Id | Bezeichnung | Beschreibung | Standard |
 | --- | --- | --- | --- |
+| 171 | Adresse von Cordivo | Öffentliche HTTP- oder HTTPS-Adresse für Anmeldung und Links nach cordivo. Leer verhindert die Anmeldung ausserhalb der lokalen Entwicklung; nach einer Änderung ist ein API-Neustart erforderlich. | |
 | 154 | Active reservation refresh time | Refresh time in seconds, a value of 0 disables the active reservation view | 120 |
 | 112 | Anlassersteller anhand der Buchungsanfrage gesetzt | Wenn selektiert, dann wird der Anlassersteller anhand der Buchungsanfrage gesetzt sonst wird der aktuell angemeldete Benutzer verwendet. | true |
 | 95 | Anzahl Personen Detailansicht kein Initialwert | Falls aktiviert wird bei der Detailansicht keinen Initialwert bei Anzahl Personen gesetzt | false |

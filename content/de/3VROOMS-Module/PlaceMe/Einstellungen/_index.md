@@ -56,6 +56,8 @@ Ein sichtbarer Eintrag allein bedeutet nicht, dass dort bereits Daten verwaltet 
 - Unter **Standorte** finden Sie den [Standortbaum und die Standortseiten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Standorte/_index.md" >}}). Allgemeine Angaben speichern Sie ausdrücklich. **Was hier gilt** zeigt Standortvorgaben zum Lesen; Zeiten verwalten Sie unter **Zeiten**, Berechtigungen unter **Berechtigungen**, weitere klassische Vorgaben in der klassischen Oberfläche. Verschieben und Löschen haben eigene Bestätigungsdialoge mit den Folgen.
 - Unter **Zeiten** wählen Sie [**Öffnungszeiten**, **Sperrzeiten** oder **Feiertage**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/_index.md" >}}). Alle drei Zeitarten bearbeiten Sie direkt an ihren Karten. Vollständige Änderungen speichern automatisch; Eingaben mit **Übernehmen** müssen Sie zuvor bestätigen.
 
+Unter **URLs & Identität** finden Sie **Adresse von Cordivo** (171), den gemeinsamen Wert für Anmeldung und Links nach cordivo. Beachten Sie die [Anleitung zum Festlegen der Adresse und zum erforderlichen API-Neustart]({{< relref "3VROOMS/Einstellungen/System/GlobaleParameter/_index.md#adresse-von-cordivo-festlegen" >}}). Funktioniert die Anmeldung nicht, korrigieren Sie die Adresse in der klassischen ROOMS-Oberfläche.
+
 Das persönliche **Erscheinungsbild** wählen Sie am Computer im Kontomenü über Ihr Profilbild, auf dem Telefon unter **Mehr**. Es gehört nicht zur Einstellungsleiste.
 
 ## Lange Listen innerhalb einer Seite
