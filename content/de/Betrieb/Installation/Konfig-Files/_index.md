@@ -67,21 +67,20 @@ Die öffentliche ROOMS-URL enthält kein Mandantenpräfix. Beispiel: `https://ro
 - Stimmen Sie gegebenenfalls eigene Einträge für den Client `rooms` unter `IdentityServer:Clients` auf diese URLs ab. RoomsPro ergänzt dessen Anmelde-, Abmelde- und CORS-Adressen beim Start aus den konfigurierten Root-URLs. CORS-Origins enthalten nur Schema, Host und gegebenenfalls Port, keinen Pfad.
 - Verwenden Sie die passende Basis auch in quickROOMS `rootUrl`, Add-In-Manifesten sowie Türschild- und Welcome-Screen-URLs. Prüfen Sie Reverse-Proxy-Regeln, die ein Mandantenpräfix voraussetzen. Die eigenen Callback-URLs des Wizards bleiben davon getrennt.
 
-### Links von der klassischen Oberfläche zu cordivo
+### Adresse und Anmeldung von cordivo {#links-von-der-klassischen-oberfläche-zu-cordivo}
 
-Die klassische ROOMS-Oberfläche benötigt `PlaceMe:BaseUrl`, um ihre Links zur Zeitverwaltung, zu den Standort- und Ressourcenseiten und zur Kostenfreigabe in cordivo anzuzeigen. Auch der Worker benötigt diesen Wert für die Links in Bestellfreigabemails. Setzen Sie eine absolute öffentliche HTTP- oder HTTPS-Adresse der cordivo-Anwendung, einschliesslich eines vorhandenen Installationspfads, beispielsweise `https://rooms.example.ch/cordivo`. Verwenden Sie nicht die Adresse der klassischen Website oder eines internen API-Diensts.
+**Adresse von Cordivo** (globaler Parameter **171**) enthält die öffentliche Adresse der cordivo-Anwendung. RoomsPro API, klassische ROOMS-Website und Worker lesen denselben Wert aus der Datenbank. Diese Adresse gehört nicht in `appsettings.operator.json` oder in die Umgebungsvariablen der einzelnen Hosts.
 
-Ergänzen Sie den Abschnitt in der gemeinsamen `appsettings.operator.json`, ohne die übrigen Einstellungen zu ersetzen:
+1. Öffnen Sie in der klassischen ROOMS-Oberfläche **Einstellungen → System → Globale Parameter**. Dafür benötigen Sie **Darf Sektion 'Einstellungen' nutzen** (105) und **Darf Konfiguration System verwalten** (26). Dieser Weg bleibt auch bei einer nicht funktionierenden cordivo-Anmeldung verfügbar.
+2. Bearbeiten Sie **Adresse von Cordivo** (171) und speichern Sie die vollständige öffentliche HTTP- oder HTTPS-Adresse. Verwenden Sie die Adresse von cordivo, nicht die der klassischen Website oder eines internen API-Diensts. Ein vorhandener Installationspfad gehört dazu, beispielsweise `https://rooms.example.ch/cordivo`. Eine Angabe wie `cordivo.example.ch` ohne Schema wird abgewiesen.
+3. Lassen Sie das Betriebsteam die RoomsPro API in einem abgestimmten Wartungsfenster neu starten. Erst danach verwendet die Anmeldung die geänderte Adresse. Die klassische Website und der Worker können den bisherigen Wert noch bis zur nächsten Aktualisierung ihres 15-Minuten-Caches verwenden.
+4. Prüfen Sie die Anmeldung unter der eingetragenen Adresse, einen Verwaltungslink aus der klassischen Website und eine vom Worker versandte Freigabeanfrage mit einem berechtigten Konto. Der Freigabelink muss die Aufgabe in cordivo öffnen.
 
-```json
-{
-  "PlaceMe": {
-    "BaseUrl": "https://rooms.example.ch/cordivo"
-  }
-}
-```
+Für die Anmeldung zählt Schema, Host und gegebenenfalls Port der Adresse; Verwaltungs- und Maillinks behalten zusätzlich den Installationspfad. Eine gespeicherte Adresse bestätigt weder die Erreichbarkeit noch die Zugriffsrechte. Zeitverwaltung und Kostenentscheidungen erfolgen in cordivo, nicht in einem alternativen klassischen Editor.
 
-Verteilen Sie die Konfiguration einschliesslich Worker und starten Sie die betroffenen Hosts wie oben beschrieben neu. Bei fehlender oder ungültiger Adresse lässt die klassische Website Verwaltungslinks weg und protokolliert eine Warnung. In Freigabemails für Raumbuchungen kann stattdessen der Link zur klassischen Buchung erscheinen; dort ist keine Kostenentscheidung möglich. Prüfen Sie nach dem Neustart einen Verwaltungslink und eine Freigabeanfrage aus dem Worker mit einem berechtigten Konto: Die Mail muss die Aufgabe in cordivo öffnen. Die Adresse erteilt keine Zugriffsrechte und bestätigt nicht die Erreichbarkeit oder eine erfolgreiche Anmeldung. Zeitverwaltung und Kostenentscheidungen erfolgen in cordivo, nicht in einem alternativen klassischen Editor.
+{{% alert title="Leere Adresse verhindert die cordivo-Anmeldung" color="warning" %}}
+Ohne gültige Adresse funktioniert die cordivo-Anmeldung ausserhalb der lokalen Entwicklungsumgebung nicht. Die API kann trotzdem starten und protokolliert eine Warnung zu Parameter 171. Die klassische Website lässt Verwaltungslinks weg. Freigabemails für Raumbuchungen können zur klassischen Buchung führen, wo keine Kostenentscheidung möglich ist; bei Bestellungen ohne Raum fehlt der Link. Korrigieren Sie den Parameter in der klassischen ROOMS-Oberfläche und starten Sie danach die API neu.
+{{% /alert %}}
 
 ### Bestehende Links mit Mandantenpräfix
 
