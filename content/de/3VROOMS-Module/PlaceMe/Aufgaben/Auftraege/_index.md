@@ -150,7 +150,7 @@ Ein Einrichtungsauftrag zeigt unter **Aufbau** die gewünschte Bestuhlung und de
 3. Führen Sie die zusätzlichen Prüfungen aus, sobald das Material vollständig steht.
 4. Prüfen Sie den Aufbau und bestätigen Sie **Raum bereit**. Das ist erst möglich, wenn alle erforderlichen Schritte erledigt sind und keine Buchungsänderung mehr übernommen werden muss.
 
-Bei geänderter Personenzahl bleibt bereits bestätigtes Material berücksichtigt. Die offenen Zeilen verlangen die Differenz, beispielsweise **2 weitere Stühle stellen** oder das Wegräumen überzähliger Stücke. Materialänderungen öffnen die Prüfungen erneut. Eine andere Bestuhlungsform zeigt, was bereits steht und was neu gebraucht wird.
+Bei geänderter Personenzahl bleibt bereits bestätigtes Material berücksichtigt. Die offenen Zeilen verlangen die Differenz, beispielsweise **2 Stühle dazustellen** oder das Wegräumen überzähliger Stücke. Ist in der Regel eine Einzahl hinterlegt, steht bei genau einem Stück beispielsweise **1 Stuhl dazustellen** oder **1 Stuhl wegräumen**. Materialänderungen öffnen die Prüfungen erneut. Eine andere Bestuhlungsform zeigt, was bereits steht und was neu gebraucht wird.
 
 Für den Bedarf zählt die letzte definitive Fassung der Buchung. Wird die Buchung danach provisorisch, bleibt dieser Bedarf im Auftrag erhalten; der Verlauf zeigt **Buchung nicht mehr definitiv**. Stimmen Sie die weitere Ausführung mit der Disposition ab. Die provisorische Fassung ist keine Absage und ersetzt den zuletzt definitiven Aufbau nicht.
 

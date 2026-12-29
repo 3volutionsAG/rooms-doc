@@ -52,6 +52,8 @@ Unter **Material** legen Sie die benötigten Arbeiten fest:
 - **je Person** oder **je zwei Personen**, abhängig von der gebuchten Personenzahl;
 - **feste Anzahl** für eine unveränderliche Menge.
 
+Öffnen Sie die Materialbezeichnung und geben Sie die **Mehrzahl**, beispielsweise **Stühle**, sowie bei Bedarf die **Einzahl**, beispielsweise **Stuhl**, ein. Bestätigen Sie mit **Übernehmen** und warten Sie auf **Gespeichert**. Bei genau einem Stück verwenden das Beispiel und der Auftrag die Einzahl, bei anderen Mengen die Mehrzahl. Ohne Einzahl bleibt die Mehrzahl auch für ein Stück stehen; die Einzahl wird nicht automatisch gebildet.
+
 Ergänzen Sie **Prüfungen**, beispielsweise **Durchgang prüfen**. Je Regel sind bis zu 30 Materialien und 30 zusätzliche Prüfungen möglich. Der Abschluss **Raum bereit** gehört fest zum Ablauf. Material und Prüfungen werden im Auftrag bestätigt; die Regelkarte selbst meldet keinen Raum bereit.
 
 Ein Rückbau nach Buchungsende wird nicht automatisch geplant. Organisieren Sie nötige Rückbauarbeit separat. Bei späteren Änderungen der Personenzahl, Bestuhlung oder des Raums wird die Arbeit gemäss [Änderungsablauf im Auftrag]({{< relref "3VROOMS-Module/PlaceMe/Aufgaben/Auftraege/_index.md#mit-änderungen-absagen-und-problemen-umgehen" >}}) nachgeführt.
