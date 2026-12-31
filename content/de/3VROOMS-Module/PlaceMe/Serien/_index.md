@@ -57,10 +57,12 @@ Bei einer Änderung zeigt **So lässt sich die Serie nicht speichern** die betro
 
 ### Outlook-Regeln und fehlende Raumdeckung
 
+cordivo führt keinen Outlook-Abgleich aus. Die folgenden Angaben beschreiben vorhandene Verknüpfungen und deren Bearbeitungsgrenzen; Speichern, Teilen oder Annullieren sendet keine Outlook-Einladungen oder Absagen. Prüfen und koordinieren Sie bestehende Kalendertermine separat. Eine wartende Synchronisation wird durch erneutes Speichern nicht abgeschlossen.
+
 Ein synchronisierter Raum kann Serien verbieten, nur bis zu einem bestimmten Tag buchbar sein oder die Anzahl belegter Termine begrenzen. Die Prüfung nennt den Raum und die passende Regel. Verwenden Sie die angebotene Kürzung **Bis … kürzen** oder wählen Sie einen anderen Raum. Bei einer Konfliktgrenze des Serienraums können ausgelassene oder verschobene Termine weiterhin als belegt zählen; das Auslassen allein löst diese Ablehnung nicht.
 
 {{% alert title="Ohne Raum ist keine Raumbuchung" color="warning" %}}
-**Ohne Raum** bedeutet bei einer von Outlook teilweise angenommenen Serie: Der Besprechungstermin besteht, aber für dieses Datum ist der betreffende Raum nicht gebucht. Verkürzen Sie die Serie oder wählen Sie einen anderen Raum, wenn jedes Datum Raumdeckung benötigt. Weder die gespeicherte Serie noch die Anzeige **Abgeglichen** bestätigt vollständige Raumdeckung. Prüfen Sie nach der Hintergrundverarbeitung die betroffenen Termine und Raumkalender.
+**Ohne Raum** bedeutet bei einer von Outlook teilweise angenommenen Serie: Der Besprechungstermin besteht, aber für dieses Datum ist der betreffende Raum nicht gebucht. Verkürzen Sie die Serie oder wählen Sie einen anderen Raum, wenn jedes Datum Raumdeckung benötigt. Weder die gespeicherte Serie noch die Anzeige **Abgeglichen** bestätigt vollständige Raumdeckung. Prüfen Sie die betroffenen Termine und Raumkalender getrennt; cordivo führt keinen Abgleich aus.
 {{% /alert %}}
 
 ## Einen Termin oder diesen und folgende ändern
@@ -81,14 +83,14 @@ Ein synchronisierter Raum kann Serien verbieten, nur bis zu einem bestimmten Tag
 Die Administration kann für ein [eigenes Buchungsfeld]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Felder/_index.md" >}}) **Gilt für die ganze Serie** festlegen. Ändern Sie dessen Wert, gilt die Änderung auch bei **Nur dieser Termin** für folgende, noch nicht begonnene Termine. Unverändert gelassene Felder behalten dort ihre eigenen Werte. Verwendet eine aktive Preisregel dieses Feld, können dadurch auch Preise und Annullierungsbedingungen dieser Folgetermine neu berechnet werden. Prüfen Sie vor dem Speichern die betroffenen Termine und Beträge. Nicht erlaubte oder nicht bepreisbare Folgetermine können ausgelassen werden; kontrollieren Sie die Rückmeldung und die gespeicherten Termine.
 {{% /alert %}}
 
-**Anlass- und Lektionsbuchungen:** Ab einem damit verknüpften Termin ist **Dieser und alle folgenden** ausgeschlossen. Verknüpfte folgende Termine können auch bei einem anderen Starttermin nicht mitgehen. Bearbeiten Sie die einzelne Buchung im erlaubten Umfang; für die gemeinsame Änderung verwenden Sie die klassische ROOMS-Oberfläche. Beim Annullieren gelten stattdessen die Rechte je Termin, einschliesslich der zusätzlichen Rechte für importierte Lektionen; siehe [Anlass- und Lektionsbuchungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#eine-buchung-eines-anlasses-oder-einer-lektion-bearbeiten" >}}).
+**Anlass- und Lektionsbuchungen:** Ab einem damit verknüpften Termin ist **Dieser und alle folgenden** ausgeschlossen. Verknüpfte folgende Termine können auch bei einem anderen Starttermin nicht mitgehen. Bearbeiten Sie die einzelne Buchung im erlaubten Umfang; eine gemeinsame Änderung ist in cordivo nicht möglich. Ziehen Sie bei Bedarf die Betreuung bei. Beim Annullieren gelten stattdessen die Rechte je Termin, einschliesslich der zusätzlichen Rechte für importierte Lektionen; siehe [Anlass- und Lektionsbuchungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#eine-buchung-eines-anlasses-oder-einer-lektion-bearbeiten" >}}).
 
 ### Neue Zeit, neues Muster oder anderes Ende
 
 Ein neues Wiederholungsmuster, ein anderes Ende oder eine neue regelmässige Zeit kann die Serie ab dem gewählten Termin teilen. Frühere Termine bleiben im bisherigen Teil; der spätere Teil wird als eigene, verknüpfte Serie geführt. Eine reine Zeitänderung am ersten Termin kann die regelmässige Zeit in derselben Serie ändern. Die Vorschau erklärt den tatsächlichen Umfang. Bei einer Muster- oder Endänderung können zusätzliche Termine entstehen oder überschüssige Termine annulliert werden; dabei können Annullierungskosten anfallen.
 
-{{% alert title="Serienänderungen können Absagen und neue Einladungen auslösen" color="warning" %}}
-Bei einer mit Outlook abgeglichenen Teilung können Teilnehmende Absagen für bisherige Termine und Einladungen zur neuen Serie erhalten. Prüfen Sie die Vorschau vor dem Abschluss, auch wenn Sie nur die Uhrzeit ändern möchten. Eine Änderung der organisierenden Person bleibt bei einer mit Outlook verknüpften ROOMS-Serie gesperrt.
+{{% alert title="Serienänderungen aktualisieren Outlook nicht" color="warning" %}}
+Die Vorschau kann Absagen und neue Einladungen ankündigen. cordivo führt diese Übertragung nicht aus. Prüfen Sie die Vorschau vor dem Abschluss und koordinieren Sie die bestehenden Kalendertermine separat, auch wenn Sie nur die Uhrzeit ändern. Eine Änderung der organisierenden Person bleibt bei einer mit Outlook verknüpften ROOMS-Serie gesperrt.
 {{% /alert %}}
 
 Wird die Serie zwischen Vorschau und Speichern geändert, ist der Abschluss gesperrt. Laden Sie die Termine über die angebotene Aktion neu und prüfen Sie die aktualisierte Auswahl und Folgen. Bei diesem reinen Serienkonflikt bleiben Ihre Feldeingaben erhalten. Zeigt cordivo dagegen einen Konflikt der geöffneten Buchung mit **Aktuelle Version laden**, ersetzt das Laden deren ungespeicherte Eingaben wie bei einer Einzelbuchung.
@@ -100,7 +102,7 @@ Wird die Serie zwischen Vorschau und Speichern geändert, ist der Abschluss gesp
 1. Prüfen Sie **Was annullieren?** und wählen Sie **Nur diesen Termin**, **Alle kommenden Termine** oder **Termine auswählen …**. **Alle kommenden Termine** meint noch nicht begonnene Belegungen einschliesslich Vorlaufzeit ab jetzt, nicht erst die Termine ab der geöffneten Buchung.
 2. Bei **Termine auswählen …** grenzen **Von** und **Bis** die Auswahl einschliesslich beider Tage in der Serienzeitzone ein. Prüfen und ändern Sie die Häkchen je Monat und Termin. **… Termine wählen** übernimmt nur die Auswahl in die Rückfrage; es annulliert noch nichts.
 3. Prüfen Sie die Anzahl, nicht annullierbare Termine und die angekündigten Folgen für Raum, Catering und mitgebuchte Ressourcen. Falls **Kosten** angeboten wird, prüfen Sie die gewählte Option: **Annullierungskosten verrechnen**, **Alle Kosten verrechnen** oder **Keine Kosten verrechnen**. Die Auswahl benötigt das globale Recht **Darf Reservationen mit Kosten editieren** (ID 61). Ohne diese Auswahl gelten die normalen Annullierungskosten.
-4. Prüfen Sie **Mails zur Annullierung verschicken**. Die Auswahl betrifft die ROOMS-Mitteilungen an buchende und organisierende Personen sowie Verantwortliche gemäss Empfängeregeln und Vorlagen. Sie schaltet weder Outlook-Absagen an Eingeladene noch separat verarbeitete Dienstleistermails aus.
+4. Prüfen Sie **Mails zur Annullierung verschicken**. Die Auswahl betrifft die Planung von Mitteilungen an buchende und organisierende Personen sowie Verantwortliche. Sie aktiviert weder Mailversand noch Outlook-Absagen oder Dienstleistermails. Informieren Sie Betroffene direkt.
 5. Bestätigen Sie erst danach **… Termine annullieren**. **Behalten** schliesst ohne Annullierung. Prüfen Sie anschliessend die Rückmeldung und die verbleibenden Termine.
 
 {{% alert title="Auswahl und Ergebnis prüfen" color="warning" %}}
@@ -109,7 +111,7 @@ Annullieren gibt Räume und Zusatzressourcen frei und annulliert zugehörige Bes
 
 Termine mit Zahlungen sind von **Dieser und alle folgenden** ausgeschlossen. Die Serienannullierung verarbeitet sie ebenfalls nicht, auch nicht mit **Nur diesen Termin** im Dialog **Was annullieren?**. Bei einer gemischten Auswahl können andere Termine annulliert werden, während Termine mit Zahlung bestehen bleiben. Die [Zahlungseinrichtung für einzelne Buchungsaktionen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#buchungen-mit-rechnung-oder-kostenstellenzahlung" >}}) hebt diese Seriengrenzen nicht auf.
 
-**Einzelner vorausbezahlter Termin über den Simulator:** Öffnen Sie diesen Termin und wählen Sie **Weitere Aktionen → Termin annullieren**. Damit verwenden Sie die separate [Annullierung mit Erstattung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#vorausbezahlte-buchung-annullieren-und-erstatten" >}}), nicht den Dialog **Was annullieren?**. Prüfen Sie die Erstattung und den gespeicherten Terminstatus. Für andere nicht unterstützte Zahlungsaktionen verwenden Sie die klassische ROOMS-Oberfläche; eine offene Erstattung dürfen Sie dort nicht umgehen.
+**Einzelner vorausbezahlter Termin über den Simulator:** Öffnen Sie diesen Termin und wählen Sie **Weitere Aktionen → Termin annullieren**. Damit verwenden Sie die separate [Annullierung mit Erstattung]({{< relref "3VROOMS-Module/PlaceMe/_index.md#vorausbezahlte-buchung-annullieren-und-erstatten" >}}), nicht den Dialog **Was annullieren?**. Prüfen Sie die Erstattung und den gespeicherten Terminstatus. Klären Sie andere nicht unterstützte Zahlungsaktionen mit Ihrer Betreuung; eine offene Erstattung darf nicht umgangen werden.
 
 ## Einen Termin ergänzen
 

@@ -74,7 +74,7 @@ Bei einem Konflikt in **Mitteilungen** übernimmt **Übernehmen** die gespeicher
 | Abschnitt | Angaben und Bedeutung |
 | --- | --- |
 | **Person** und **Kontakt** | Unter anderem Name, Initialen, Funktion, E-Mail, Mobile und Adresse. Die Teile der persönlichen Adresse sind einzeln optional; beispielsweise darf nur der Ort ausgefüllt sein. Die Telefonnummer setzt eine Organisationszuordnung voraus. |
-| **Organisation** | Organisation, Standardkostenträger, Personalnummer und externe ID. Kostenträger mit Anteilen bleiben hier schreibgeschützt; ändern Sie die Aufteilung in der klassischen ROOMS-Oberfläche. |
+| **Organisation** | Organisation, Standardkostenträger, Personalnummer und externe ID. Kostenträger mit Anteilen bleiben hier schreibgeschützt; die Aufteilung lässt sich in cordivo nicht ändern. |
 | **Buchen** | **Standardstandorte** und **Personen** als persönliche Suchvorgaben, **Personenzahl aus den Teilnehmenden übernehmen** und **Dauer beim Schnellbuchen**. Eine eigene Suchauswahl oder gespeicherte Ansicht kann andere Kriterien vorgeben. Die Vorgaben erweitern keine Buchungsrechte. |
 | **Kalender und Outlook** | **Arbeitszeit** und **Wochenbeginn** für die Kalenderdarstellung sowie die zugänglichen Outlook-Einstellungen. Die Arbeitszeit wird in ganzen Stunden gewählt; **Übliche Zeit** verwendet die angezeigte Organisationsvorgabe. Sie ist keine Öffnungszeit der Ressource. |
 | **Mitteilungen** | Persönliche Mail-, Erinnerungs- und Outlook-Auswahl je buchbarer Ressourcenart sowie **Erinnerung vor dem Ende einer Serie**. |
@@ -100,6 +100,8 @@ Ausgefüllte Felder mit dem Anzeigeort **Details** bleiben auch nach dem Zurück
 Beide Einstellungen können Sie im eigenen Profil selbst ändern. Wählen Sie danach **Speichern** und prüfen Sie die Wirkung in einem neu geöffneten Buchungsformular.
 
 ### Kalender und Outlook
+
+cordivo speichert die Outlook-Vorgaben, führt aber keinen laufenden Kalenderabgleich aus. **Abgleich testen** prüft den direkten Kalenderzugriff und kann weiterhin einen echten Testeintrag schreiben; ein erfolgreicher Test aktiviert keine automatische Synchronisation.
 
 Mit dem passenden Personenänderungsrecht wählen Sie unter **Abgleich** die Art des Outlook-Abgleichs und ergänzen bei einer Exchange-Anbindung über EWS die dazugehörige Adresse. Das gilt auch für die eigene Person, sowohl unter **Profil** als auch unter **Einstellungen → Personen**. Für aktive interne Personen ist **Darf Personen editieren (intern)** (63), für aktive externe Personen **Darf Personen editieren (extern)** (64) erforderlich. Die Berechtigung, die eigenen allgemeinen Profilangaben zu ändern, genügt dafür nicht. Speichern Sie die Auswahl ausdrücklich.
 
@@ -153,9 +155,11 @@ Bleibt die Anzeige unerwartet auf einem alten Ergebnis oder unvollständig stehe
 
 ### Mitteilungen
 
+Die folgenden Schalter speichern persönliche Vorgaben. cordivo versendet weder Mails noch Erinnerungen und verarbeitet keine Outlook-Einträge. Eine gewählte Vorgabe oder eine vorbereitete Mail bestätigt deshalb keinen Versand.
+
 Die Zeilen beziehen sich auf die Ressourcenarten, die die Person buchen darf, einschliesslich eigener Ressourcenarten. Pro Zeile wählen Sie **Mail**, **Erinnerung** mit dem gewünschten Vorlauf oder **Keine** und, bei eingerichtetem Abgleich, **In Outlook**. Speichern Sie diese Auswahl mit der Leiste am Seitenende.
 
-Mit **Erinnerung vor dem Ende einer Serie** wählen Sie, wie viele Tage vor dem Beginn der letzten Buchung eine Erinnerungsmail vorgesehen ist. **Keine** verhindert das erneute Einplanen dieser Serienende-Erinnerung. Sie können die Vorgabe im eigenen Profil selbst ändern und ausdrücklich speichern; sie ist von der Erinnerung vor einer einzelnen Buchung zu unterscheiden. Eine Profiländerung passt bereits eingeplante Erinnerungen nicht automatisch an: Eine zuvor vorgesehene Mail kann weiterhin eintreffen. Bei einer erneuten Buchungsänderung wird die Erinnerung anhand der dann geltenden Vorgabe neu geplant, sofern die Voraussetzungen der Buchung und der Benachrichtigung erfüllt sind.
+Mit **Erinnerung vor dem Ende einer Serie** wählen Sie, wie viele Tage vor dem Beginn der letzten Buchung eine Erinnerungsmail vorgesehen ist. **Keine** verhindert das erneute Einplanen dieser Serienende-Erinnerung. Sie können die Vorgabe im eigenen Profil selbst ändern und ausdrücklich speichern; sie ist von der Erinnerung vor einer einzelnen Buchung zu unterscheiden. Eine Profiländerung passt bereits eingeplante Erinnerungen nicht automatisch an: Ein zuvor gespeicherter Erinnerungsauftrag kann bestehen bleiben, wird von cordivo aber nicht verschickt. Bei einer erneuten Buchungsänderung wird die Erinnerung anhand der dann geltenden Vorgabe neu geplant, sofern die Voraussetzungen der Buchung und der Benachrichtigung erfüllt sind.
 
 Die persönlichen Einstellungen ersetzen weder die eingerichteten Benachrichtigungsvorlagen noch die Voraussetzungen der jeweiligen Buchung. Eine aktivierte Mail oder Erinnerung ist keine Zustellgarantie. Bei einer nur lesbaren anderen Person kann der Abschnitt fehlen, obwohl Einstellungen gespeichert sind; lassen Sie diese bei Bedarf durch eine berechtigte Administration prüfen.
 
@@ -204,7 +208,7 @@ Wer sich selbst über das Formular registriert hat, kann im eigenen aktiven Prof
 
 Öffnen Sie **… → Link zum Festlegen des Passworts senden** an der gewünschten Passwortanmeldung. Prüfen Sie Anmeldung und die angezeigte **gespeicherte E-Mail-Adresse** und bestätigen Sie **Senden**. Ein offener E-Mail-Entwurf der Personenseite wird nicht verwendet. Das bisherige Passwort bleibt bis zur Neufestlegung gültig.
 
-Eine fehlende E-Mail-Adresse, ein mehrdeutiger Benutzername oder eine fehlende passende Benachrichtigungsvorlage **Passwort vergessen** kann den Versand verhindern. Wird inzwischen eine andere Adresse oder Kontobezeichnung angezeigt, prüfen und bestätigen Sie erneut bewusst. Eine ausgelöste Mail ist keine Zustellbestätigung.
+Eine fehlende E-Mail-Adresse, ein mehrdeutiger Benutzername oder eine fehlende passende Benachrichtigungsvorlage **Passwort vergessen** kann den Versand verhindern. Wird inzwischen eine andere Adresse oder Kontobezeichnung angezeigt, prüfen und bestätigen Sie erneut bewusst. cordivo verschickt diese Passwort-Mail nicht, auch wenn der Dialog das Senden bestätigt. Verwenden Sie die Aktion nicht als wiederholten Zustellversuch; klären Sie den Zugang mit Ihrer Administration.
 
 ### Eine Anmeldung entfernen
 
@@ -230,4 +234,4 @@ Zum Wiederaktivieren öffnen Sie die Person über die Ansicht **Inaktive** und w
 - **Diese Änderung darfst du nicht speichern:** Prüfen Sie, ob die erforderlichen Rechte weiterhin bestehen und ob die Person inzwischen deaktiviert wurde.
 - **Keine Verbindung:** Prüfen Sie die Verbindung und den gespeicherten Personenstand, bevor Sie den Vorgang wiederholen. Ein fehlgeschlagener Hinweis ist kein Beleg, dass noch nichts gespeichert wurde.
 
-Gruppenmitgliedschaften verwalten Sie auch unter [**Einstellungen → Gruppen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#mitglieder-hinzufügen-und-entfernen" >}}). Ein sichtbarer Gruppenname im eigenen Profil ist keine Bearbeitungsfunktion. Für Türzugang, Stellvertretungen, Rollenzuordnungen und weitere hier nicht angebotene Personenfunktionen verwenden Sie die klassische ROOMS-Oberfläche.
+Gruppenmitgliedschaften verwalten Sie auch unter [**Einstellungen → Gruppen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Gruppen/_index.md#mitglieder-hinzufügen-und-entfernen" >}}). Ein sichtbarer Gruppenname im eigenen Profil ist keine Bearbeitungsfunktion. Rollenzuordnungen verwalten Sie unter **Berechtigungen**. Türzugang, Stellvertretungen und weitere hier nicht angebotene Personenfunktionen lassen sich auf dieser Seite nicht ändern; ziehen Sie bei Bedarf die Betreuung bei.

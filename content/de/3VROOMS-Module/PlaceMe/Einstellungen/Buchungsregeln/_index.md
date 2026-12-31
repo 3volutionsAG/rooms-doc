@@ -54,7 +54,7 @@ Cordivos Raumsuche und Datumsauswahl berücksichtigen das Buchungsfenster auch f
 Die Karten lassen sich am Computer und auf dem Telefon [direkt über ihre hervorgehobenen Wörter bearbeiten]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#regeln-direkt-im-satz-bearbeiten" >}}). Mehrfachauswahlen und Eingaben mit **Übernehmen** müssen Sie zuerst bestätigen; erst danach kann die vollständige Regel automatisch speichern. Das gilt auch für die Tageszahl im Buchungsfenster.
 
 {{% alert title="Automatische Speicherung und unmittelbare Wirkung" color="warning" %}}
-Vollständige Änderungen an Regeln speichern automatisch. Neue Regeln sind zunächst **Aktiv**. Schalten Sie einen neuen Entwurf vor dem Vervollständigen auf **Inaktiv**, wenn er noch nicht wirken soll. Auch eine Änderung an einer vorhandenen aktiven Regel wirkt nach erfolgreicher Speicherung. Testen Sie mit abgestimmten Buchungen und Empfängern; gespeicherte Testbuchungen und versandte Mails sind keine Simulation.
+Vollständige Änderungen an Regeln speichern automatisch. Neue Regeln sind zunächst **Aktiv**. Schalten Sie einen neuen Entwurf vor dem Vervollständigen auf **Inaktiv**, wenn er noch nicht wirken soll. Auch eine Änderung an einer vorhandenen aktiven Regel wirkt nach erfolgreicher Speicherung. Testen Sie mit abgestimmten Buchungen und Empfängern; gespeicherte Testbuchungen sind keine Simulation. Mailregeln planen Nachrichten, versenden sie aber nicht.
 {{% /alert %}}
 
 1. Öffnen Sie den gewünschten Bereich unter **Einstellungen → Regeln → Buchungen**, wählen Sie **Regel hinzufügen** und stellen Sie den Entwurf auf **Inaktiv**. Unter **Genehmigung** wählen Sie die Aktion im gewünschten Teil.
@@ -62,7 +62,7 @@ Vollständige Änderungen an Regeln speichern automatisch. Neue Regeln sind zun�
 3. Begrenzen Sie die Ressourcen und Standorte sowie die angebotenen Vorgänge und Benutzergruppen. Für Gruppen zählt die **handelnde Person**, nicht automatisch die organisierende Person einer Buchung. Ausgewählte Standorte schliessen ihre Unterstandorte ein.
 4. Legen Sie unter **Wenn** die Bedingungen fest. **und** verbindet gemeinsam erforderliche Bedingungen; **oder** beginnt eine Alternative. Eine vollständig erfüllte Gruppe genügt. Unter **Felder der Buchung** stehen aktive eigene Felder mit typgerechten Vergleichen zur Verfügung. Wert- und Mailregeln dürfen ohne Bedingung für den gesamten gewählten Geltungsbereich gelten. Dann zeigt die Karte **Bedingung hinzufügen**; damit schränken Sie die Regel bei Bedarf ein.
 5. Vervollständigen Sie das Ergebnis, beispielsweise Zielfeld und Wert, gesperrten Status oder Mailvorlage und Empfänger. Warten Sie auf **Gespeichert**. Prüfen Sie Reihenfolge und [Speicherstatus, Wiederholen und Konflikte]({{< relref "3VROOMS-Module/PlaceMe/Farben/_index.md#speicherstatus-und-konflikte" >}}).
-6. Aktivieren Sie die geprüfte Regel, warten Sie erneut auf **Gespeichert** und testen Sie passende und nicht passende Fälle sowie die betroffenen Benutzergruppen. Prüfen Sie beim Buchen Status, Meldungen und tatsächlich gespeicherte Werte; bei Mails zusätzlich die Empfänger und die Zustellung.
+6. Aktivieren Sie die geprüfte Regel, warten Sie erneut auf **Gespeichert** und testen Sie passende und nicht passende Fälle sowie die betroffenen Benutzergruppen. Prüfen Sie beim Buchen Status, Meldungen und tatsächlich gespeicherte Werte; bei Mailregeln die vorgesehenen Empfänger. Eine Zustellung erfolgt nicht.
 
 Die Vorschau oder das Statusangebot ersetzt die Prüfung beim Speichern nicht. Eine zwischenzeitliche Regeländerung kann einen zuvor erlaubten Abschluss verhindern.
 
@@ -94,7 +94,9 @@ Soll ein Feld bei jeder passenden Buchung vorbelegt oder abgeleitet werden, kön
 
 ### Mails gezielt steuern
 
-- **ergänze**: Wählen Sie eine Vorlage und die gewünschten Empfänger. Jede passende Ergänzungsregel kann eine eigene Mail auslösen. Bei einer gemeinsamen Serienspeicherung wird dieselbe Ergänzungsregel nur einmal versandt.
+Diese Regeln speichern die vorgesehenen Vorlagen und Empfänger. cordivo führt den Mailversand nicht aus. **ergänze**, **ersetze**, **unterdrücke** und **sende** beschreiben die Mailplanung, keine zugestellten Nachrichten. Prüfen Sie benötigte Benachrichtigungen mit Ihrer Betreuung und informieren Sie Betroffene direkt.
+
+- **ergänze**: Wählen Sie eine Vorlage und die gewünschten Empfänger. Jede passende Ergänzungsregel kann eine eigene Mail einplanen. Bei einer gemeinsamen Serienspeicherung wird dieselbe Ergänzungsregel nur einmal eingeplant.
 - **ersetze**: Wählen Sie die Standardmail sowie die neue Vorlage und deren Empfänger. Ersetzt wird eine Standardmail, die nach den übrigen Versandvorgaben tatsächlich anstehen würde. Die Regel erzwingt keine ansonsten ausbleibende Standardmail.
 - **unterdrücke**: Verhindert die ausgewählte Standardmail, beispielsweise **Bestätigung** oder **Buchung geändert**, nicht sämtliche Benachrichtigungen und keine Outlook-Einladungen. Andere Mails wie Dienstleister-, Tages- oder Teilnehmendenmeldungen folgen ihren eigenen Vorgaben.
 - **sende**: Ist für **Buchung geändert** beim Vorgang **Geändert** vorgesehen. Damit kann beispielsweise die Änderung eines eigenen Felds als Anlass einer gewöhnlichen Änderungsmail zählen. Persönliche Versandvorgaben und die übrigen Versandbedingungen bleiben massgebend.
@@ -117,7 +119,7 @@ Das Ausschalten einer so gekennzeichneten Regel kann die im Hinweis genannten Bu
 | Einstellung | Wirkung |
 | --- | --- |
 | **Beenden** | **Zwischen Beginn und Ende** begrenzt das Terminieren auf die Buchungszeit. **Auch in Vor- und Nachlauf** erweitert es auf die belegte Vor- und Nachlaufzeit. Die erforderlichen Terminierungsrechte bleiben nötig; die Einstellung erweitert nicht das Freigeben. |
-| **Dienstleister bei provisorischen Buchungen informieren** | Aktiviert Bestellinformationen bereits bei provisorischen Buchungen, auch bei noch ausstehender Genehmigung. Beim Rückwechsel von definitiv zu provisorisch wird eine Änderung statt einer Absage vorgesehen. Ohne diese Einstellung werden Bestellungen grundsätzlich erst für definitive Buchungen gemeldet. Ablehnungen, passende Gruppenvorlagen, Vorankündigungsfristen und bereits ausstehende Nachrichten bleiben relevant. |
+| **Dienstleister bei provisorischen Buchungen informieren** | Speichert, ob Bestellinformationen bereits für provisorische Buchungen vorgesehen sind. Diese Vorgabe aktiviert in cordivo keinen Mailversand. Informieren Sie Dienstleister direkt. |
 {{< /bootstrap-table >}}
 
 Stimmen Sie die Lieferanteneinstellung mit den betroffenen Dienstleistern ab. Sie ist keine Zusage, dass jede einzelne Änderung einer provisorischen Buchung sofort eine eigene Mail erzeugt. Die [Hinweise zu Bestellgenehmigung und Versand]({{< relref "3VROOMS-Module/PlaceMe/_index.md#dienstleister-über-den-bestellstand-informieren" >}}) gelten weiterhin.

@@ -149,6 +149,8 @@ Die Prüfung erstellt keine Buchung und keine Lieferung. Eine erfolgreiche Prüf
 
 ## Lieferteam und Benachrichtigungen einrichten
 
+cordivo verarbeitet Lieferaufträge über Serviceteams, verschickt aber keine Dienstleistermails. **Mail an**, **Erinnerung** und Vorlagen sind gespeicherte Vorgaben, kein aktiver Versandweg. Stimmen Sie neue Bestellungen, Änderungen und Absagen direkt mit dem Dienstleister ab.
+
 Beim Dienstleister wählen Sie **Team für Lieferungen** und **Speichern**. **Kein Team** bedeutet kein Standardteam; eine passende Regel unter **Lieferungen zuteilen** kann trotzdem ein Team bestimmen oder die Teamausführung für einen Ort ausschliessen. Ohne wirksames Team entsteht kein Lieferauftrag; die eingerichtete Dienstleistermail bleibt davon unabhängig.
 
 Erscheint **Auch bestehende Lieferungen übernehmen?**, prüfen Sie die genannte Anzahl und entscheiden Sie bewusst, ob Sie für schon bestellte kommende Lieferungen Aufträge erstellen. Stimmen Sie die Übernahme mit dem Team ab. Die Wahl eines Teams fügt keine Mitglieder hinzu und weist die Arbeit nicht persönlich zu. Ein tatsächlicher Teamwechsel kann Vorbereitungsmarkierungen offener Mengen zurücksetzen; gleichen Sie bereits vorbereitete Ware ab, statt nochmals zu produzieren.

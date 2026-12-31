@@ -80,7 +80,7 @@ Dateien laden bereits beim Hinzufügen hoch. Währenddessen sehen Sie Prozentanz
 | **Mehrfach buchbar** | Erlaubt mehrere Buchungen zur gleichen Zeit. Andere Buchungsregeln und Rechte bleiben wirksam. |
 {{< /bootstrap-table >}}
 
-Speichern Sie die Änderungen ausdrücklich. Das Ausschalten von **Check-in verlangen** blendet die zugehörigen Zeitfelder aus, ohne deren gespeicherte Werte zu löschen. Die [Check-in-Einstellungen der Gruppen]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Benutzergruppen/_index.md#checkin-einzelbuchungen" >}}) und die [Buchungsaktionen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/_index.md#einchecken" >}}) sind davon getrennt.
+Speichern Sie die Änderungen ausdrücklich. Das Ausschalten von **Check-in verlangen** blendet die zugehörigen Zeitfelder aus, ohne deren gespeicherte Werte zu löschen. Die Seite nennt die Gruppen, die Check-in verlangen. Diese Zuordnung ändern Sie mit Gruppenverwaltungsrecht unter **Einstellungen → Gruppen → Wofür → Check-in verlangen** und **Speichern**, nicht an der Ressource. Die [Buchungsaktionen in cordivo]({{< relref "3VROOMS-Module/PlaceMe/_index.md#einchecken" >}}) sind davon getrennt.
 
 ## Bestuhlungen und Sperrzeiten pflegen
 
@@ -185,6 +185,8 @@ Fixes Equipment hat keinen eigenen Berechtigungsabschnitt. Unter **Ort** erklär
 
 ## Outlook einrichten
 
+cordivo speichert die folgenden Outlook-Vorgaben, führt aber keinen laufenden Kalenderabgleich aus. Ein erfolgreicher Verbindungstest prüft den Kalenderzugriff, nicht die automatische Verarbeitung von Buchungen. Auch Add-in und Türschilder werden durch diese Einstellungen nicht angebunden.
+
 Unter **Outlook** erfassen Sie das **Postfach** und wählen **Abgleich**. Angeboten werden die eingerichteten Modi, etwa **Microsoft 365**, **Exchange Online (EWS)** oder **Exchange 1/2 (EWS)**, sowie der bereits gespeicherte Modus. Bei EWS gehört die passende **Exchange-Adresse** dazu. Eine angebotene Auswahl beweist noch keinen funktionierenden Kalenderzugriff. Stimmen Sie die Einrichtung mit der Administration ab; siehe [Synchronisation]({{< relref "Betrieb/Synchronisation/_index.md" >}}).
 
 **Im Outlook-Add-in** steuert unabhängig davon **Buchbar**, **Nur sichtbar** oder **Ausgeblendet**. Bei gewähltem Abgleich bestimmen Sie zusätzlich **In Outlook belegt als**, beispielsweise **Beschäftigt**.
@@ -195,7 +197,7 @@ Beim Einschalten entfällt der Vor- und Nachlauf, auch für Bestuhlungen und Bes
 Aktivieren Sie **Verwaiste Termine im Raumkalender löschen** nur nach Prüfung der Postfachberechtigungen: Kann ROOMS Organisatorpostfächer nicht lesen, können auch echte Termine aus dem Raumkalender gelöscht werden.
 {{% /alert %}}
 
-Verhindert eine Pflicht-Klassifikation ohne Standardwert das Speichern, ergänzen Sie deren Standard in der klassischen ROOMS-Oberfläche unter **Klassifikationen** und prüfen Sie die Outlook-Einstellungen erneut.
+Verhindert eine Pflicht-Klassifikation ohne Standardwert das Speichern, lässt sich dieser Standard in cordivo nicht festlegen. Klären Sie die Konfiguration mit Ihrer Betreuung.
 
 ### Buchungsregeln aus Exchange verstehen
 
@@ -249,6 +251,6 @@ Mit zusätzlichem Recht **Darf Konfiguration System verwalten** (26) zeigt die R
 
 Regeländerungen speichern automatisch und unabhängig vom Ressourcenentwurf. Neue Regeln beginnen ausgeschaltet. Prüfen Sie Umfang, Reihenfolge, Mehrwertsteuer und die Preisprobe vor dem Einschalten. **Preis prüfen** verwendet die gespeicherten Angaben; speichern Sie einen geänderten Ressourcenentwurf zuerst. Eine Bestuhlung kann einen eigenen Zuschlag zusätzlich zum Raumpreis erhalten, auch als Standard oder als Abweichung vom Standard.
 
-## Welche Angaben verwalte ich in der klassischen Oberfläche?
+## Welche Angaben lassen sich nicht bearbeiten? {#welche-angaben-verwalte-ich-in-der-klassischen-oberfläche}
 
-Verwenden Sie die [klassische Ressourcenverwaltung]({{< relref "3VROOMS/Einstellungen/Ressourcen/_index.md" >}}) für Fehlermeldung, externe ID und Türschild sowie die **Equipment Schnellerfassung** mit Kopien. Preise, Bestuhlungskosten und deren Annullierungsbedingungen verwalten Sie als Preisregeln in cordivo. Bei Beilagen bleiben die Bezeichnung und Notifikationstypen klassisch bearbeitbar. Die gemeinsamen Angaben, Ausstattungszuordnungen, Bestuhlungszuordnungen, Dateien, direkten Berechtigungen, der zugewiesene Workflow, Erinnerungen und bestehenden Geräte- und Teilraumzuordnungen werden dort nur angezeigt. Die Definition der Workflows selbst bleibt in der klassischen Workflowverwaltung. Feiertage und Öffnungszeiten verwalten Sie unter **Zeiten**. Entsprechende gespeicherte Informationen können in cordivo unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen, die cordivo steuert, ordnen Sie dagegen im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
+Fehlermeldung, externe ID, Türschild und die Definition der Workflows lassen sich in cordivo nicht bearbeiten. Auch die klassische **Equipment Schnellerfassung** ist kein Erstellungsweg in cordivo. Preise, Bestuhlungskosten und deren Annullierungsbedingungen verwalten Sie als Preisregeln, Feiertage und Öffnungszeiten unter **Zeiten**. Gespeicherte Informationen können unter **Auf einen Blick** stehen, ohne dort bearbeitbar zu sein. Türen über eine cordivo-Verbindung ordnen Sie im Abschnitt **Türen** dieser Seite zu; siehe [Türen und Check-in-Regeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}). Für nicht angebotene Änderungen ziehen Sie die Betreuung bei; die separate Anleitung für ROOMS ist kein Ausweichweg innerhalb einer Cordivo-Installation.

@@ -121,7 +121,7 @@ Regeln speichern automatisch und unabhängig vom Organisationsentwurf. **Verwerf
 
 ## Präferenzen und Raumzutritt {#eigene-tarife-präferenzen-und-raumzutritt}
 
-[Präferenzen und Raumzutritt]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/OEFirmen/_index.md" >}}) verwalten Sie in der klassischen ROOMS-Oberfläche, nicht auf der cordivo-Organisationsseite. Neue Kostenträger legen Sie in der [Kostenträgerverwaltung]({{< relref "3VROOMS/Einstellungen/Sicherheitsdaten/Kostentraeger/_index.md" >}}) an; hier ordnen Sie vorhandene Kostenträger zu.
+Präferenzen und Raumzutritt lassen sich in cordivo nicht bearbeiten. Hier ordnen Sie vorhandene Kostenträger zu; neue Kostenträger lassen sich auf der Organisationsseite nicht anlegen. Ziehen Sie für nicht angebotene Änderungen Ihre Betreuung bei.
 
 ## Eine Organisation löschen
 

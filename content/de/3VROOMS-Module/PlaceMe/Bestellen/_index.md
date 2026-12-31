@@ -60,6 +60,8 @@ Die bestellende Person oder eine Person mit **Catering und Services verwalten** 
 
 ## Kostenfreigabe und Lieferung
 
+cordivo versendet keine Anfragen, Bestätigungen oder Absagen per Mail. Prüfen Sie Entscheidungen in **Aufgaben → Bestellungen** und informieren Sie Dienstleister direkt. Gespeicherte Mailvorgaben aktivieren keinen Versand. Aufträge der Serviceteams werden davon unabhängig verarbeitet.
+
 Die [Kostenfreigaberegeln]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#kostenfreigabe-einrichten" >}}) bestimmen anhand des Lieferorts und der Summe einschliesslich Lieferkosten und Rabatten die zuständige Gruppe. Als aktives Mitglied geben Sie Ihre Bestellung mit dem Bestellen frei. Massgebend ist die tatsächlich speichernde Person. Ist eine benötigte Gruppe leer, lässt sich die Bestellung nicht aufgeben; wenden Sie sich an die Administration.
 
 Mitglieder der zuständigen Gruppe oder zulässige direkte Stellvertretungen entscheiden unter **Aufgaben → Bestellungen** oder im berechtigt geöffneten Bestellpanel. Wer ausschliesslich als Stellvertretung entscheidet, darf nicht selbst an der Bestellung beteiligt sein. Wer zuerst entscheidet, entscheidet für alle. Prüfen Sie bereits zugesagte und neu hinzukommende Mengen. **Ablehnen** verlangt eine Begründung. Nach verstrichener Lieferzeit können neue Mengen beim Freigeben entfallen; bleibt nichts freigebbar, steht nur **Ablehnen** zur Verfügung. Die genauen Beteiligungsgrenzen und Schritte stehen unter [Bestellungen freigeben oder ablehnen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#cateringbestellung-freigeben-oder-ablehnen" >}}).

@@ -38,7 +38,7 @@ Zum Arbeiten mit der zentralen Berechtigungsliste benötigen Sie das Leserecht *
 
 1. Öffnen Sie eine Rolle über ihren Namen oder ihre Zeile.
 2. Wählen Sie einen Bereich oder suchen Sie mit **Rechte suchen** über die Bereiche hinweg. Die Bereichszahlen zeigen die enthaltenen Rechte. Auf schmalen Bildschirmen wählen Sie den Bereich über eine Auswahlliste.
-3. Aktivieren oder deaktivieren Sie die benötigten Rechte. Ohne Änderungsrecht lesen Sie dieselbe Seite, können die Auswahl aber nicht ändern. Weitere Rechte stehen zugeklappt am Bereichsende unter **… Rechte wirken nur im alten Rooms**.
+3. Aktivieren oder deaktivieren Sie die benötigten Rechte. Ohne Änderungsrecht lesen Sie dieselbe Seite, können die Auswahl aber nicht ändern. Die Auswahl enthält nur Rechte mit Wirkung in cordivo. Bereits zugewiesene Rechte ohne Wirkung bleiben gespeichert, sind hier aber weder sichtbar noch bearbeitbar.
 4. Lesen Sie den Hinweis vor dem Speichern: Er nennt die betroffenen Gruppen und Personen. Auf breiten Bildschirmen prüfen Sie zusätzlich unter **Auf einen Blick**, wo die Rolle vergeben ist.
 5. Wählen Sie **Speichern** am Seitenende und warten Sie auf **Gespeichert**. **Verwerfen** setzt nur ungespeicherte Rechteänderungen zurück.
 

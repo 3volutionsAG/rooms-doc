@@ -206,15 +206,9 @@ Unter **Einstellungen → Austausch → Integrationen** öffnen Sie die Verbindu
 - **Verlauf** zeigt die gespeicherten Anfragen zur Erstattung und ihre Ergebnisse. Wiederholte Anfragen zur Klärung einer offenen Erstattung sind nicht gleichbedeutend mit mehrfacher Erstattung. Prüfen Sie zusätzlich den [Erstattungs- und Buchungsstand]({{< relref "3VROOMS-Module/PlaceMe/_index.md#erstattungsstand-und-nächste-aktion" >}}).
 - **Trennen** annulliert keine Buchungen und erstattet nicht automatisch. Solange noch eine Zahlung erstattbar oder eine Erstattung offen ist, bleibt die Verbindung auf **Trennung ausstehend**. Sie nimmt keine neuen Zahlungen an, ermöglicht aber weiterhin die Erstattung beim Annullieren der betreffenden Buchung.
 - Eine frühere Änderung von Typ oder Vorauszahlungseinstellung des Zahlungsanbieters hebt dessen bestehende Zahlungsverpflichtungen nicht auf. Für über diese Verbindung bezahlte Buchungen bleibt die ursprüngliche Verbindung für die Erstattung und die ausstehende Trennung massgebend. Prüfen Sie den gespeicherten Zahlungsweg statt allein die heutige Anbieterart; ändern Sie die Zuordnung nicht als Wiederholungsversuch.
-- **Noch erstattbar** und **Erstattung offen** zeigen Anzahl und Beträge je Währung. Klären Sie offene Fälle an der jeweiligen Buchung. Bleibt eine bereits erstattete Buchung wegen einer Änderung im alten ROOMS gesperrt, hält sie auch die Trennung auf; ziehen Sie den Support bei.
+- **Noch erstattbar** und **Erstattung offen** zeigen Anzahl und Beträge je Währung. Klären Sie offene Fälle an der jeweiligen Buchung. Bleibt eine bereits erstattete Buchung wegen einer zwischenzeitlichen Änderung gesperrt, hält sie auch die Trennung auf; ziehen Sie den Support bei.
 - Sobald die letzte Erstattung mit ihrer Annullierung abgeschlossen ist und nichts mehr offen oder erstattbar ist, wird die reine Zahlungsverbindung automatisch getrennt. Wird danach weiterhin **Trennen** angeboten, führen Sie die Aktion erneut aus und prüfen den Zustand **Getrennt**.
 
 {{% alert title="Simulator ist kein Zahlungsdienst" color="warning" %}}
 Erfolgsmeldungen, Beträge und Verlauf dieses Connectors beschreiben nur den simulierten Ablauf. Sie bestätigen weder eine echte Zahlung noch eine Geldgutschrift. Verwenden Sie sie nicht als Beleg gegenüber Kundinnen und Kunden.
 {{% /alert %}}
-
-## Anbindungen des alten ROOMS ansehen
-
-**Betreibt noch das alte Rooms** zeigt bestehende Anbindungen schreibgeschützt. Sie können dort Hinweise zu Warteschlangen, Diensten und Läufen prüfen, diese Anbindungen aber nicht als neue Connector-Verbindungen bearbeiten oder übernehmen.
-
-**Zuletzt übertragen: Unbekannt** bedeutet nicht, dass nie etwas übertragen wurde. Ein letzter Dienstlauf oder eine leere Warteschlange ist umgekehrt kein Zustellnachweis. Outlook-Warteschlangen können über mehrere Abgleichsmodi gemeinsam gezählt sein. Verwenden Sie zusätzlich die zuständige Betriebsüberwachung; die Übersicht ersetzt weder eine Empfängerprüfung noch die Einrichtung der bestehenden Anbindung.

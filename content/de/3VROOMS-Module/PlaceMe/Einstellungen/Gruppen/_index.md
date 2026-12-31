@@ -55,7 +55,7 @@ Die Vorschau zeigt bis zu drei passende Mitglieder. **Alle … Mitglieder anzeig
 | **Check-in verlangen** | Für Buchungen von Mitgliedern ist ein Check-in erforderlich, wenn die Ressource einen Check-in vorsieht. |
 {{< /bootstrap-table >}}
 
-Notifikationsvorlagen und weitere hier nicht angebotene Gruppeneinstellungen verwalten Sie in der klassischen ROOMS-Oberfläche. **Mitteilungen bekommen** ist kein Vorlageneditor.
+Notifikationsvorlagen und weitere hier nicht angebotene Gruppeneinstellungen lassen sich in cordivo nicht bearbeiten. **Mitteilungen bekommen** ist kein Vorlageneditor und aktiviert keinen Mailversand.
 
 ### Freie Aufträge selbst übernehmen
 
@@ -93,7 +93,7 @@ Mit den passenden Änderungsrechten führt **Auf «Berechtigungen» ändern** be
 
 **Wo sie vorkommt** zeigt Verwendungen in **Regeln**, **Workflows**, **Mails**, **Erinnerungen**, **Dienstleistern**, **Anlassarten**, **Gliederungen** und **Klassifikationen**. Jeder Eintrag erklärt den Zweck der Zuordnung, etwa als Empfängerin oder als Ausnahme für Gruppenmitglieder. Buchungserinnerungen erscheinen zusammengefasst als Anzahl, ohne Buchungsdetails. Auch inaktive Regeln bleiben mit **(inaktiv)** sichtbar und können die Löschung verhindern.
 
-Die Übersicht ist schreibgeschützt. Bei Regeln nennt **Ändern unter «…»** die zuständige Einstellungsseite; mit dem nötigen Zugang ist die Angabe ein Link. Die Zuordnung als Empfängergruppe eines Dienstleisters ändern Sie in cordivo unter **Catering und Services → Dienstleister → Mail an**. Weitere klassische Verwendungen ändern Sie in der klassischen ROOMS-Oberfläche. Lesen Sie Hinweise zu fehlenden Mailvorlagen: Eine Empfängerzuordnung allein bestätigt keinen Versand. Solange eine Verwendung besteht, lässt sich die Gruppe nicht löschen.
+Die Übersicht ist schreibgeschützt. Bei Regeln nennt **Ändern unter «…»** die zuständige Einstellungsseite; mit dem nötigen Zugang ist die Angabe ein Link. Die Zuordnung als Empfängergruppe eines Dienstleisters ändern Sie in cordivo unter **Catering und Services → Dienstleister → Mail an**. Weitere übernommene Verwendungen lassen sich in cordivo nicht ändern. Lesen Sie Hinweise zu fehlenden Mailvorlagen: Eine Empfängerzuordnung allein aktiviert keinen Versand. Solange eine Verwendung besteht, lässt sich die Gruppe nicht löschen.
 
 Kostenfreigaberegeln verweisen auf **Catering und Services → Kostenfreigabe**. Die Gruppe kann auch durch offene Bestellfreigaben gebunden sein, selbst wenn deren Regel bereits entfernt ist. Prüfen Sie ausstehende Entscheidungen, bevor Sie Mitglieder entfernen oder die Gruppe löschen. Eine leere Freigabegruppe lässt offene Anfragen liegen und kann neue Bestellungen verhindern; siehe [Kostenfreigabe einrichten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/CateringServices/_index.md#kostenfreigabe-einrichten" >}}).
 

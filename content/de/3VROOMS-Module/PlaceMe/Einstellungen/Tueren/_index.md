@@ -18,7 +18,7 @@ Der verfügbare Connector **Türsystem (Simulator)** dient zum Prüfen der Zuord
 - Eine Verbindung zum **Türsystem (Simulator)** unter [**Einstellungen → Integrationen**]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Integrationen/_index.md" >}}).
 - Eine Raumbuchung, deren [Check-in-Voraussetzungen]({{< relref "3VROOMS-Module/PlaceMe/_index.md#einchecken" >}}) erfüllt sind. Eine Türregel erweitert keine Check-in-Berechtigung.
 
-Verwendet Ihre Installation eine eigene Türsteuerung, fehlt die hier beschriebene Türzuordnung in cordivo. Für diese Anbindung gelten die installationsspezifischen Einrichtungs- und Betriebsanweisungen Ihrer ROOMS-Betreuung, nicht die folgenden Simulator-Schritte. Lehnt cordivo den Check-in wegen der Anbindung ab, lassen Sie die Voraussetzungen prüfen; wechseln Sie nicht zur Umgehung der Meldung in eine andere Oberfläche.
+Verwendet Ihre Installation eine eigene Türsteuerung, fehlt die hier beschriebene Türzuordnung in cordivo. Der zulässige Check-in wird gespeichert, die Türen bleiben jedoch geschlossen, weil cordivo diese Türsteuerung nicht bedienen kann. Die Meldung **Die Tür wurde nicht geöffnet** beziehungsweise **Die Türen wurden nicht geöffnet** erklärt dies. Wenden Sie sich für den Zutritt an den Empfang und für die Anbindung an Ihre Betreuung; wiederholen Sie den Check-in nicht auf Verdacht. Die folgenden Simulator-Schritte richten diese installationsspezifische Türsteuerung nicht ein.
 
 ## Türen zuordnen
 
