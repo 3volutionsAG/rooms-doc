@@ -28,7 +28,7 @@ Fahren Sie mit dem Mauszeiger auf den Namen des globalen Parameters aus der Konf
 
 Einen globalen Parameter aus der Konfigurationsliste bearbeiten Sie, indem Sie auf das Sift Icon neben dem Parameter klicken. In dem Feld, welches sich öffnet, bearbeiten Sie die Konfigurationsdaten.
 
-Die geänderten Daten speichern Sie über den untenstehenden Button `Speichern`.
+Die geänderten Daten speichern Sie über den untenstehenden Button `Speichern`. Wird eine Eingabe abgelehnt, bleibt der gespeicherte Wert unverändert. Die eingegebene Angabe bleibt im Feld zur Korrektur stehen; beachten Sie die Meldung und speichern Sie den korrigierten Wert erneut.
 
 
 Folgende Daten können Sie ändern:
@@ -51,7 +51,13 @@ Die folgenden globalen Parameter steuern, wie lange ROOMS Daten aufbewahrt:
 - **Aufbewahrungsdauer Stammdaten** (ID 162), Standard: 6 Monate
 - **Aufbewahrungsdauer Betriebsdaten** (ID 163), Standard: 1 Monat
 
-Tragen Sie im Feld **Wert** für jeden dieser drei Parameter einen ganzzahligen Wert von 1 bis 1000 ein. Der jeweilige Wert entspricht der Aufbewahrungsdauer in Monaten. Die Angaben im Feld **Standard** werden nicht automatisch als aktive Werte übernommen.
+Prüfen Sie im Feld **Wert** für jeden dieser drei Parameter einen ganzzahligen Wert von 1 bis 1000 und passen Sie ihn bei Bedarf an. Der jeweilige Wert entspricht der Aufbewahrungsdauer in Monaten. Bei einer mit dem Onboarding- oder Demo-Profil neu eingerichteten Datenbank sind 36, 6 und 1 Monate als aktive Werte gesetzt. Eine leere Angabe im Feld **Wert** wird beim Betrieb nicht durch die Angabe im Feld **Standard** ersetzt.
+
+Die [Job-Ausführungshistorie]({{< relref "Betrieb/Hintergrundjobs/_index.md#ausführungshistorie-und-aufbewahrung" >}}) hat eine eigene Begrenzung von 30 Tagen und höchstens 2'000 Ausführungen. Der Parameter **Aufbewahrungsdauer Betriebsdaten** gilt nicht für diese Historie.
+
+Bei **Sperrzeiten, Feiertagen und einzelnen Öffnungsdaten** gilt die Betriebsdaten-Aufbewahrung für abgelaufene Zeitfenster. Eine befristete Wiederholung wird erst entfernt, wenn auch ihr letztes Vorkommen abgelaufen ist; unbefristete Wiederholungen bleiben erhalten. Wochen- und Saisonpläne der Öffnungszeiten bleiben bestehen, auch nach dem Ende eines Saisonplans. Feiertagsdefinitionen bleiben ohne Tage erhalten; eine Sperrzeit oder Datumsregel ohne verbleibendes Zeitfenster wird gelöscht.
+
+Abgelaufene Vorkommen können bereits vor dem physischen Bereinigungslauf aus Ansichten verschwinden. Das Verkürzen der Frist kann deshalb historische Zeitinformationen ausblenden, bevor die nächste Bereinigung sie entfernt. Die Bereinigung schreibt keine eigene Ablaufhistorie; mit einer gelöschten Regel wird auch deren Historie entfernt. Behandeln Sie die Historie nicht als Wiederherstellungsmöglichkeit für gelöschte Zeitregeln.
 
 {{% alert title="Achtung" color="warning" %}}
 Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROOMS Worker nicht. Die Webanwendung bleibt verfügbar, damit Sie die Konfiguration korrigieren können. Prüfen Sie vertragliche und gesetzliche Aufbewahrungspflichten, bevor Sie einen Wert verringern: Beim nächsten Bereinigungslauf kann ROOMS dadurch weitere ältere Daten löschen.
@@ -62,7 +68,7 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 {{< bootstrap-table "table table-striped" >}}
 | Id | Bezeichnung | Beschreibung | Standard |
 | --- | --- | --- | --- |
-| 154 | Active reservation refresh time | Refresh time in seconds, a value of 0 disables the active reservation view | 120 |
+| 154 | Active reservation refresh time | Aktualisierungsintervall in Sekunden, ganzzahliger Wert ab 0. Bei 0 ist die Ansicht der laufenden Buchung ausgeschaltet. | 120 |
 | 112 | Anlassersteller anhand der Buchungsanfrage gesetzt | Wenn selektiert, dann wird der Anlassersteller anhand der Buchungsanfrage gesetzt sonst wird der aktuell angemeldete Benutzer verwendet. | true |
 | 95 | Anzahl Personen Detailansicht kein Initialwert | Falls aktiviert wird bei der Detailansicht keinen Initialwert bei Anzahl Personen gesetzt | false |
 | 18 | Applikation Root-Url | Hauptpfad der Applikation inkl. Mandantangabe (wird benötigt z.B. bei Notifikationen) | |
@@ -70,7 +76,7 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 | 11 | Arbeitsbeginn | General end of work within the company. | 08:00 |
 | 12 | Arbeitsende | Default-Einstellung um welche Zeit der Dienstleister Feierabend macht. | 17:00 |
 | 161 | Aufbewahrungsdauer Bewegungsdaten | Aufbewahrungsdauer in Monaten für Bewegungsdaten wie Reservationen, Anlässe, Historie, Lektionen, Reservationsanfragen und Aktionshistorie. | 36 |
-| 163 | Aufbewahrungsdauer Betriebsdaten | Aufbewahrungsdauer in Monaten für Betriebsdaten wie Logs, Reports, TickerQ-Ausführungshistorie, Sperrzeiten, Feiertage und Öffnungszeit-Ausnahmen. | 1 |
+| 163 | Aufbewahrungsdauer Betriebsdaten | Aufbewahrungsdauer in Monaten für Betriebsdaten wie Logs, Reports, Sperrzeiten, Feiertage und Öffnungszeit-Ausnahmen. Die Job-Ausführungshistorie hat eine eigene Begrenzung. | 1 |
 | 162 | Aufbewahrungsdauer Stammdaten | Aufbewahrungsdauer in Monaten für Stammdaten wie inaktive Benutzer. | 6 |
 | 82 | Archive User Id | This person is used for archiving purposes. For example, reservations made by former employees are transferred to this person. | |
 | 76 | Autorefresh Intervalle | Kommagetrennte Werte, welche von den Benutzern als Autorefresh Intervalle (in Sekunden) gewählt werden können. 0 (aus) wird automatisch hinzugefügt. | 15, 30, 60, 180 |
@@ -95,8 +101,6 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 | 160 | Jobmanager darf bei gewünschtem Raum auf Fallback-Raum wechseln | Wenn aktiviert, darf der Jobmanager bei Konflikten des gewünschten Raums automatisch auf den ausgewählten Raum oder bei bestehenden Jobs auf den am häufigsten bereits gebuchten Raum ausweichen. Wenn deaktiviert, bleibt der gewünschte Raum sichtbar und betroffene Zeilen müssen manuell einem Raum zugewiesen werden. | true |
 | 110 | Exchange Ressource Sync enabled | If set to true Exchange Ressource Sync is enabled | false |
 | 67 | Exchange: Subscriptions Intervall | Gibt an in welchem Intervall alle Subscriptions erneuert werden sollen (in Minuten) | 240 |
-| 93 | Google-Sync enable impersonation | Activates organizer impersonation. If true, all bookings will be created in the name of the booking organizer. This requires domain-wide delegatation for the service user. | False |
-| 94 | GoogleSync Service-User | Hält die E-Mail Adresse des Service-User. | |
 | 117 | Hide unavailable ressources in the jobmanager ressource picker | If set to true, ressources which are unavailable when choosing a new ressource for a job will be hidden. | false |
 | 113 | IDP Root-Url | Hauptpfad zum IDP Server. | |
 | 79 | Ignoriere Sperrzeiten bei JobManager | Erlaubt es, beim Import von Lektionen die vorhandenen Sperrzeiten auf Ressourcen zu ignorieren. | false |
@@ -125,7 +129,7 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 | 85 | Portal Block Times Color | The color for block times to be used in Portal Integration calendar. | 806245 |
 | 42 | Regex für Benutzernamen im Anmeldeformular | Ein regulärer Ausdruck der verwendet wird um die Gültigkeit des Benutzernamens bei der Erstellung über das Anmeldeformular zu prüfen. | ^\w{2,64}$ |
 | 43 | Regex für Passwörter im Anmeldeformular | Ein regulärer Ausdruck der verwendet wird um die Gültigkeit des Passwortes bei der Erstellung über das Anmeldeformular zu prüfen. | ^\w{6,20}$ |
-| 102 | Reservation Detailansicht, Anzahl der angezeigten Buchungen | Anzahl Buchungen welche Angezeigt werden, bei 2 werden zwei vorherige und zwei zukünftige Buchungen angezeigt. | 2 |
+| 102 | Reservation Detailansicht, Anzahl der angezeigten Buchungen | Ganzzahliger Wert ab 0. Bei 2 werden zwei vorherige und zwei zukünftige Buchungen angezeigt; bei 0 keine benachbarten Buchungen. | 2 |
 | 101 | Reservation Detailansicht, Vorherige/Kommende Buchungen Suchzeitraum | Anzahl Tage in welcher in der Vergangenheit und der Zukunft, nach Buchungen gesucht welche im der Detailansicht angezeigt werden. | 1 |
 | 45 | Reservationen für zugewiesene Ressourcen | Anzahl Tage für automatische Reservationen von zugewiesenen Ressourcen. | 365 |
 | 106 | Scheduling-View aktiviert | Gibt an ob die Scheduling-View im Addin aktiviert ist oder nicht | true |
@@ -138,7 +142,6 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 | 25 | SchnellreservationPlanDauer | Konfiguriert die Laufzeit einer Schnellreservation (Plan). Numerischer Wert zwischen 0-...; 0 => Bis Tagesende; 1-... => Dauer in Minuten | 0 |
 | 56 | Schrittweite Suche alternative Zeiten | Konfiguration der Schrittweiten für die Suche nach alternativen Reservationszeiten (Werte in Minuten, kommasepariert: 30,45,60). | 30,60,90,120,180,210,240 |
 | 59 | Schwellwert Jobmanager | Steuert im Jobmanager die Grenze zwischen gelbem und rotem Prüfstatus in der Ressourcenwahl. Beispiel: `0.7` bedeutet 70 %. Ab 100 % bleibt der Status grün. Der Parameter hebt die 100-%-Anforderung für die direkte Verarbeitung nicht auf. | 0.7 |
-| 53 | Schwellwerte für Kosten auf Bestellungen | Legt pro Währung fest, ab welchen Gesamtkosten für Bestellungen eine genehmigende Person erforderlich ist. | <BestellungSchwellwerte></BestellungSchwellwerte> |
 | 114 | Serie creation timezone adjustable | If set to true serie creation timezone is adjustable, meaning instead of using organizers timezone, the location or creator timezone can be used. | false |
 | 14 | Smtp From | E-Mail Adresse, die beim Versenden von Mails als Absender angegeben wird. | |
 | 15 | Smtp Server | Hostname des SMTP-Servers oder "graphapi" um E-Mails über Office365 zu versenden. | |
@@ -152,24 +155,9 @@ Sind die drei Werte nicht vollständig und gültig konfiguriert, startet der ROO
 | 54 | Wochentage bei Datumsangaben anzeigen | Einstellung, ob der Wochentag bei Datumsangaben angezeigt werden soll. | false |
 {{< /bootstrap-table >}}
 
-## Genehmigende Person für kostenpflichtige Bestellungen konfigurieren
+## Kostenfreigabe für Bestellungen {#genehmigende-person-für-kostenpflichtige-bestellungen-konfigurieren}
 
-Mit dem globalen Parameter **Schwellwerte für Kosten auf Bestellungen** (ID 53) legen Sie für jede Währung einen Betrag fest, ab dem eine genehmigende Person erforderlich ist.
-
-Tragen Sie im Feld **Wert** beispielsweise folgende Konfiguration ein:
-
-```xml
-<BestellungSchwellwerte>
-  <Schwellwert Betrag="100" Waehrung="CHF" />
-  <Schwellwert Betrag="80" Waehrung="EUR" />
-</BestellungSchwellwerte>
-```
-
-Jede Währung darf nur einmal vorkommen. Die Attribute `Betrag` und `Waehrung` sind erforderlich. Im Beispiel ist eine genehmigende Person erforderlich, sobald die Gesamtkosten in CHF den Schwellwert von CHF 100 oder die Gesamtkosten in EUR den Schwellwert von EUR 80 erreichen. Für Währungen ohne Eintrag gilt kein Schwellwert.
-
-Der quickROOMS Wizard summiert die ausgewählten, kostenpflichtigen Positionen unter **Catering & Services** pro Währung. Sobald die Summe in mindestens einer Währung den für diese Währung konfigurierten Betrag erreicht oder überschreitet, erscheint in der Buchung das Pflichtfeld **Genehmigende Person**. Geben Sie mindestens zwei Zeichen ein und wählen Sie die zuständige Person aus.
-
-Sinkt die Summe wieder unter den Schwellwert, blendet quickROOMS das Feld aus und verwirft die bereits gewählte Person.
+Die zuständige Gruppe und die Betragsgrenzen verwalten Sie in cordivo unter **Einstellungen → Ressourcen → Catering und Services → Kostenfreigabe** mit **Catering und Services verwalten** (35). Die Kostenentscheidung erfolgt unter **Aufgaben → Bestellungen** in cordivo. Die Regeln verwenden Ort und Bestellsumme einschliesslich Lieferpauschalen und Rabatten; Personen zur Freigabe werden nicht im Buchungsformular ausgewählt.
 
 ## Benutzer ohne aktive Zuordnung zu einer Organisationseinheit oder Firma einstufen
 
