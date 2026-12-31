@@ -4,7 +4,9 @@ linkTitle: "Installation"
 weight: 1
 description: 'Generelle Informationen zur Installation von 3V ROOMS'
 ---
-ROOMS kann als Windows-Installation mit MSI und IIS oder mit Linux-Containern bereitgestellt werden. Wählen Sie die Variante nach der vorhandenen Betriebsinfrastruktur und den benötigten Integrationen. Ein zentraler Reverse Proxy übernimmt bei der Container-Bereitstellung DNS-Namen und TLS-Zertifikate.
+Für **Cordivo** verwenden Sie die separate Anleitung [Cordivo unter Windows installieren]({{< relref "Betrieb/Installation/Cordivo/_index.md" >}}). Cordivo bringt ein eigenes Frontend, Backend und einen eigenen Hintergrunddienst mit; die klassische ROOMS-Website gehört nicht dazu.
+
+Die folgenden Bereitstellungsvarianten und die Anleitungen für das ROOMS-MSI beschreiben **ROOMS 4.31**, nicht das Cordivo-Setup. ROOMS kann als Windows-Installation mit MSI und IIS oder mit Linux-Containern bereitgestellt werden. Wählen Sie die Variante nach der vorhandenen Betriebsinfrastruktur und den benötigten Integrationen. Ein zentraler Reverse Proxy übernimmt bei der Container-Bereitstellung DNS-Namen und TLS-Zertifikate.
 
 ## Bereitstellungsvarianten
 

@@ -6,6 +6,8 @@ description: 'Aktuelles ROOMS-MSI für eine Windows-Neuinstallation ausführen'
 ---
 Das aktuelle Installationspaket steht als `Rooms_<Version>.msi` im [Downloadbereich](https://3volutions.atlassian.net/servicedesk/customer/portal/1/article/417300536) bereit. In Windows erscheint es als **3V-ROOMS Installer (x64)**.
 
+Diese Anleitung gilt für **ROOMS 4.31**. Das eigenständige Cordivo installieren Sie mit [Cordivo-Setup und eigener Konfiguration]({{< relref "Betrieb/Installation/Cordivo/_index.md" >}}), nicht mit diesem ROOMS-MSI.
+
 Das MSI kann folgende Features installieren:
 
 - Konfigurationskomponenten

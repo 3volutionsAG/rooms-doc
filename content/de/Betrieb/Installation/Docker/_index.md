@@ -10,6 +10,8 @@ aliases:
 
 ROOMS-Website, RoomsPro API und RoomsPro Worker werden als Linux-Container bereitgestellt. Docker Compose hält Images, Mounts, Ports und Neustartverhalten fest. Ein vorgeschalteter Nginx-Proxy übernimmt DNS-Namen, TLS-Zertifikate und Weiterleitungs-Header.
 
+Diese Topologie beschreibt **ROOMS 4.31** mit klassischer Website, nicht Cordivo. Verwenden Sie keine Cordivo-Version in den folgenden ROOMS-Image-Tags: Cordivo enthält keine klassische Website und führt deren Service-Sessions nicht aus. Die [Cordivo-Anleitung]({{< relref "Betrieb/Installation/Cordivo/_index.md" >}}) beschreibt die getrennte Windows-Bereitstellung.
+
 ## Voraussetzungen
 
 - Linux-Host mit Docker Engine und Docker Compose für `linux/amd64`

@@ -4,7 +4,9 @@ linkTitle: "Konfigurationsdateien"
 weight: 50
 description: 'Zentrale ROOMS-Konfiguration mit Config.bat an Legacy-Komponenten, API und Worker verteilen'
 ---
-Das MSI installiert die zentrale Konfigurationsinfrastruktur standardmässig unter:
+Diese Verteilung und die Beispiele für drei ROOMS-Komponenten gelten für **ROOMS 4.31**. Für Cordivo verwenden Sie die [getrennte Konfigurationsverteilung]({{< relref "Betrieb/Installation/Cordivo/_index.md#konfiguration-verteilen" >}}): Das Frontend erhält nur seine eigenen Einstellungen, nicht die vollständige Backend-Konfiguration oder Lizenzdateien.
+
+Das ROOMS-MSI installiert die zentrale Konfigurationsinfrastruktur standardmässig unter:
 
 ```text
 C:\Program Files\3volutions\ROOMS\Configuration

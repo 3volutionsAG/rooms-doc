@@ -4,7 +4,9 @@ linkTitle: "Systemanforderungen"
 weight: 10
 description: 'Mindestanforderungen und Voraussetzungen für eine aktuelle ROOMS-Neuinstallation'
 ---
-Das aktuelle MSI kann folgende Komponenten installieren:
+Diese Anforderungen gelten für **ROOMS 4.31**. Für Cordivo gelten die [eigenen Voraussetzungen einschliesslich Node.js]({{< relref "Betrieb/Installation/Cordivo/_index.md#voraussetzung" >}}).
+
+Das ROOMS-MSI kann folgende Komponenten installieren:
 
 - Legacy Website `ROOMS`
 - `RoomsPro API`

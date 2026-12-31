@@ -7,6 +7,12 @@ description: "Hintergrundjobs überwachen, einzelne Läufe auslösen und Risiken
 
 **RoomsPro.Worker** führt die eingerichteten Service-Sessions, wiederkehrende Hintergrundjobs und einzelne Aufträge aus. Dazu gehören Synchronisation, Subscription-Erneuerungen, Benachrichtigungen und Datenbereinigung. Betreiben Sie genau einen Worker pro Installation. Die About-Seite eignet sich für die Kontrolle und einzelne Eingriffe. Das Dashboard zeigt zusätzlich Trigger und Ausführungshistorie.
 
+## Cordivo und ROOMS unterscheiden
+
+Die nachfolgenden Service-Session- und About-Anweisungen gelten für **ROOMS 4.31**. **Cordivo Worker** führt keine klassischen Service-Sessions aus. Damit laufen dort weder Mailversand noch der laufende Outlook-Abgleich, Teams-Verarbeitung, Lektionsimporte oder die alten Importe und Exporte. Eine sichtbare Versandoption oder ein alter Kalenderstatus bestätigt keine Verarbeitung.
+
+Cordivo führt seine Buchungsdienste für Ablauf, No-show und automatische Verlängerung, Aufbewahrung, Aufträge und eigene Automationen getrennt aus. Auch die Nachführung zusammengelegter Räume ist ein eigener Hintergrundjob. Kontrollieren Sie für Cordivo den [Dienst und seinen lokalen Health Check]({{< relref "Betrieb/Installation/Cordivo/_index.md#betrieb-prüfen" >}}), die Jobausführungen und das tatsächliche fachliche Ergebnis. Verwenden Sie die ROOMS-Session-Konfiguration nicht zur Aktivierung fehlender Cordivo-Funktionen.
+
 ## Voraussetzung
 
 Für das Dashboard benötigen Sie eine Anmeldung und das globale Recht **Darf Konfiguration Datenimport verwalten** (ID 29). Dieses Recht erlaubt auch Eingriffe in die Jobplanung. Es ist kein reiner Lesezugriff.
