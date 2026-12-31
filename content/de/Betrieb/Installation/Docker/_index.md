@@ -56,6 +56,7 @@ Legen Sie auf dem Linux-Host folgende Struktur an:
 /opt/rooms/
 |-- compose.linux.yaml
 |-- config/
+|   |-- appsettings.json
 |   |-- appsettings.operator.json
 |   `-- *.lic
 `-- proxy/
@@ -66,7 +67,9 @@ Legen Sie auf dem Linux-Host folgende Struktur an:
         `-- rooms.key
 ```
 
-Die Images enthalten ihre Basiskonfiguration. Individuelle Werte gehören in `config/appsettings.operator.json`. Das Verzeichnis wird schreibgeschützt nach `/app/config` eingebunden. Schützen Sie Konfigurationsdateien, Lizenzen und den privaten TLS-Schlüssel mit restriktiven Dateirechten. Secrets gehören weder in ein eigenes Image noch in die Versionsverwaltung.
+Legen Sie die mit ROOMS ausgelieferte Basiskonfiguration als `config/appsettings.json` auf dem Linux-Host ab. Verwenden Sie die Datei aus derselben ROOMS-Version wie die drei Images; lassen Sie sie bei Bedarf von Ihrer Betreuung bereitstellen. Individuelle Werte gehören in `config/appsettings.operator.json`, nicht in die Basiskonfiguration.
+
+Das gesamte Host-Verzeichnis `config` wird schreibgeschützt nach `/app/config` eingebunden. Dieser Bind-Mount verdeckt dort vorhandene Image-Dateien; sie werden nicht automatisch in das Host-Verzeichnis übernommen. Prüfen Sie vor dem Start, dass Basiskonfiguration, Operator-Datei und benötigte Lizenzen im Host-Verzeichnis vorhanden sind. Schützen Sie diese Dateien und den privaten TLS-Schlüssel mit restriktiven Dateirechten. Secrets gehören weder in ein eigenes Image noch in die Versionsverwaltung.
 
 Erstellen Sie die Operator-Datei nach [Konfigurationsdateien]({{< relref "Betrieb/Installation/Konfig-Files/_index.md" >}}). Hinterlegen Sie darin die umgebungsspezifischen URLs, Anmelde- und Datenbankeinstellungen. Starten Sie betroffene Container nach Änderungen neu. Umgebungsvariablen mit hierarchischen Namen können die Werte überschreiben. Legen Sie keine gemeinsamen `Urls`- oder `Kestrel`-Listener fest, da die Komponenten unterschiedliche Ports verwenden.
 
@@ -355,7 +358,7 @@ Prüfen Sie danach:
 
 ## Updates
 
-Ändern Sie in der Compose-Datei alle drei ROOMS-Image-Tags auf dieselbe neue Version. Verwenden Sie keine schwebenden Tags wie `latest` für ROOMS oder Nginx. Laden Sie die neuen Images vor dem Wartungsfenster mit `docker compose pull`.
+Ändern Sie in der Compose-Datei alle drei ROOMS-Image-Tags auf dieselbe neue Version. Verwenden Sie keine schwebenden Tags wie `latest` für ROOMS oder Nginx. Laden Sie die neuen Images vor dem Wartungsfenster mit `docker compose pull`. Stellen Sie auch die zugehörige Basiskonfiguration bereit und ersetzen Sie `config/appsettings.json` im Wartungsfenster bei gestoppten Anwendungscontainern vor deren erneutem Start. Behalten Sie Ihre Operator-Datei und die benötigten Lizenzen bei.
 
 Stoppen Sie danach den laufenden Stack, bevor Sie die Datenbank sichern und migrieren:
 
