@@ -88,7 +88,9 @@ Speichern Sie die Änderungen ausdrücklich. Das Ausschalten von **Check-in verl
 
 **Sperrzeiten** sind in **Kommende** und **Vergangene** gegliedert. Mit **Zeiten verwalten** können Sie eigene Einträge über **Sperrzeit hinzufügen**, **Ändern** und **Entfernen** bearbeiten. Erfassen Sie Bezeichnung, Beginn und Ende. Bei einer Wiederholung betreffen **Ändern** und **Diesen Tag entfernen** nur dieses Vorkommen, nicht das ganze Muster. Feiertage und gemeinsame Regeln für mehrere Orte stehen mit Schloss und Begründung; der Link **Sperrzeiten** beziehungsweise **Feiertage** führt mit dem nötigen Zugang zur Regel unter [Zeiten]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/_index.md" >}}). Dort ändern Sie auch Wiederholungsmuster und Gruppen-Ausnahmen. Bei fixem Equipment können keine neuen eigenen Sperrzeiten angelegt werden.
 
-Beide Bereiche gehören zum Entwurf der Ressource. Schliessen Sie Änderungen mit **Speichern** am Seitenende ab.
+Beim Eintragen oder Ändern einer eigenen Sperrzeit zeigt der Dialog an, wie viele noch nicht beendete Buchungen in dieser Zeit liegen. Nach **Hinzufügen** beziehungsweise **Übernehmen** steht der Hinweis auch im Abschnitt **Sperrzeiten** für die neu hinzugefügten und geänderten Zeitfenster, bis die Ressource gespeichert ist. **Buchungen ansehen** öffnet die sichtbaren Treffer in einem neuen Tab, sofern Sie Zugang zum Buchungsbereich haben. Grenzen und fehlende Sichtrechte erklärt [Bestehende Buchungen prüfen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Zeiten/Sperrzeiten/_index.md#bestehende-buchungen-prüfen" >}}).
+
+Beide Bereiche gehören zum Entwurf der Ressource. Schliessen Sie Änderungen mit **Speichern** am Seitenende ab. Der Buchungshinweis verhindert das Speichern nicht; bestehende Buchungen werden weder verschoben noch annulliert. Stimmen Sie nötige Änderungen mit der zuständigen Buchungsadministration ab.
 
 ## Workflow wählen und prüfen {#ablauf-wählen-und-prüfen}
 

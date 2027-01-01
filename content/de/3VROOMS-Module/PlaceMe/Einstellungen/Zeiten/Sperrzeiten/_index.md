@@ -17,6 +17,22 @@ Sperrzeiten verhindern Buchungen in den gewählten Zeiträumen, beispielsweise w
 
 Ein Zeitfenster kann einen eigenen Namen tragen; dieser geht bei der Anzeige dem Namen der ganzen Sperrzeit vor. Die eingegebenen Uhrzeiten gelten lokal am Ressourcenstandort. Eine ganztägige Sperre reicht von 00:00 bis 00:00 des Folgetags; die Anzeige benennt die betroffenen ganzen Tage.
 
+## Bestehende Buchungen prüfen
+
+Beim Eintragen oder Ändern einer **aktiven** Sperrzeit zeigt cordivo unter der Karte beispielsweise **3 Buchungen liegen in dieser Zeit**. Dafür müssen Orte und Zeitfenster angegeben sein. Das blosse Öffnen der Seite löst die Prüfung nicht aus; bei inaktiven Regeln erscheint der Hinweis nicht.
+
+Die Zahl umfasst noch nicht beendete, nicht annullierte Buchungen in den betroffenen Zeiträumen, einschliesslich Vor- und Nachlauf sowie betroffener verbundener Räume. Mit **Buchung ansehen** beziehungsweise **Buchungen ansehen** öffnen Sie die gefilterte Buchungsliste in einem neuen Tab. Dafür benötigen Sie zusätzlich **Darf Sektion 'Reservieren' nutzen** (100) oder **Darf Sektion 'Listen' nutzen** (103); die Sichtrechte der einzelnen Buchungen gelten weiterhin.
+
+- **Fehlende Sichtrechte:** Die Gesamtzahl enthält auch Buchungen, die Sie nicht sehen dürfen. Der Hinweis nennt deren Anzahl, verrät aber weder Titel noch Personen. Der Link zeigt nur die für Sie sichtbaren Buchungen; sind alle verborgen, fehlt er. Ziehen Sie die zuständige Buchungsadministration bei.
+- **Viele Treffer:** Der Link öffnet höchstens die ersten 500 sichtbaren Buchungen, nach Beginn geordnet. Gibt es mehr, heisst er **Die ersten 500 ansehen**; die Gesamtzahl bleibt vollständig innerhalb des geprüften Zeitraums.
+- **Wiederholung ohne Ende:** Die Vorschau ist zeitlich begrenzt, in der Regel auf ein Jahr ab heute beziehungsweise dem späteren Beginn der Wiederholung. **Gezählt bis …** nennt den letzten geprüften Tag. Bei einer Wiederholung mit festem Ende wird bis zu diesem Ende geprüft.
+
+Warten Sie nach einer Änderung auf die aktuelle Prüfung. Findet sie keine Buchung, erscheint kein Hinweis. **Cordivo konnte nicht prüfen, ob Buchungen in dieser Zeit liegen.** ist dagegen keine Entwarnung; kontrollieren Sie die betroffenen Buchungen separat.
+
+{{% alert title="Bestehende Buchungen bleiben bestehen" color="warning" %}}
+Der Hinweis verhindert die Speicherung der Sperrzeit nicht. Unter **Zeiten** speichern vollständige Änderungen weiterhin automatisch. cordivo verschiebt oder annulliert keine Buchung aufgrund der Sperrzeit. Klären Sie mit den Verantwortlichen, welche Buchungen mit den nötigen Buchungsrechten verschoben oder annulliert werden müssen.
+{{% /alert %}}
+
 ## Wiederkehrende Sperrzeiten
 
 Öffnen Sie ein Zeitfenster und wählen Sie **Wiederholen**. Legen Sie Muster und Abstand fest, beispielsweise wöchentlich an ausgewählten Wochentagen. Begrenzen Sie die Wiederholung mit einem Enddatum oder einer Anzahl, wenn sie nicht unbefristet gelten soll. Das Enddatum schliesst den letzten möglichen **Starttag** ein.
