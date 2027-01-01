@@ -583,6 +583,14 @@ Wählen Sie **Einchecken**. Danach zeigt die Maske **Eingecheckt** an. Im Schedu
 
 Hat die Administration in cordivo eine Türzuordnung und eine passende Check-in-Regel eingerichtet, zeigt die Rückmeldung zusätzlich das Ergebnis der Türanfrage. Der verfügbare Connector **Türsystem (Simulator)** öffnet keine echten Türen. Auch bei einer fehlgeschlagenen, teilweisen oder unklaren Türöffnung bleibt der Check-in gespeichert. Wiederholen Sie ihn nicht auf Verdacht; prüfen Sie den gespeicherten Zustand und wenden Sie sich für den Zugang an den Empfang. Siehe [Türzuordnung, Regeln und Rückmeldungen]({{< relref "3VROOMS-Module/PlaceMe/Einstellungen/Tueren/_index.md" >}}).
 
+### Automatische Verlängerung und persönliche Mitteilungen
+
+Bei einer Buchung mit eingerichteter automatischer Verlängerung kann die Verlängerung vor der nächsten Belegung oder an Mitternacht enden. Die organisierende Person erhält dazu in cordivo eine persönliche Mitteilung oberhalb des Seiteninhalts. Sie nennt die Buchung, die Ressource, das Enddatum mit Uhrzeit und den Grund. Diese Mitteilung in der Anwendung ist keine E-Mail.
+
+Prüfen Sie das gespeicherte Buchungsende und planen Sie die weitere Nutzung entsprechend. Aktualisieren Sie einen bereits geöffneten Kalender, bevor Sie dessen Buchungsbalken mit dem genannten Ende vergleichen; die Mitteilung allein aktualisiert diesen Balken nicht.
+
+Mit dem Kreuz **Mitteilung löschen** entfernen Sie die Mitteilung dauerhaft. Dadurch wird die Buchung weder verlängert noch annulliert. Scheitert das Löschen, erscheint die Mitteilung wieder; beachten Sie die Fehlermeldung und versuchen Sie es erneut. Diese persönlichen Mitteilungen sind von den unten beschriebenen Rückmeldungen direkt nach einer Aktion zu unterscheiden.
+
 ### Freigeben oder terminieren
 
 Die Aktionen ändern je nach Zeitpunkt das Buchungsende oder die verbleibende Nachlaufzeit und beenden die automatische Verlängerung. Prüfen Sie besonders die Wirkung auf den Nachlauf:
